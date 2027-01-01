@@ -1,0 +1,1873 @@
+Python 3.15.0 (tags/v3.15.0:d220409, Oct  9 2026, 11:55:56) [MSC v.1951 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+
+= RESTART: C:/Users/Иосиф/Downloads/Tracks_big_and small_files/barrier_swap_probe.py
+########## 1. SMACKABLE: полные записи ##########
+записей smackable: 308
+
+--- default (CollectionKey='default') ---
+- ParentName: 
+  Name: default
+  Data:
+    EventSequencer: ''
+    CollectionName: default
+    NO_CAR_EFFECT: true
+    MASS: 100
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+    AUTO_SIMPLIFY: 0
+    CAN_SIMPLIFY: 50
+    DROPOUT:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    ExplosionEffect: 1
+    MOMENT:
+      X: 1.5
+      Y: 1.5
+      Z: 1.5
+    no_trigger: false
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: smackable_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+
+--- lightobject (CollectionKey='') ---
+- ParentName: default
+  Name: lightobject
+  Data:
+    EventSequencer: ''
+    CollectionName: lightobject
+    NO_CAR_EFFECT: true
+    MASS: 100
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+
+--- lightwoodenobject (CollectionKey='default') ---
+- ParentName: lightobject
+  Name: lightwoodenobject
+  Data:
+    EventSequencer: ''
+    CollectionName: lightwoodenobject
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+    CAN_SIMPLIFY: 100
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_frag_med_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smack_hit_smack
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0.0099999997764825821
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_frag_sm_hit_car
+        Audio:
+
+--- golf_flag (CollectionKey='golf_flag') ---
+- ParentName: lightwoodenobject
+  Name: golf_flag
+  Data:
+    EventSequencer: ''
+    CollectionName: golf_flag
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 50
+    SFX:
+      ClassKey: collisionsfx_object
+      CollectionKey: golf_flag
+    WooshType: DRIVE_BY_SMOKABLE
+
+--- genericwood_frag (CollectionKey='') ---
+- ParentName: lightwoodenobject
+  Name: genericwood_frag
+  Data:
+    EventSequencer: ''
+    CollectionName: genericwood_frag
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+
+--- chair (CollectionKey='default') ---
+- ParentName: lightwoodenobject
+  Name: chair
+  Data:
+    EventSequencer: ''
+    CollectionName: chair
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 25
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_furn_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0.0099999997764825821
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_furn_hit_car
+        Audio:
+          ClassKey: audioimpact
+
+--- cardboard_box (CollectionKey='default') ---
+- ParentName: lightwoodenobject
+  Name: cardboard_box
+  Data:
+    EventSequencer: ''
+    CollectionName: cardboard_box
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 25
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: carboard_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: carboard_hit_car
+        Audio:
+          ClassKey: audioimpact
+
+--- bench (CollectionKey='default') ---
+- ParentName: lightwoodenobject
+  Name: bench
+  Data:
+    EventSequencer: bench
+    CollectionName: bench
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_furn_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_furn_hit_car
+        Audio:
+          ClassKey: audioimpact
+
+--- crate (CollectionKey='default') ---
+- ParentName: lightwoodenobject
+  Name: crate
+  Data:
+    EventSequencer: bench
+    CollectionName: crate
+    NO_CAR_EFFECT: true
+    MASS: 100
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 25
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: crate_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0.0099999997764825821
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: crate_hit_car
+        Audio:
+          ClassKey: audioimpact
+
+--- sawhorse (CollectionKey='sandwich_board') ---
+- ParentName: lightwoodenobject
+  Name: sawhorse
+  Data:
+    EventSequencer: bench
+    CollectionName: sawhorse
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 150
+    SFX:
+      ClassKey: collisionsfx_object
+      CollectionKey: sandwich_board
+
+--- picket_fence (CollectionKey='default') ---
+- ParentName: lightwoodenobject
+  Name: picket_fence
+  Data:
+    EventSequencer: ''
+    CollectionName: picket_fence
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 50
+    CAN_SIMPLIFY: 100
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_frag_med_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0.0099999997764825821
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: picket_hit_car
+        Audio:
+
+--- plank (CollectionKey='default') ---
+- ParentName: lightwoodenobject
+  Name: plank
+  Data:
+    EventSequencer: bench
+    CollectionName: plank
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: false
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+    AUTO_SIMPLIFY: 4
+    OnHitGround:
+      Capacity: 1
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: default
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_frag_med_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: smackablehitworld
+        MinSpeed: 1
+        MaxSpeed: 5
+        SFXMinSpeed: 0.0099999997764825821
+        SFXMaxSpeed: 25
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_frag_med_hit_car
+        Audio:
+
+--- umb_table (CollectionKey='wooden_table') ---
+- ParentName: lightwoodenobject
+  Name: umb_table
+  Data:
+    EventSequencer: umbrella_table_seq
+    CollectionName: umb_table
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 100
+    ExplosionEffect: 0.10000000149011612
+    SFX:
+      ClassKey: collisionsfx_object
+      CollectionKey: wooden_table
+
+--- table (CollectionKey='carbody') ---
+- ParentName: umb_table
+  Name: table
+  Data:
+    EventSequencer: umbrella_table_seq
+    CollectionName: table
+    NO_CAR_EFFECT: true
+    MASS: 5
+    0x1E9B673E: 100
+    KILL_OFF_SCREEN: 8
+    IsWooshable: true
+    0x5C4C7585: false
+    DETACH_FORCE: 0
+    COST_TO_STATE: 50
+    RiskCar_Tier:
+      Capacity: 2
+      Data:
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: carbody
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_furn_hit_car
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: carhitsmackable
+        MinSpeed: 1
+        MaxSpeed: 10
+        SFXMinSpeed: 0.0099999997764825821
+        SFXMaxSpeed: 25
+      - Surface:
+          ClassKey: simsurface
+          CollectionKey: solid
+        Effect:
+          ClassKey: effects
+          CollectionKey: wood_furn_hit_world
+        Audio:
+          ClassKey: audioimpact
+          CollectionKey: carhitsmackable
+        MinSpeed: 1
+        MaxSpeed: 10
+всего мишеней/с NO_CAR_EFFECT показано: 308
+
+--- сводка NO_CAR_EFFECT по записям ---
+   default                      NO_CAR_EFFECT=true
+   lightobject                  NO_CAR_EFFECT=true
+   lightwoodenobject            NO_CAR_EFFECT=true
+   golf_flag                    NO_CAR_EFFECT=true
+   genericwood_frag             NO_CAR_EFFECT=true
+   chair                        NO_CAR_EFFECT=true
+   cardboard_box                NO_CAR_EFFECT=true
+   bench                        NO_CAR_EFFECT=true
+   crate                        NO_CAR_EFFECT=true
+   sawhorse                     NO_CAR_EFFECT=true
+   picket_fence                 NO_CAR_EFFECT=true
+   plank                        NO_CAR_EFFECT=true
+   umb_table                    NO_CAR_EFFECT=true
+   table                        NO_CAR_EFFECT=true
+   umbrella                     NO_CAR_EFFECT=true
+   table_frag                   NO_CAR_EFFECT=true
+   woodsimplesmack              NO_CAR_EFFECT=true
+   panel                        NO_CAR_EFFECT=true
+   leg                          NO_CAR_EFFECT=true
+   lounge_chr                   NO_CAR_EFFECT=true
+   pumpkin                      NO_CAR_EFFECT=false
+   pumpkin_frag                 NO_CAR_EFFECT=false
+   fireworks_dummy              NO_CAR_EFFECT=true
+   fireworks_emitter            NO_CAR_EFFECT=true
+   lightmetalobject             NO_CAR_EFFECT=true
+   generator                    NO_CAR_EFFECT=true
+   bus_mtl_peices               NO_CAR_EFFECT=true
+   bench_mtl_bar                NO_CAR_EFFECT=true
+   spikestrip                   NO_CAR_EFFECT=true
+   pop_mach                     NO_CAR_EFFECT=false
+   wheelbarrow                  NO_CAR_EFFECT=true
+   lightfixture                 NO_CAR_EFFECT=true
+   lwn_chr                      NO_CAR_EFFECT=true
+   oil_stand                    NO_CAR_EFFECT=true
+   mtl_box                      NO_CAR_EFFECT=true
+   metal_strut                  NO_CAR_EFFECT=true
+   lightglassobject             NO_CAR_EFFECT=false
+   glassshatter1                NO_CAR_EFFECT=false
+   glass_frag                   NO_CAR_EFFECT=false
+   greenhouse                   NO_CAR_EFFECT=false
+   gls_toll                     NO_CAR_EFFECT=false
+   gls_toll_no_sound            NO_CAR_EFFECT=false
+   gls_dr                       NO_CAR_EFFECT=false
+   storefront                   NO_CAR_EFFECT=false
+   largeglass                   NO_CAR_EFFECT=false
+   lightplasticobject           NO_CAR_EFFECT=true
+   garbg_bag                    NO_CAR_EFFECT=true
+   cone                         NO_CAR_EFFECT=true
+   candycane                    NO_CAR_EFFECT=true
+   tire                         NO_CAR_EFFECT=false
+   traffic_cable                NO_CAR_EFFECT=true
+   lightrubberobject            NO_CAR_EFFECT=true
+   metal                        NO_CAR_EFFECT=true
+   largemetalobject             NO_CAR_EFFECT=true
+   hugemetalobject              NO_CAR_EFFECT=false
+   hugemetalbreakable           NO_CAR_EFFECT=false
+   immobiledetach               NO_CAR_EFFECT=true
+   immobilemetaldetach          NO_CAR_EFFECT=true
+   immobileconcretedetach       NO_CAR_EFFECT=true
+   gasstationsupport            NO_CAR_EFFECT=true
+   buildingfacade               NO_CAR_EFFECT=true
+   buildingfacade_frag          NO_CAR_EFFECT=true
+   buildingfacade_groundhit     NO_CAR_EFFECT=true
+   misc                         NO_CAR_EFFECT=true
+   tennisnet                    NO_CAR_EFFECT=true
+   immobileobject               NO_CAR_EFFECT=false
+   immobileconcreteobject       NO_CAR_EFFECT=false
+   foundation                   NO_CAR_EFFECT=false
+   concretebarricade            NO_CAR_EFFECT=false
+   immobilemetalobject          NO_CAR_EFFECT=false
+   bigrollingtorus              NO_CAR_EFFECT=false
+   donut                        NO_CAR_EFFECT=false
+   racedaywheel                 NO_CAR_EFFECT=false
+   parkedsemitruck              NO_CAR_EFFECT=false
+   parked_trailer               NO_CAR_EFFECT=false
+   watertower                   NO_CAR_EFFECT=false
+   xmaslightb                   NO_CAR_EFFECT=false
+   immobilewoodenobject         NO_CAR_EFFECT=false
+   chinesegate                  NO_CAR_EFFECT=false
+   immobilerubber               NO_CAR_EFFECT=false
+   tirewall                     NO_CAR_EFFECT=false
+   concrete                     NO_CAR_EFFECT=true
+   heavydetach                  NO_CAR_EFFECT=false
+   heavyrubber                  NO_CAR_EFFECT=false
+   tirestack                    NO_CAR_EFFECT=false
+   heavymetaldetach             NO_CAR_EFFECT=false
+   gettystation                 NO_CAR_EFFECT=false
+   gettystation_frag            NO_CAR_EFFECT=false
+   gettystationstrut            NO_CAR_EFFECT=false
+   gettystationstrut_frag       NO_CAR_EFFECT=true
+   gettymonumentstrut           NO_CAR_EFFECT=false
+   gettymonument                NO_CAR_EFFECT=false
+   gettymonumentfrag            NO_CAR_EFFECT=false
+   hinkleybase                  NO_CAR_EFFECT=false
+   buildingstrut                NO_CAR_EFFECT=false
+   casinosign                   NO_CAR_EFFECT=false
+   casinosign_strut             NO_CAR_EFFECT=false
+   amphitheater                 NO_CAR_EFFECT=false
+   amphitheater_base            NO_CAR_EFFECT=false
+   billboard                    NO_CAR_EFFECT=false
+   chickensign                  NO_CAR_EFFECT=false
+   cranetrigger                 NO_CAR_EFFECT=false
+   chickensignpost              NO_CAR_EFFECT=false
+   corporatestrut               NO_CAR_EFFECT=false
+   corporatestrut_body          NO_CAR_EFFECT=false
+   corporatestrut_base          NO_CAR_EFFECT=false
+   corporatestrut_frag          NO_CAR_EFFECT=false
+   corporateglobe               NO_CAR_EFFECT=false
+   radiotower                   NO_CAR_EFFECT=false
+   petro_transformer            NO_CAR_EFFECT=false
+   petro_oilpipe_start          NO_CAR_EFFECT=false
+   petro_oilpipe                NO_CAR_EFFECT=false
+   petro_trailingfrags          NO_CAR_EFFECT=false
+   warriorstatue                NO_CAR_EFFECT=false
+   warriorbody                  NO_CAR_EFFECT=false
+   warriorhead                  NO_CAR_EFFECT=false
+   trex                         NO_CAR_EFFECT=false
+   trextop                      NO_CAR_EFFECT=false
+   warriorspear                 NO_CAR_EFFECT=false
+   warriorspear_frag            NO_CAR_EFFECT=false
+   thunderbird                  NO_CAR_EFFECT=false
+   thunderbirdstrut             NO_CAR_EFFECT=false
+   thunderbirdtop               NO_CAR_EFFECT=false
+   largemetalsupport            NO_CAR_EFFECT=false
+   ironpole                     NO_CAR_EFFECT=false
+   ironpole_frag                NO_CAR_EFFECT=false
+   mast                         NO_CAR_EFFECT=false
+   sail_wrap                    NO_CAR_EFFECT=false
+   luckystrikesign              NO_CAR_EFFECT=false
+   luckystrike_top              NO_CAR_EFFECT=false
+   motel                        NO_CAR_EFFECT=false
+   motel_top                    NO_CAR_EFFECT=false
+   montezuma                    NO_CAR_EFFECT=false
+   montezumatop                 NO_CAR_EFFECT=false
+   outletsign                   NO_CAR_EFFECT=false
+   outletsign_top               NO_CAR_EFFECT=false
+   heavywoodendetach            NO_CAR_EFFECT=false
+   gazeboroofsupport            NO_CAR_EFFECT=false
+   gazebosupport_frag           NO_CAR_EFFECT=false
+   drivein                      NO_CAR_EFFECT=false
+   cranesupport                 NO_CAR_EFFECT=false
+   radiotowersupport            NO_CAR_EFFECT=false
+   radiotowersupport_frag       NO_CAR_EFFECT=false
+   parkingarmpost               NO_CAR_EFFECT=false
+   watertowersupport            NO_CAR_EFFECT=false
+   watertowersupport_frag       NO_CAR_EFFECT=false
+   woodsupport                  NO_CAR_EFFECT=false
+   largesign                    NO_CAR_EFFECT=false
+   heavyconcretedetach          NO_CAR_EFFECT=false
+   gettygate                    NO_CAR_EFFECT=false
+   gettygate_frag               NO_CAR_EFFECT=false
+   gettygatepost                NO_CAR_EFFECT=false
+   gettygatepost_frag           NO_CAR_EFFECT=false
+   bridge_piece_detach          NO_CAR_EFFECT=false
+   concrete_pillar_detach       NO_CAR_EFFECT=false
+   heavyobject                  NO_CAR_EFFECT=false
+   heavywoodenobject            NO_CAR_EFFECT=false
+   icecreamroof                 NO_CAR_EFFECT=false
+   icecreamroof_frag            NO_CAR_EFFECT=false
+   gazebo                       NO_CAR_EFFECT=false
+   gazebo_roof                  NO_CAR_EFFECT=false
+   boutiquesign                 NO_CAR_EFFECT=false
+   chinesegatetop               NO_CAR_EFFECT=false
+   woodenscaffolding            NO_CAR_EFFECT=true
+   woodroof                     NO_CAR_EFFECT=false
+   seafoodpatio                 NO_CAR_EFFECT=false
+   sm_wd_roof                   NO_CAR_EFFECT=false
+   woodroof_frag                NO_CAR_EFFECT=false
+   huge_wood_roof               NO_CAR_EFFECT=false
+   boutiqueroof_frag            NO_CAR_EFFECT=false
+   tireshoproof                 NO_CAR_EFFECT=false
+   log                          NO_CAR_EFFECT=false
+   heavymetalobject             NO_CAR_EFFECT=false
+   hugemetalfrag                NO_CAR_EFFECT=false
+   gassstation_parts            NO_CAR_EFFECT=false
+   gasstationroof               NO_CAR_EFFECT=false
+   gasstationroof_frag          NO_CAR_EFFECT=false
+   gasstationroof_frag_sprk     NO_CAR_EFFECT=false
+   icecreamsign                 NO_CAR_EFFECT=false
+   icecreamsign_frag            NO_CAR_EFFECT=false
+   golfcart                     NO_CAR_EFFECT=false
+   carparts                     NO_CAR_EFFECT=false
+   coplights                    NO_CAR_EFFECT=false
+   car                          NO_CAR_EFFECT=false
+   parked_car                   NO_CAR_EFFECT=false
+   minivan                      NO_CAR_EFFECT=false
+   carcarriercar                NO_CAR_EFFECT=false
+   spoiler                      NO_CAR_EFFECT=false
+   fender                       NO_CAR_EFFECT=false
+   door                         NO_CAR_EFFECT=false
+   mirror                       NO_CAR_EFFECT=false
+   hood                         NO_CAR_EFFECT=false
+   trunk                        NO_CAR_EFFECT=false
+   dumpster                     NO_CAR_EFFECT=false
+   aluminumroof                 NO_CAR_EFFECT=false
+   aluminumrooffrag             NO_CAR_EFFECT=false
+   craneload                    NO_CAR_EFFECT=false
+   sailboat                     NO_CAR_EFFECT=false
+   scaffoldpipe                 NO_CAR_EFFECT=false
+   watertowercontainer          NO_CAR_EFFECT=false
+   wreck                        NO_CAR_EFFECT=false
+   largemetalpost               NO_CAR_EFFECT=true
+   heavyconcreteobject          NO_CAR_EFFECT=false
+   glass                        NO_CAR_EFFECT=false
+   mediumobject                 NO_CAR_EFFECT=true
+   mediumconcreteobject         NO_CAR_EFFECT=true
+   mediummetalobject            NO_CAR_EFFECT=true
+   ice_box                      NO_CAR_EFFECT=true
+   gasstationroof_awning        NO_CAR_EFFECT=true
+   hotdog_stnd                  NO_CAR_EFFECT=true
+   garbg_can                    NO_CAR_EFFECT=true
+   bicycle                      NO_CAR_EFFECT=true
+   boothroof                    NO_CAR_EFFECT=true
+   boothroof_no_sound           NO_CAR_EFFECT=true
+   chlink_fnc                   NO_CAR_EFFECT=true
+   rake                         NO_CAR_EFFECT=true
+   recyc_bin                    NO_CAR_EFFECT=true
+   rack                         NO_CAR_EFFECT=true
+   shopping_cart                NO_CAR_EFFECT=true
+   parkedsemitruck_strut        NO_CAR_EFFECT=true
+   vend_mach                    NO_CAR_EFFECT=true
+   trafficcablelight            NO_CAR_EFFECT=true
+   mediummetalfrag              NO_CAR_EFFECT=true
+   mediummetalpost              NO_CAR_EFFECT=true
+   oil_drum                     NO_CAR_EFFECT=false
+   news_box                     NO_CAR_EFFECT=true
+   mtl_bus_roof                 NO_CAR_EFFECT=true
+   mediumwoodenobject           NO_CAR_EFFECT=true
+   haybale                      NO_CAR_EFFECT=true
+   busstoproof                  NO_CAR_EFFECT=true
+   fishmarketsign               NO_CAR_EFFECT=true
+   roadblock                    NO_CAR_EFFECT=true
+   smallwoodroof                NO_CAR_EFFECT=false
+   pic_table                    NO_CAR_EFFECT=true
+   surfboard                    NO_CAR_EFFECT=true
+   kiosk                        NO_CAR_EFFECT=true
+   mediumplasticobject          NO_CAR_EFFECT=true
+   bumper                       NO_CAR_EFFECT=true
+   crsh_barrel                  NO_CAR_EFFECT=true
+   crsh_barrel_frag             NO_CAR_EFFECT=true
+   crsh_barrel_lid              NO_CAR_EFFECT=true
+   trashbin                     NO_CAR_EFFECT=true
+   cone_large                   NO_CAR_EFFECT=true
+   pylon                        NO_CAR_EFFECT=true
+   plastic_bumper               NO_CAR_EFFECT=true
+   potty                        NO_CAR_EFFECT=true
+   plastic_barrel               NO_CAR_EFFECT=false
+   plasticbarricade             NO_CAR_EFFECT=false
+   stand                        NO_CAR_EFFECT=true
+   wood                         NO_CAR_EFFECT=true
+   largewoodenpost              NO_CAR_EFFECT=true
+   largewoodenobject            NO_CAR_EFFECT=false
+   largewoodimobile             NO_CAR_EFFECT=false
+   mediumwoodenpost             NO_CAR_EFFECT=true
+   mediumdetach                 NO_CAR_EFFECT=false
+   mediumwoodendetach           NO_CAR_EFFECT=false
+   icecreamroofsupport          NO_CAR_EFFECT=false
+   bridgecranecrane             NO_CAR_EFFECT=false
+   bridgecranesupport           NO_CAR_EFFECT=false
+   bridgeextension              NO_CAR_EFFECT=false
+   chinesegatepost              NO_CAR_EFFECT=false
+   chinesegatepost_frag         NO_CAR_EFFECT=false
+   smallwoodroofsupport         NO_CAR_EFFECT=false
+   woodgate                     NO_CAR_EFFECT=false
+   woodroofsupport              NO_CAR_EFFECT=false
+   woodroofsupport_frag         NO_CAR_EFFECT=false
+   subfrag                      NO_CAR_EFFECT=false
+   stump                        NO_CAR_EFFECT=true
+   shrub                        NO_CAR_EFFECT=true
+   cactustree                   NO_CAR_EFFECT=true
+   cactusfrag                   NO_CAR_EFFECT=true
+   tree                         NO_CAR_EFFECT=true
+   cactus1                      NO_CAR_EFFECT=true
+   mediummetaldetach            NO_CAR_EFFECT=false
+   gaspumpexplosion             NO_CAR_EFFECT=false
+   gaspump_frag                 NO_CAR_EFFECT=false
+   gaspump_frag_smk             NO_CAR_EFFECT=false
+   arrowsign                    NO_CAR_EFFECT=false
+   dumpsternew                  NO_CAR_EFFECT=false
+   dumpster_detach              NO_CAR_EFFECT=false
+   dumpster_lid                 NO_CAR_EFFECT=true
+   dumpster_main                NO_CAR_EFFECT=false
+   firehydrant                  NO_CAR_EFFECT=true
+   speed_trap_camera            NO_CAR_EFFECT=false
+   scaffolding                  NO_CAR_EFFECT=false
+   thickscaffold                NO_CAR_EFFECT=false
+   thickscaffold_petro          NO_CAR_EFFECT=false
+   streetlight                  NO_CAR_EFFECT=true
+   streetpole                   NO_CAR_EFFECT=true
+   trafficlight                 NO_CAR_EFFECT=true
+   tix_mach                     NO_CAR_EFFECT=false
+   tollbooth                    NO_CAR_EFFECT=true
+   togue_rail                   NO_CAR_EFFECT=false
+   togue_rail_frag              NO_CAR_EFFECT=false
+   metal_gate                   NO_CAR_EFFECT=false
+   metalexplosion               NO_CAR_EFFECT=false
+   lightdetach                  NO_CAR_EFFECT=false
+   lightwoodendetach            NO_CAR_EFFECT=true
+   busstopsmack                 NO_CAR_EFFECT=true
+   campuskiosk                  NO_CAR_EFFECT=true
+   wood_slat_fence              NO_CAR_EFFECT=true
+   lightmetaldetach             NO_CAR_EFFECT=false
+   bbnet                        NO_CAR_EFFECT=true
+   signpost                     NO_CAR_EFFECT=false
+   reflector                    NO_CAR_EFFECT=false
+   payphone                     NO_CAR_EFFECT=false
+   parking_mtr                  NO_CAR_EFFECT=true
+   ph_booth                     NO_CAR_EFFECT=true
+
+########## 2. SIMSURFACE: barrier/softbarrier/материалы ##########
+записей simsurface: 84
+
+--- softbarrier ---
+- ParentName: energy
+  Name: softbarrier
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: softbarrier
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+
+########## 3. COLLISIONREACTIONS: все записи ##########
+записей collisionreactions: 37
+   default                CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   challengeseries        CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   cscopsuv               CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   cscopmidsize           CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   semi                   CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '1', 'MassScale': '2', 'StunSpeed': '0', 'StunTime': '0'}
+   traffic                CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   truck                  CK=             {'Elasticity': '0', 'RollHeight': '-0.30000001192092896', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   street                 CK=             {'Elasticity': '0', 'RollHeight': '-0.30000001192092896', 'WeightBias': '0.80000001192092896', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   van                    CK=             {'Elasticity': '0', 'RollHeight': '-0.30000001192092896', 'WeightBias': '0.80000001192092896', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   racers                 CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   blocker                CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '400', 'StunSpeed': '0', 'StunTime': '0'}
+   stunned_racer          CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0.20000000298023224', 'StunSpeed': '0', 'StunTime': '0'}
+   racers_truck           CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   racing                 CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '2', 'StunSpeed': '0', 'StunTime': '0'}
+   touge                  CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '100', 'StunSpeed': '0', 'StunTime': '0'}
+   drafter                CK=             {'Elasticity': '0', 'RollHeight': '0', 'WeightBias': '0', 'MassScale': '0.10000000149011612', 'StunSpeed': '0', 'StunTime': '0'}
+   cops                   CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.20000000298023224', 'StunSpeed': '0', 'StunTime': '0'}
+   copsport_escape        CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.80000001192092896', 'StunSpeed': '0', 'StunTime': '0'}
+   copsuvpatrol           CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.89999997615814209', 'StunSpeed': '0', 'StunTime': '0'}
+   copcross               CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '1', 'StunSpeed': '0', 'StunTime': '0'}
+   coppit                 CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0', 'StunSpeed': '0', 'StunTime': '0'}
+   copsportghost          CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.80000001192092896', 'StunSpeed': '0', 'StunTime': '0'}
+   copsporthench          CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.69999998807907104', 'StunSpeed': '0', 'StunTime': '0'}
+   copghost               CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.30000001192092896', 'StunSpeed': '0', 'StunTime': '0'}
+   copgto                 CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.40000000596046448', 'StunSpeed': '0', 'StunTime': '0'}
+   copgtoghost            CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.60000002384185791', 'StunSpeed': '0', 'StunTime': '0'}
+   suvs                   CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.80000001192092896', 'StunSpeed': '0', 'StunTime': '0'}
+   suvlight               CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.20000000298023224', 'WeightBias': '0.80000001192092896', 'MassScale': '0.60000002384185791', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblock              CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.44999998807907104', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblockgtoghost      CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.69999998807907104', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblockgto           CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.64999997615814209', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblocksuvlight      CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.10000000149011612', 'WeightBias': '0.5', 'MassScale': '0.85000002384185791', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblocksuvheavy      CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.05000000074505806', 'WeightBias': '0.5', 'MassScale': '0.89999997615814209', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblockcopmidsize    CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.44999998807907104', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblockcopghost      CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.60000002384185791', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblockcopsporthench CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.75', 'StunSpeed': '0', 'StunTime': '0'}
+   roadblockcopsportghost CK=             {'Elasticity': '0.20000000298023224', 'RollHeight': '0.25', 'WeightBias': '0.75', 'MassScale': '0.80000001192092896', 'StunSpeed': '0', 'StunTime': '0'}
+
+########## 4. AIVEHICLE: PlayerCollisions* ##########
+   @3: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: ''
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @4: ClassKey: collisionreactions
+        CollectionKey: ''
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @26: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: racers
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @27: ClassKey: collisionreactions
+        CollectionKey: racers
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @36: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: semi
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @37: ClassKey: collisionreactions
+        CollectionKey: semi
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @46: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: cscopsuv
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @47: ClassKey: collisionreactions
+        CollectionKey: cscopsuv
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @69: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: cscopmidsize
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @70: ClassKey: collisionreactions
+        CollectionKey: cscopmidsize
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @92: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: traffic
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @93: ClassKey: collisionreactions
+        CollectionKey: traffic
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @102: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: van
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @103: ClassKey: collisionreactions
+        CollectionKey: van
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @112: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: street
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @113: ClassKey: collisionreactions
+        CollectionKey: street
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @122: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: truck
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @123: ClassKey: collisionreactions
+        CollectionKey: truck
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @132: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @133: ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @139: PlayerCollisions:
+        Capacity: 1
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @144: ClassKey: collisionreactions
+        CollectionKey: roadblock
+        - ParentName: cops
+        Name: copsportghost
+        Data:
+        PlayerCollisionsDefault:
+   @149: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copsportghost
+        TopSpeedMultiplier: 1.5
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @150: ClassKey: collisionreactions
+        CollectionKey: copsportghost
+        TopSpeedMultiplier: 1.5
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1.25
+   @156: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @161: ClassKey: collisionreactions
+        CollectionKey: roadblockcopsportghost
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @165: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 25000
+   @183: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copsporthench
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @184: ClassKey: collisionreactions
+        CollectionKey: copsporthench
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1.5
+   @190: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @195: ClassKey: collisionreactions
+        CollectionKey: roadblockcopsporthench
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @199: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 20000
+   @217: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 320
+        DetachmentID: 0
+   @218: ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 320
+        DetachmentID: 0
+        AccelerationMultiplier: 1.7999999523162842
+   @224: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @229: ClassKey: collisionreactions
+        CollectionKey: roadblock
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @233: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 250
+   @251: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: suvs
+        TopSpeedMultiplier: 0.69999998807907104
+        MAXIMUM_AI_SPEED: 125
+        DetachmentID: 0
+   @252: ClassKey: collisionreactions
+        CollectionKey: suvs
+        TopSpeedMultiplier: 0.69999998807907104
+        MAXIMUM_AI_SPEED: 125
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @258: PlayerCollisions:
+        Capacity: 1
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @263: ClassKey: collisionreactions
+        CollectionKey: roadblocksuvheavy
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 15000
+   @281: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copsport_escape
+        TopSpeedMultiplier: 2.0999999046325684
+        MAXIMUM_AI_SPEED: 300
+        DetachmentID: 0
+   @282: ClassKey: collisionreactions
+        CollectionKey: copsport_escape
+        TopSpeedMultiplier: 2.0999999046325684
+        MAXIMUM_AI_SPEED: 300
+        DetachmentID: 0
+        AccelerationMultiplier: 2.5
+   @288: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @293: ClassKey: collisionreactions
+        CollectionKey: roadblockcopsporthench
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @297: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 20000
+   @315: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copsporthench
+        TopSpeedMultiplier: 1.2999999523162842
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @316: ClassKey: collisionreactions
+        CollectionKey: copsporthench
+        TopSpeedMultiplier: 1.2999999523162842
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1.2000000476837158
+   @322: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @327: ClassKey: collisionreactions
+        CollectionKey: roadblockcopsporthench
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @331: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 20000
+   @349: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 1.6000000238418579
+        MAXIMUM_AI_SPEED: 280
+        DetachmentID: 0
+   @350: ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 1.6000000238418579
+        MAXIMUM_AI_SPEED: 280
+        DetachmentID: 0
+        AccelerationMultiplier: 1.0499999523162842
+   @356: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @361: ClassKey: collisionreactions
+        CollectionKey: roadblock
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @365: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 250
+   @383: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copghost
+        TopSpeedMultiplier: 1.1499999761581421
+        MAXIMUM_AI_SPEED: 310
+        DetachmentID: 0
+   @384: ClassKey: collisionreactions
+        CollectionKey: copghost
+        TopSpeedMultiplier: 1.1499999761581421
+        MAXIMUM_AI_SPEED: 310
+        DetachmentID: 0
+        AccelerationMultiplier: 1.0900000333786011
+   @390: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @395: ClassKey: collisionreactions
+        CollectionKey: roadblockcopghost
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @399: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 500
+   @417: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copcross
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @418: ClassKey: collisionreactions
+        CollectionKey: copcross
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1.5
+   @424: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @429: ClassKey: collisionreactions
+        CollectionKey: roadblock
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @433: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 100000
+   @451: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+   @452: ClassKey: collisionreactions
+        CollectionKey: cops
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 200
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @461: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copgto
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 275
+        DetachmentID: 0
+   @462: ClassKey: collisionreactions
+        CollectionKey: copgto
+        TopSpeedMultiplier: 2
+        MAXIMUM_AI_SPEED: 275
+        DetachmentID: 0
+        AccelerationMultiplier: 2.2000000476837158
+   @468: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @473: ClassKey: collisionreactions
+        CollectionKey: roadblockgto
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @477: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 2500
+   @495: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copgtoghost
+        TopSpeedMultiplier: 1.25
+        MAXIMUM_AI_SPEED: 350
+        DetachmentID: 0
+   @496: ClassKey: collisionreactions
+        CollectionKey: copgtoghost
+        TopSpeedMultiplier: 1.25
+        MAXIMUM_AI_SPEED: 350
+        DetachmentID: 0
+        AccelerationMultiplier: 1.1499999761581421
+   @502: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @507: ClassKey: collisionreactions
+        CollectionKey: roadblockgtoghost
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @511: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 5000
+   @529: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copgto
+        TopSpeedMultiplier: 1.2000000476837158
+        MAXIMUM_AI_SPEED: 325
+        DetachmentID: 0
+   @530: ClassKey: collisionreactions
+        CollectionKey: copgto
+        TopSpeedMultiplier: 1.2000000476837158
+        MAXIMUM_AI_SPEED: 325
+        DetachmentID: 0
+        AccelerationMultiplier: 1.1000000238418579
+   @536: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @541: ClassKey: collisionreactions
+        CollectionKey: roadblockgto
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @545: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 2500
+   @563: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: copsuvpatrol
+        TopSpeedMultiplier: 0.89999997615814209
+        MAXIMUM_AI_SPEED: 250
+        DetachmentID: 0
+   @564: ClassKey: collisionreactions
+        CollectionKey: copsuvpatrol
+        TopSpeedMultiplier: 0.89999997615814209
+        MAXIMUM_AI_SPEED: 250
+        DetachmentID: 0
+        AccelerationMultiplier: 1.0499999523162842
+   @570: PlayerCollisions:
+        Capacity: 2
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @575: ClassKey: collisionreactions
+        CollectionKey: roadblocksuvheavy
+        - Goal: 3965820082
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: coppit
+   @579: ClassKey: collisionreactions
+        CollectionKey: coppit
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 25000
+   @597: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: suvlight
+        TopSpeedMultiplier: 0.5
+        MAXIMUM_AI_SPEED: 50
+        DetachmentID: 0
+   @598: ClassKey: collisionreactions
+        CollectionKey: suvlight
+        TopSpeedMultiplier: 0.5
+        MAXIMUM_AI_SPEED: 50
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @604: PlayerCollisions:
+        Capacity: 1
+        Data:
+        - Goal: 1020858126
+        Reaction:
+        ClassKey: collisionreactions
+   @609: ClassKey: collisionreactions
+        CollectionKey: roadblocksuvlight
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 10000
+   @627: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: suvs
+        TopSpeedMultiplier: 1.5
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @628: ClassKey: collisionreactions
+        CollectionKey: suvs
+        TopSpeedMultiplier: 1.5
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1.5
+   @634: PlayerCollisions:
+        Capacity: 1
+        Data:
+        - Goal: 2656416483
+        Reaction:
+        ClassKey: collisionreactions
+   @639: ClassKey: collisionreactions
+        CollectionKey: roadblocksuvheavy
+        RepPointsForDestroying:
+        Capacity: 10
+        Data:
+        - 15000
+   @657: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: racers
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @658: ClassKey: collisionreactions
+        CollectionKey: racers
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+   @664: PlayerCollisions:
+        Capacity: 3
+        Data:
+        - Goal: 147904679
+        Reaction:
+        ClassKey: collisionreactions
+   @669: ClassKey: collisionreactions
+        CollectionKey: racing
+        - Goal: 266743591
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: touge
+   @673: ClassKey: collisionreactions
+        CollectionKey: touge
+        - Goal: 2407690039
+        Reaction:
+        ClassKey: collisionreactions
+        CollectionKey: touge
+   @677: ClassKey: collisionreactions
+        CollectionKey: touge
+        - ParentName: racers
+        Name: racer_truck
+        Data:
+        PlayerCollisionsDefault:
+   @682: PlayerCollisionsDefault:
+        ClassKey: collisionreactions
+        CollectionKey: racers_truck
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+   @683: ClassKey: collisionreactions
+        CollectionKey: racers_truck
+        TopSpeedMultiplier: 1
+        MAXIMUM_AI_SPEED: 400
+        DetachmentID: 0
+        AccelerationMultiplier: 1
+
+########## 5. GPCORE: Barriers: (глобальный) ##########
+   parent=race_bin_16                  cap=5 vals[:8]=['15000', '14000', '11000', '13000', '12000']
+   parent=race_bin_12                  cap=3 vals[:8]=['12000', '13000', '10000']
+   parent=race_bin_11                  cap=3 vals[:8]=['10000', '13000', '12000']
+   parent=race_bin_13                  cap=5 vals[:8]=['12000', '12000', '12000', '12000', '12000']
+   parent=race_bin_14                  cap=5 vals[:8]=['12000', '12000', '12000', '12000', '12000']
+   parent=race_bin_15                  cap=5 vals[:8]=['12000', '12000', '12000', '12000', '12000']
+   parent=race_bin_10                  cap=3 vals[:8]=['12000', '13000', '10000']
+   parent=race_bin_09                  cap=3 vals[:8]=['10000', '13000', '12000']
+   parent=area_rosewood                cap=7 vals[:8]=['4581', '4582', '4583', '4584', '4585', '4586', '4587']
+   parent=area_rockport                cap=5 vals[:8]=['4622', '4625', '4627', '4629', '4631']
+   parent=area_exotic                  cap=4 vals[:8]=['4575', '4573', '4574', '4637']
+   parent=area_muscle                  cap=6 vals[:8]=['4576', '4580', '4579', '4577', '4578', '4633']
+   parent=area_tuner                   cap=8 vals[:8]=['4565', '4566', '4567', '4569', '4570', '4571', '4572', '4578']
+   parent=area_camden                  cap=3 vals[:8]=['4617', '4619', '4621']
+   parent=area_casino                  cap=6 vals[:8]=['4549', '4550', '4551', '4563', '4564', '4635']
+   parent=tracks/reverse_tracks/track174_rev cap=16 vals[:8]=['-280', '-223', '-344', '281', '221', '-271', '-222', '-272']
+   parent=tracks/track214              cap=34 vals[:8]=['-1002', '-1102', '-1101', '-1001', '-1075', '-1105', '-1106', '1084']
+   parent=tracks/track210              cap=32 vals[:8]=['4024', '4023', '4022', '4020', '-4019', '-4035', '4036', '-4037']
+   parent=tracks/track211              cap=33 vals[:8]=['1066', '1013', '1012', '1071', '1033', '1030', '1031', '1072']
+   parent=tracks/track213              cap=27 vals[:8]=['3039', '3053', '-3022', '3021', '-3020', '-3030', '3044', '3006']
+   parent=tracks/track212              cap=28 vals[:8]=['218', '219', '-220', '-221', '222', '223', '224', '225']
+   parent=tracks/track223              cap=27 vals[:8]=['3073', '3074', '-3032', '-3010', '-3009', '3065', '3008', '3029']
+   parent=tracks/track22               cap=49 vals[:8]=['9102', '9105', '9113', '9075', '-9074', '9127', '9786', '-9030']
+   parent=tracks/track222              cap=7 vals[:8]=['-2012', '-2011', '-2010', '2015', '-2004', '2014', '2006']
+   parent=tracks/track221              cap=40 vals[:8]=['4507', '4505', '-4508', '-4506', '4527', '-4528', '4524', '-4523']
+   parent=tracks/track20               cap=24 vals[:8]=['-11010', '9327', '-9328', '-9352', '9354', '9359', '-9432', '9463']
+   parent=tracks/track200              cap=44 vals[:8]=['-3010', '3065', '3008', '-3009', '-3099', '3029', '3030', '3067']
+   parent=tracks/track194              cap=32 vals[:8]=['4074', '4076', '-4075', '4084', '4004', '4003', '-4002', '4001']
+   parent=tracks/track2                cap=68 vals[:8]=['-11011', '-11012', '-12006', '-12008', '12011', '12021', '-12025', '-12033']
+   parent=tracks/track207              cap=10 vals[:8]=['8020', '8027', '8025', '-8028', '-8024', '-8026', '-8005', '8023']
+   parent=tracks/track209              cap=23 vals[:8]=['3048', '3046', '-3047', '3010', '3012', '-3011', '3004', '3005']
+   parent=tracks/track208              cap=11 vals[:8]=['8016', '8018', '-8017', '8019', '-8020', '-8021', '-8001', '-8002']
+   parent=tracks/track21               cap=52 vals[:8]=['11009', '11010', '-11013', '-11014', '11015', '11021', '-11022', '-11033']
+   parent=tracks/track202              cap=18 vals[:8]=['4024', '4023', '4022', '4020', '-4019', '4070', '-4071', '-4069']
+   parent=tracks/track203              cap=8 vals[:8]=['3030', '3022', '3041', '3045', '3047', '3011', '3004', '3005']
+   parent=tracks/track204              cap=11 vals[:8]=['4034', '4007', '4004', '4005', '4069', '4071', '4087', '4073']
+   parent=tracks/track206              cap=8 vals[:8]=['8000', '-8001', '-8002', '8015', '8003', '-8005', '-8010', '8007']
+   parent=tracks/track24               cap=63 vals[:8]=['-9641', '-9640', '-9636', '9637', '-9608', '-9609', '-9589', '9588']
+   parent=tracks/track242              cap=22 vals[:8]=['-3035', '-3024', '-3025', '-3046', '3047', '-3048', '3049', '-3010']
+   parent=tracks/track240              cap=13 vals[:8]=['3015', '-3014', '-3016', '3017', '3018', '-3019', '3013', '3076']
+   parent=tracks/track239              cap=22 vals[:8]=['1075', '-1074', '1053', '-1055', '1052', '-1011', '-1012', '-1013']
+   parent=tracks/track243              cap=23 vals[:8]=['202', '-201', '-219', '220', '-217', '-215', '228', '-239']
+   parent=tracks/track23               cap=64 vals[:8]=['-9357', '-9366', '9365', '9386', '-9383', '9565', '9564', '9533']
+   parent=tracks/track232              cap=35 vals[:8]=['4077', '4078', '-4034', '-4079', '-4053', '4052', '4051', '4056']
+   parent=tracks/track230              cap=31 vals[:8]=['-1066', '1078', '1077', '1075', '1001', '1002', '1003', '1028']
+   parent=tracks/track231              cap=19 vals[:8]=['3046', '-3047', '3025', '-3045', '-3041', '-3030', '3044', '3006']
+   parent=tracks/track164              cap=28 vals[:8]=['9562', '9568', '9478', '-9488', '-9492', '-9466', '9462', '9459']
+   parent=tracks/track17               cap=45 vals[:8]=['-12036', '12037', '-30004', '-30007', '30008', '-30009', '-30013', '-30016']
+   parent=tracks/track169              cap=10 vals[:8]=['-9466', '-9463', '-9475', '-9472', '-9477', '-9488', '-9492', '-9485']
+   parent=tracks/track168              cap=23 vals[:8]=['-9418', '-9456', '-9459', '-9462', '9466', '9492', '9488', '-9478']
+   parent=tracks/track166              cap=6 vals[:8]=['9520', '9510', '9505', '9482', '9489', '9500']
+   parent=tracks/track165              cap=8 vals[:8]=['-9520', '-9505', '-9510', '11013', '-9500', '-9482', '-9489', '-4640']
+   parent=tracks/track167              cap=20 vals[:8]=['-9409', '-9567', '-9471', '-9473', '-9442', '-9436', '-9396', '-9391']
+   parent=tracks/track160              cap=31 vals[:8]=['-9565', '-9382', '-9380', '-9378', '9368', '-9367', '9362', '9404']
+   parent=tracks/track16               cap=62 vals[:8]=['9641', '9640', '9636', '-9637', '9608', '9609', '9589', '-9588']
+   parent=tracks/track158              cap=21 vals[:8]=['-9432', '-9782', '-9357', '-9366', '-9385', '9392', '-9393', '9460']
+   parent=tracks/track157              cap=16 vals[:8]=['11012', '9234', '-9235', '-9247', '-9334', '-9309', '-9354', '9352']
+   parent=tracks/track156              cap=27 vals[:8]=['-9423', '-9391', '9564', '9456', '-11001', '11018', '9816', '9358']
+   parent=tracks/track159              cap=31 vals[:8]=['9467', '-9463', '-9475', '-9472', '-9477', '9481', '9521', '9523']
+   parent=tracks/track161              cap=31 vals[:8]=['-9425', '9393', '-9392', '-9391', '9385', '-9365', '9366', '-9358']
+   parent=tracks/track162              cap=20 vals[:8]=['9567', '-9552', '-9553', '-9558', '-9523', '-9521', '-9481', '-9478']
+   parent=tracks/track163              cap=16 vals[:8]=['-9432', '-9782', '-9352', '9354', '9313', '-9312', '9332', '-9331']
+   parent=tracks/track19               cap=28 vals[:8]=['-9527', '-9528', '-9529', '-9530', '-9531', '-9327', '9328', '-9359']
+   parent=tracks/track190              cap=32 vals[:8]=['4024', '4023', '4022', '4020', '-4019', '-4035', '4036', '-4037']
+   parent=tracks/track187              cap=34 vals[:8]=['4077', '4078', '-4034', '-4079', '-4053', '4052', '4051', '4056']
+   parent=tracks/track186              cap=36 vals[:8]=['4037', '-4036', '4035', '4019', '-4020', '4021', '-4022', '-4023']
+   parent=tracks/track189              cap=26 vals[:8]=['-4079', '-4053', '-4033', '-4032', '4043', '-4042', '-4044', '-4045']
+   parent=tracks/track176              cap=19 vals[:8]=['253', '315', '-232', '-262', '288', '248', '263', '234']
+   parent=tracks/track177              cap=17 vals[:8]=['210', '220', '-250', '-213', '-299', '-219', '-347', '-346']
+   parent=tracks/track174              cap=16 vals[:8]=['280', '223', '344', '-281', '-221', '271', '222', '272']
+   parent=tracks/track175              cap=16 vals[:8]=['-290', '-238', '268', '-289', '239', '259', '-269', '-341']
+   parent=tracks/track185              cap=32 vals[:8]=['4043', '-4042', '-4044', '4022', '-4045', '-4021', '-4048', '-4012']
+   parent=tracks/track182              cap=23 vals[:8]=['4014', '-4016', '4018', '4017', '4002', '-4003', '-4004', '4006']
+   parent=tracks/track37               cap=36 vals[:8]=['-9125', '9124', '9136', '-9137', '-9156', '9155', '9164', '-9163']
+   parent=tracks/track36               cap=46 vals[:8]=['9272', '9269', '-9275', '9279', '-9303', '-9243', '9242', '-9234']
+   parent=tracks/track38               cap=34 vals[:8]=['9357', '9431', '-9779', '-9780', '-11009', '9577', '9580', '9581']
+   parent=tracks/drag/drag_15          cap=2 vals[:8]=['335', '-337']
+   parent=tracks/track132              cap=28 vals[:8]=['9210', '-9212', '-9213', '-9253', '9208', '9200', '9188', '9181']
+   parent=tracks/track358              cap=5 vals[:8]=['30002', '-30005', '30013', '30079', '-30247']
+   parent=tracks/track39               cap=69 vals[:8]=['-9813', '-9607', '-9812', '-9226', '9227', '9221', '-9177', '-9010']
+   parent=tracks/drag/drag_20          cap=2 vals[:8]=['-30188', '30245']
+   parent=tracks/drag/drag_21          cap=2 vals[:8]=['11033', '-11034']
+   parent=tracks/track4                cap=50 vals[:8]=['11003', '-11010', '-11013', '11025', '-12007', '12010', '-12011', '12012']
+   parent=tracks/track131              cap=26 vals[:8]=['-30024', '30086', '30176', '30267', '30146', '-30097', '-30299', '30258']
+   parent=tracks/track130              cap=23 vals[:8]=['-9366', '9365', '9386', '-9383', '9565', '9564', '9533', '9532']
+   parent=tracks/drag/drag_19          cap=12 vals[:8]=['-11000', '-11016', '-11017', '-11018', '-11020', '-11028', '9526', '9552']
+   parent=tracks/drag/drag_06          cap=10 vals[:8]=['-12001', '9724', '-9725', '9738', '-9746', '9747', '9754', '-9755']
+   parent=tracks/track138              cap=28 vals[:8]=['-30139', '-30148', '-30142', '-30136', '-30006', '-30174', '-30286', '-30017']
+   parent=tracks/track137              cap=24 vals[:8]=['-9533', '-9532', '-9314', '9315', '-9247', '-9236', '9343', '-9350']
+   parent=tracks/track355              cap=6 vals[:8]=['-30017', '-30019', '-30136', '30224', '-30245', '30249']
+   parent=tracks/track354              cap=12 vals[:8]=['30112', '-30113', '-30117', '-30118', '-30121', '30184', '30185', '30186']
+   parent=tracks/drag/drag_05          cap=3 vals[:8]=['12024', '9710', '-9711']
+   parent=tracks/track136              cap=14 vals[:8]=['-9425', '9385', '-9365', '9415', '-11006', '-9448', '9445', '9439']
+   parent=tracks/drag/drag_09          cap=4 vals[:8]=['1025', '-1026', '-1109', '-1110']
+   parent=tracks/track133              cap=31 vals[:8]=['-9255', '9241', '-9240', '-9309', '-9334', '9352', '-9354', '9782']
+   parent=tracks/track357              cap=13 vals[:8]=['-1001', '-1002', '1017', '1018', '1021', '-1075', '-1083', '1087']
+   parent=tracks/drag/drag_10          cap=10 vals[:8]=['1131', '-1132', '1133', '-1134', '4505', '-4506', '4507', '-4508']
+   parent=tracks/track135              cap=40 vals[:8]=['-9557', '-9558', '9568', '-9471', '-9473', '9444', '9447', '-9449']
+   parent=tracks/drag/drag_08          cap=15 vals[:8]=['218', '219', '-220', '-221', '222', '223', '224', '-259']
+   parent=tracks/track356              cap=33 vals[:8]=['-30034', '30035', '30036', '-30037', '-30044', '30045', '30047', '-30048']
+   parent=tracks/track134              cap=20 vals[:8]=['-9125', '9136', '-9137', '-9159', '9149', '9204', '-9196', '9201']
+   parent=tracks/track122              cap=26 vals[:8]=['9001', '9147', '9204', '9199', '-9034', '-9046', '9085', '9124']
+   parent=tracks/track121              cap=33 vals[:8]=['-9144', '-9151', '9013', '-9012', '-9178', '9213', '9212', '9211']
+   parent=tracks/drag/drag_proto_01    cap=3 vals[:8]=['4564', '9511', '-9512']
+   parent=tracks/track49               cap=25 vals[:8]=['9565', '-9553', '-9558', '-9557', '9568', '-9471', '-9473', '-9442']
+   parent=tracks/track48               cap=36 vals[:8]=['-30133', '30081', '30140', '-30017', '30016', '-30015', '-30002', '-30141']
+   parent=tracks/track5                cap=37 vals[:8]=['11019', '-30002', '-30015', '30016', '-30017', '-30021', '-30028', '-30029']
+   parent=tracks/track123              cap=25 vals[:8]=['-9218', '-9181', '9182', '9187', '-9195', '-9208', '9253', '9213']
+   parent=tracks/track50               cap=30 vals[:8]=['-9214', '-9216', '9275', '9273', '9268', '9267', '9258', '9257']
+   parent=tracks/track52               cap=24 vals[:8]=['-9695', '9694', '9773', '9765', '-9766', '9585', '-9584', '-9577']
+   parent=tracks/track53               cap=21 vals[:8]=['9045', '-9204', '-9199', '9208', '-9253', '9214', '9216', '-9275']
+   parent=tracks/track120              cap=40 vals[:8]=['30139', '30148', '30142', '30108', '30189', '30136', '30006', '-30109']
+   parent=tracks/track51               cap=26 vals[:8]=['9695', '-9694', '-9773', '-9765', '9766', '-9585', '9584', '9577']
+   parent=tracks/escape/escape_1       cap=37 vals[:8]=['1024', '-1025', '1026', '1077', '1078', '11036', '11039', '11041']
+   parent=tracks/track128              cap=19 vals[:8]=['9125', '-9136', '9137', '9159', '-9149', '-9204', '9196', '-9201']
+   parent=tracks/track42               cap=46 vals[:8]=['-9272', '-9269', '9275', '-9279', '9303', '9243', '-9242', '9234']
+   parent=tracks/drag/drag_22          cap=12 vals[:8]=['-12028', '-12029', '-12030', '-12031', '12034', '-12036', '12037', '12039']
+   parent=tracks/track127              cap=27 vals[:8]=['30024', '-30025', '-30029', '-30031', '-30040', '-30050', '-30051', '-30052']
+   parent=tracks/track41               cap=54 vals[:8]=['9580', '9584', '-9585', '-9582', '9577', '9435', '9465', '-9492']
+   parent=tracks/track40               cap=74 vals[:8]=['9813', '9607', '9812', '9226', '-9227', '-9221', '9177', '9010']
+   parent=tracks/track129              cap=35 vals[:8]=['-9523', '-9391', '9393', '-9532', '-11006', '-11010', '9561', '-9533']
+   parent=tracks/track13               cap=35 vals[:8]=['9341', '-9342', '9339', '-11019', '-9233', '9232', '9220', '9225']
+   parent=tracks/track43               cap=11 vals[:8]=['9188', '9204', '-9796', '-9148', '9147', '-9144', '-9133', '-9196']
+   parent=tracks/track124              cap=36 vals[:8]=['-9330', '-9308', '-9241', '9240', '9255', '9185', '9218', '-9232']
+   parent=tracks/track45               cap=29 vals[:8]=['-9565', '9553', '9558', '-9568', '9471', '9473', '9442', '9436']
+   parent=tracks/track47               cap=25 vals[:8]=['-12003', '-9239', '-9312', '9313', '-9331', '9332', '-9339', '-9346']
+   parent=tracks/track46               cap=28 vals[:8]=['9214', '9216', '-9275', '-9268', '-9267', '-9258', '9209', '-9040']
+   parent=tracks/track126              cap=23 vals[:8]=['9366', '-9365', '-9386', '9383', '-9565', '-9564', '-9533', '-9532']
+   parent=tracks/track44               cap=42 vals[:8]=['-9639', '9638', '-9634', '9635', '-9607', '9606', '-9611', '-9594']
+   parent=tracks/track125              cap=5 vals[:8]=['9094', '10063', '9801', '-9074', '9075']
+   parent=tracks/drag/drag_23          cap=12 vals[:8]=['-12028', '-12029', '-12030', '-12031', '12034', '-12036', '12037', '12039']
+   parent=tracks/track332              cap=14 vals[:8]=['-220', '219', '222', '-221', '223', '224', '-226', '225']
+   parent=tracks/track151              cap=29 vals[:8]=['-9466', '11013', '-9510', '-9505', '-9523', '11025', '9561', '-9558']
+   parent=tracks/track152              cap=17 vals[:8]=['-9327', '9328', '-9359', '-9354', '9352', '9782', '9432', '-9465']
+   parent=tracks/track330              cap=26 vals[:8]=['202', '-201', '223', '224', '225', '-226', '254', '-263']
+   parent=tracks/camden/oktober_1      cap=17 vals[:8]=['30001', '-30026', '30029', '30032', '30038', '-30039', '30043', '30056']
+   parent=tracks/camden/track346       cap=16 vals[:8]=['30087', '30106', '30109', '-30112', '30180', '30181', '30182', '30201']
+   parent=tracks/track153              cap=29 vals[:8]=['9354', '-9352', '9359', '-9531', '-9530', '-9529', '-9528', '-9527']
+   parent=tracks/track333              cap=8 vals[:8]=['8000', '-8001', '-8002', '8015', '8003', '-8005', '-8010', '8007']
+   parent=tracks/track15               cap=43 vals[:8]=['-9614', '-9579', '-9780', '9431', '9357', '9370', '-9362', '9405']
+   parent=tracks/track335              cap=12 vals[:8]=['-228', '-229', '230', '-231', '-232', '-235', '-236', '237']
+   parent=tracks/track336              cap=22 vals[:8]=['290', '270', '289', '-239', '-296', '-286', '276', '-293']
+   parent=tracks/track150              cap=21 vals[:8]=['-9393', '9392', '-9415', '9425', '-9439', '-9445', '-9449', '-9452']
+   parent=tracks/track334              cap=24 vals[:8]=['-218', '238', '220', '250', '291', '251', '292', '202']
+   parent=tracks/camden/track347       cap=18 vals[:8]=['30001', '30031', '-30032', '-30043', '30060', '30062', '-30069', '-30132']
+   parent=tracks/track325              cap=25 vals[:8]=['233', '319', '296', '236', '246', '266', '243', '311']
+   parent=tracks/track323              cap=12 vals[:8]=['224', '201', '202', '274', '225', '306', '207', '229']
+   parent=tracks/track324              cap=23 vals[:8]=['213', '290', '210', '250', '270', '289', '209', '4596']
+   parent=tracks/track154              cap=20 vals[:8]=['9380', '9565', '9564', '9533', '9532', '9316', '9335', '9817']
+   parent=tracks/track33               cap=21 vals[:8]=['-30105', '-30114', '-30119', '30122', '-30124', '-30187', '30197', '30206']
+   parent=tracks/track329              cap=14 vals[:8]=['210', '201', '-202', '-209', '203', '-204', '205', '-206']
+   parent=tracks/track205              cap=2 vals[:8]=['5000', '5001']
+   parent=tracks/track349              cap=2 vals[:8]=['5000', '5001']
+   parent=tracks/meetingplace/football_stadium cap=2 vals[:8]=['12047', '12048']
+   parent=tracks/exotic/overlook       cap=2 vals[:8]=['-12066', '-12068']
+   parent=tracks/rockport/arena_tp_001 cap=20 vals[:8]=['11025', '11027', '4564', '4567', '4579', '4620', '9328', '9358']
+   parent=tracks/track143              cap=28 vals[:8]=['-9305', '9289', '9216', '9214', '9251', '-9250', '9185', '9218']
+   parent=tracks/track35               cap=20 vals[:8]=['30148', '30075', '-30084', '30097', '30085', '-30255', '-30274', '30296']
+   parent=tracks/track351              cap=12 vals[:8]=['11046', '9482', '-9521', '9525', '9527', '9528', '9529', '-9530']
+   parent=tracks/track350              cap=20 vals[:8]=['-203', '204', '-205', '206', '-239', '-266', '-275', '279']
+   parent=tracks/track144              cap=31 vals[:8]=['9565', '9380', '-9374', '9378', '-9368', '9367', '-9362', '-9404']
+   parent=tracks/track346              cap=22 vals[:8]=['-12049', '-12050', '-12051', '-12052', '-205', '206', '-207', '-239']
+   parent=tracks/track348              cap=20 vals[:8]=['-203', '204', '-205', '206', '-239', '-266', '-275', '279']
+   parent=tracks/track347              cap=20 vals[:8]=['-203', '204', '-205', '206', '-239', '-266', '-275', '279']
+   parent=tracks/track142              cap=30 vals[:8]=['9527', '9528', '9529', '9530', '9531', '-9330', '-9308', '9240']
+   parent=tracks/track353              cap=15 vals[:8]=['11023', '11026', '-11042', '-9482', '9521', '-9525', '9527', '9528']
+   parent=tracks/track140              cap=24 vals[:8]=['9533', '9532', '9314', '-9315', '9247', '9236', '-9343', '9350']
+   parent=tracks/track139              cap=22 vals[:8]=['9350', '9355', '9359', '9334', '9309', '9240', '-9241', '9248']
+   parent=tracks/track14               cap=6 vals[:8]=['9694', '-9695', '9773', '-9766', '9765', '9582']
+   parent=tracks/track141              cap=31 vals[:8]=['-9147', '9148', '9144', '-9134', '9131', '-9123', '-9030', '9161']
+   parent=tracks/drag/drag_02          cap=5 vals[:8]=['30036', '-30037', '-30050', '-30051', '-30052']
+   parent=tracks/track345              cap=6 vals[:8]=['-278', '-205', '279', '-281', '-277', '280']
+   parent=tracks/track34               cap=21 vals[:8]=['-30148', '-30075', '30084', '-30097', '-30085', '30255', '30274', '-30296']
+   parent=tracks/track339              cap=19 vals[:8]=['-247', '-233', '-234', '246', '245', '-243', '-228', '215']
+   parent=tracks/track148              cap=33 vals[:8]=['9616', '9576', '9393', '-9365', '9339', '9239', '-9452', '-9471']
+   parent=tracks/community/xmas_1      cap=55 vals[:8]=['11054', '-12001', '-12006', '12009', '-12011', '236', '-237', '-247']
+   parent=tracks/track337              cap=19 vals[:8]=['208', '207', '-206', '205', '-253', '224', '223', '-226']
+   parent=tracks/community/halloween_1 cap=60 vals[:8]=['-11009', '-11045', '-11047', '12001', '12006', '-12045', '-12046', '30063']
+   parent=tracks/track338              cap=26 vals[:8]=['-213', '-290', '210', '-250', '-270', '-289', '-209', '-266']
+   parent=tracks/track149              cap=36 vals[:8]=['9616', '-9234', '11040', '-11041', '9235', '9471', '-9395', '9394']
+   parent=tracks/track340              cap=7 vals[:8]=['-242', '-233', '-234', '-241', '297', '298', '-341']
+   parent=tracks/track145              cap=9 vals[:8]=['9196', '-9201', '-9204', '9796', '9148', '-9147', '9144', '9133']
+   parent=tracks/community/xmas_2      cap=40 vals[:8]=['-11054', '-12009', '12011', '-236', '237', '247', '257', '-258']
+   parent=tracks/track341              cap=10 vals[:8]=['8020', '8027', '8025', '-8028', '-8024', '-8026', '-8005', '8023']
+   parent=tracks/track147              cap=21 vals[:8]=['-9508', '9522', '-9532', '-9316', '-9335', '-9558', '9563', '-9533']
+   parent=tracks/track146              cap=29 vals[:8]=['-11032', '9475', '-9523', '9456', '-11001', '-11010', '9561', '-11026']
+   parent=tracks/track342              cap=26 vals[:8]=['-248', '-247', '-264', '-267', '-268', '269', '-259', '-261']
+   parent=tracks/track9                cap=101 vals[:8]=['-9275', '9216', '9214', '9577', '9580', '9581', '9588', '9723']
+   parent=tracks/silverton/track181    cap=17 vals[:8]=['-4105', '-4023', '4027', '-4106', '-4024', '-4028', '-4022', '4029']
+   parent=tracks/escape/escape_mansion cap=28 vals[:8]=['1034', '1035', '-1036', '1037', '-1038', '1091', '1131', '-1132']
+   parent=tracks/track89               cap=14 vals[:8]=['-30248', '30186', '-30229', '30286', '30196', '30184', '-30197', '30114']
+   parent=tracks/silverton/track184    cap=21 vals[:8]=['4010', '-4040', '-4041', '-4034', '-4033', '-4032', '4043', '-4042']
+   parent=tracks/silverton/track183    cap=29 vals[:8]=['-4018', '4009', '4005', '4010', '-4028', '-4006', '-4102', '-4002']
+   parent=tracks/escape/escape_precinct cap=27 vals[:8]=['12015', '-12017', '-12018', '12019', '12040', '-12043', '12049', '9586']
+   parent=tracks/track91               cap=32 vals[:8]=['9220', '9231', '-9607', '9636', '-9637', '-9700', '9702', '9705']
+   parent=tracks/track92               cap=43 vals[:8]=['-11019', '30002', '30015', '30017', '-30020', '30023', '-30030', '30033']
+   parent=tracks/silverton/track178    cap=21 vals[:8]=['-4001', '4002', '-4005', '4006', '-4004', '-4003', '-4007', '-4008']
+   parent=tracks/track90               cap=22 vals[:8]=['-9527', '-9528', '-9529', '-9530', '-9531', '9331', '-9332', '9312']
+   parent=tracks/track88               cap=24 vals[:8]=['-9672', '9687', '-9686', '-9677', '9678', '9755', '-9754', '-9649']
+   parent=tracks/silverton/track193    cap=31 vals[:8]=['4023', '4024', '-4021', '4022', '4020', '-4019', '-4035', '-4037']
+   parent=tracks/track81               cap=41 vals[:8]=['-9516', '-9506', '-9522', '9536', '-9563', '9532', '-9315', '9314']
+   parent=tracks/silverton/track192    cap=29 vals[:8]=['4024', '4023', '4022', '4020', '-4019', '4014', '-4016', '-4015']
+   parent=tracks/track82               cap=49 vals[:8]=['9207', '-9248', '9249', '9241', '-9240', '-9309', '-9334', '-9359']
+   parent=tracks/track8                cap=34 vals[:8]=['-9221', '9177', '9010', '-9016', '9785', '-9784', '9074', '-9075']
+   parent=tracks/silverton/track241    cap=29 vals[:8]=['4024', '4023', '4022', '4020', '-4019', '4014', '-4016', '-4015']
+   parent=tracks/track80               cap=23 vals[:8]=['9045', '-9028', '9020', '-9009', '9014', '-9011', '-9794', '-9042']
+   parent=tracks/silverton/track198    cap=29 vals[:8]=['-4027', '-4010', '-4101', '4028', '4083', '-4011', '-4029', '4034']
+   parent=tracks/track83               cap=40 vals[:8]=['9431', '-9780', '9577', '9584', '-9585', '-9582', '-9765', '9766']
+   parent=tracks/silverton/track188    cap=31 vals[:8]=['-4027', '-4101', '4028', '4102', '4083', '-4111', '4046', '4038']
+   parent=tracks/silverton/track191    cap=29 vals[:8]=['4067', '-4061', '-4025', '-4022', '-4023', '-4024', '4068', '4069']
+   parent=tracks/track87               cap=6 vals[:8]=['-9694', '9695', '-9773', '9766', '-9765', '-9582']
+   parent=tracks/track86               cap=39 vals[:8]=['-9619', '-9667', '-9639', '-9634', '9608', '9609', '-9602', '9601']
+   parent=tracks/track84               cap=44 vals[:8]=['9216', '9214', '-9250', '9251', '9180', '9178', '9176', '9228']
+   parent=tracks/track85               cap=40 vals[:8]=['9557', '9558', '-9568', '9471', '9473', '-9444', '-9447', '9449']
+   parent=tracks/escape/escape_6       cap=30 vals[:8]=['12049', '12050', '12051', '12052', '12053', '12054', '-12055', '209']
+   parent=tracks/noob6                 cap=11 vals[:8]=['218', '-238', '-261', '-228', '314', '348', '215', '286']
+   parent=tracks/track99               cap=46 vals[:8]=['9785', '-9784', '-9016', '9010', '9177', '-9221', '9226', '-9227']
+   parent=tracks/reverse_tracks/track176_rev cap=20 vals[:8]=['205', '223', '224', '225', '-226', '232', '-234', '235']
+   parent=tracks/reverse_tracks/track159_rev cap=31 vals[:8]=['-11000', '-11010', '-11016', '-11017', '-11018', '-11020', '11025', '11027']
+   parent=tracks/reverse_tracks/track175_rev cap=16 vals[:8]=['236', '-237', '238', '-239', '-247', '-259', '-264', '-267']
+   parent=tracks/reverse_tracks/track177_rev cap=17 vals[:8]=['209', '-210', '213', '-214', '218', '219', '-220', '229']
+   parent=tracks/track94               cap=39 vals[:8]=['9619', '9667', '9639', '9634', '-9608', '-9609', '9602', '-9601']
+   parent=tracks/reverse_tracks/track338_rev cap=26 vals[:8]=['213', '290', '-210', '250', '270', '289', '209', '266']
+   parent=tracks/reverse_tracks/track336_rev cap=22 vals[:8]=['215', '-228', '239', '-241', '247', '248', '264', '-270']
+   parent=tracks/reverse_tracks/track77_rev cap=48 vals[:8]=['11047', '-12009', '12011', '12021', '-12025', '-12033', '12034', '-12035']
+   parent=tracks/escape/escape_test    cap=25 vals[:8]=['-11019', '11045', '-206', '207', '-236', '237', '-238', '239']
+   parent=tracks/escape/escape_underground cap=40 vals[:8]=['12003', '12006', '-12015', '12017', '12018', '-12019', '12024', '-12040']
+   parent=tracks/track93               cap=27 vals[:8]=['9356', '-9350', '9339', '9239', '-9617', '-9735', '9698', '9773']
+   parent=tracks/track95               cap=41 vals[:8]=['-9034', '9032', '-9031', '-9007', '-9794', '-9058', '-9059', '9077']
+   parent=tracks/noob5                 cap=10 vals[:8]=['-250', '232', '-293', '-248', '323', '-294', '235', '256']
+   parent=tracks/track97               cap=22 vals[:8]=['-9253', '9208', '-9199', '-9204', '9796', '9148', '-9147', '9144']
+   parent=tracks/reverse_tracks/track291_rev cap=20 vals[:8]=['-1011', '-1012', '-1013', '-1014', '1015', '-1016', '1047', '1048']
+   parent=tracks/track98               cap=9 vals[:8]=['-9801', '9074', '-9075', '-9113', '-9105', '-9102', '10048', '9099']
+   parent=tracks/reverse_tracks/track335_rev cap=12 vals[:8]=['228', '229', '-230', '231', '232', '235', '236', '-237']
+   parent=tracks/track96               cap=56 vals[:8]=['-9039', '9038', '-9035', '-9034', '9032', '-9031', '-9007', '-9794']
+   parent=tracks/track114              cap=34 vals[:8]=['-9305', '9298', '9302', '9216', '9214', '9252', '9241', '-9240']
+   parent=tracks/track61               cap=36 vals[:8]=['30115', '-30117', '-30118', '30119', '30186', '30185', '30184', '30196']
+   parent=tracks/track63               cap=55 vals[:8]=['9580', '9584', '-9585', '-9582', '9577', '9435', '9465', '-9492']
+   parent=tracks/track62               cap=28 vals[:8]=['11011', '11012', '30075', '-30084', '30085', '-30093', '30094', '30095']
+   parent=tracks/track116              cap=30 vals[:8]=['9459', '9456', '9418', '9405', '-9362', '9357', '9782', '-9465']
+   parent=tracks/track6                cap=69 vals[:8]=['9522', '-9505', '-9510', '-9500', '-9489', '-9478', '9567', '9566']
+   parent=tracks/track60               cap=48 vals[:8]=['9209', '9039', '-9038', '9035', '9034', '-9032', '9031', '9007']
+   parent=tracks/track115              cap=30 vals[:8]=['-9531', '-9330', '-9308', '-9241', '9240', '9255', '-9184', '9196']
+   parent=tracks/track113              cap=43 vals[:8]=['-9357', '9365', '-9366', '-9385', '-9390', '9391', '-9393', '9392']
+   parent=tracks/track110              cap=39 vals[:8]=['-9269', '-9276', '-9304', '9245', '-9184', '9193', '-9201', '9196']
+   parent=tracks/track66               cap=21 vals[:8]=['-30041', '30050', '30051', '30052', '-30063', '30070', '-30071', '30098']
+   parent=tracks/escape/escape_3       cap=59 vals[:8]=['-1003', '1005', '-1011', '-1012', '-1013', '1031', '1052', '1053']
+   parent=tracks/track67               cap=18 vals[:8]=['9215', '9217', '-9302', '-9298', '-9294', '9305', '-9276', '-9272']
+   parent=tracks/track64               cap=55 vals[:8]=['-11000', '-11001', '11002', '-11007', '-11008', '-11013', '-11020', '11023']
+   parent=tracks/track112              cap=12 vals[:8]=['-9184', '-9188', '-9200', '9206', '-9172', '-9040', '-9211', '-9212']
+   parent=tracks/track111              cap=56 vals[:8]=['30179', '30056', '30139', '30148', '-30108', '30176', '-30239', '-30177']
+   parent=tracks/track65               cap=32 vals[:8]=['9338', '11031', '9380', '9233', '-30037', '30036', '-30034', '-11001']
+   parent=tracks/escape/escape_2       cap=40 vals[:8]=['-12007', '-12011', '-12047', '-30004', '-30013', '30019', '-30076', '-30129']
+   parent=tracks/track56               cap=61 vals[:8]=['9667', '-9644', '9645', '9643', '9642', '9695', '-9694', '-9773']
+   parent=tracks/track55               cap=18 vals[:8]=['9425', '-9385', '-9339', '-9343', '-9341', '11006', '-9439', '9350']
+   parent=tracks/track57               cap=23 vals[:8]=['9684', '-9738', '-9751', '-9735', '-9617', '-9238', '9218', '9185']
+   parent=tracks/track54               cap=43 vals[:8]=['-9181', '9182', '9196', '9796', '-9147', '9148', '9144', '9133']
+   parent=tracks/track12               cap=25 vals[:8]=['9585', '-9584', '9582', '-9580', '9434', '-9435', '9467', '9462']
+   parent=tracks/track118              cap=11 vals[:8]=['9226', '-9227', '-9221', '9177', '9010', '-9016', '9785', '-9784']
+   parent=tracks/track119              cap=36 vals[:8]=['-9338', '-9516', '-11031', '-9380', '-9233', '30037', '9523', '-30036']
+   parent=tracks/track58               cap=23 vals[:8]=['-9045', '9028', '-9020', '9009', '-9014', '9011', '9794', '9042']
+   parent=tracks/track117              cap=16 vals[:8]=['9216', '9214', '9218', '9237', '9243', '-9242', '9303', '9302']
+   parent=tracks/track59               cap=36 vals[:8]=['12009', '12010', '-12011', '12041', '-12042', '-30111', '-30211', '9237']
+   parent=tracks/track10               cap=98 vals[:8]=['9354', '-9352', '9359', '9313', '-9312', '9332', '-9331', '9532']
+   parent=tracks/track100              cap=36 vals[:8]=['9330', '9308', '9241', '-9240', '-9255', '-9185', '-9218', '9232']
+   parent=tracks/track77               cap=47 vals[:8]=['-11047', '12009', '-12011', '-12021', '12025', '12033', '-12034', '12035']
+   parent=tracks/track76               cap=20 vals[:8]=['-9647', '9649', '9672', '9677', '-9678', '9692', '-9684', '9738']
+   parent=tracks/track74               cap=41 vals[:8]=['9034', '-9032', '9031', '9007', '9794', '9058', '9059', '-9077']
+   parent=tracks/track73               cap=45 vals[:8]=['9516', '9506', '9522', '-9536', '9563', '-9532', '9315', '-9314']
+   parent=tracks/track75               cap=20 vals[:8]=['-9567', '9552', '9553', '9558', '9523', '9521', '9481', '9478']
+   parent=tracks/track101              cap=22 vals[:8]=['-9477', '9471', '9473', '9442', '9436', '-9410', '9409', '9394']
+   parent=tracks/track78               cap=37 vals[:8]=['-12001', '-12025', '12034', '-12036', '12037', '-12038', '12039', '-12041']
+   parent=tracks/track79               cap=26 vals[:8]=['9527', '9528', '9529', '9530', '9531', '-9331', '9332', '-9312']
+   parent=tracks/silverton/track244    cap=31 vals[:8]=['4067', '-4061', '4081', '-4025', '-4022', '-4023', '-4024', '4068']
+   parent=tracks/escape/escape_5       cap=83 vals[:8]=['11009', '-11023', '11047', '11060', '-12001', '-12006', '12034', '-12035']
+   parent=tracks/test/test_circuit     cap=8 vals[:8]=['-12003', '-12024', '-9650', '9672', '-9680', '-9704', '9705', '-9710']
+   parent=tracks/track102              cap=47 vals[:8]=['9016', '-9010', '-9177', '9221', '-9226', '9227', '-9594', '9595']
+   parent=tracks/track107              cap=6 vals[:8]=['9520', '9503', '-9481', '9480', '9477', '-11010']
+   parent=tracks/track108              cap=37 vals[:8]=['9357', '-9365', '9366', '9385', '9390', '-9391', '9393', '-9392']
+   parent=tracks/track106              cap=31 vals[:8]=['-9459', '-9456', '-9418', '9420', '9455', '-9405', '9362', '-9357']
+   parent=tracks/track69               cap=41 vals[:8]=['-9527', '-9528', '-9529', '-9530', '-9531', '9331', '-9332', '9312']
+   parent=tracks/track11               cap=31 vals[:8]=['9520', '9503', '9480', '-9481', '9477', '-9471', '-9473', '-9442']
+   parent=tracks/track109              cap=21 vals[:8]=['-9350', '-9355', '-9359', '-9334', '-9309', '-9240', '9241', '-9248']
+   parent=tracks/track68               cap=66 vals[:8]=['9667', '9644', '-9645', '-9643', '-9642', '-9695', '9694', '9773']
+   parent=tracks/track7                cap=26 vals[:8]=['-9700', '-9643', '-9645', '-9663', '-9669', '9667', '-9655', '-9632']
+   parent=tracks/track71               cap=32 vals[:8]=['-9577', '-9584', '9585', '9765', '-9766', '9773', '-9695', '9694']
+   parent=tracks/track72               cap=53 vals[:8]=['9580', '9584', '-9585', '-9582', '9577', '9435', '9465', '-9492']
+   parent=tracks/track103              cap=29 vals[:8]=['-11032', '9456', '9462', '11026', '-9478', '9370', '9488', '9418']
+   parent=tracks/track105              cap=31 vals[:8]=['9147', '-9148', '-9144', '-9131', '9123', '9030', '-9161', '-9022']
+   parent=tracks/escape/escape_4       cap=42 vals[:8]=['11000', '-11003', '-11004', '-11005', '-11016', '-11017', '-11018', '11020']
+   parent=tracks/track70               cap=24 vals[:8]=['-9684', '9738', '9751', '9735', '9617', '9238', '-9218', '-9185']
+   parent=tracks/track104              cap=16 vals[:8]=['-9738', '9684', '-9692', '-9677', '9678', '-9672', '9650', '-9715']
+   parent=tracks/track3                cap=36 vals[:8]=['-11000', '-11001', '11002', '-11003', '-11004', '-11005', '-11006', '-11020']
+   parent=tracks/track299              cap=34 vals[:8]=['-1002', '-1102', '-1101', '-1001', '-1075', '-1105', '-1106', '1084']
+   parent=tracks/track296              cap=24 vals[:8]=['1026', '-1025', '1078', '1077', '1075', '1001', '1002', '-1060']
+   parent=tracks/track294              cap=31 vals[:8]=['-1066', '1078', '1077', '1075', '1001', '1002', '1003', '1028']
+   parent=tracks/track295              cap=28 vals[:8]=['-1019', '1018', '1017', '1036', '-1035', '1047', '-1046', '1010']
+   parent=tracks/track303              cap=11 vals[:8]=['-8015', '-8012', '-8013', '8024', '8028', '-8025', '-8027', '8008']
+   parent=tracks/track302              cap=11 vals[:8]=['8016', '8018', '-8017', '8019', '-8020', '-8021', '-8001', '-8002']
+   parent=tracks/track30               cap=23 vals[:8]=['9632', '9655', '9669', '-9667', '9663', '9671', '9645', '-9644']
+   parent=tracks/track301              cap=9 vals[:8]=['-8002', '-8031', '-8032', '-8024', '-8026', '-8005', '8030', '8023']
+   parent=tracks/track293              cap=33 vals[:8]=['1066', '1013', '1012', '1071', '1033', '1030', '1031', '1072']
+   parent=tracks/track284              cap=14 vals[:8]=['-1002', '-1001', '1000', '-1007', '1008', '-1006', '-1005', '1004']
+   parent=tracks/track286              cap=18 vals[:8]=['-1001', '1000', '1031', '1072', '1060', '-1002', '-1095', '1099']
+   parent=tracks/track285              cap=21 vals[:8]=['-1036', '1080', '-1061', '-1062', '1013', '-1063', '1066', '-1067']
+   parent=tracks/track283              cap=27 vals[:8]=['3039', '3053', '-3022', '3021', '-3020', '-3030', '3044', '3006']
+   parent=tracks/track280              cap=19 vals[:8]=['-3030', '-3020', '3021', '-3022', '-3023', '3024', '3025', '-3026']
+   parent=tracks/track282              cap=34 vals[:8]=['-3053', '-3039', '3054', '-3055', '-3001', '-3002', '-3056', '-3006']
+   parent=tracks/track281              cap=19 vals[:8]=['3050', '3022', '3023', '-3024', '-3025', '-3046', '3047', '-3048']
+   parent=tracks/track290              cap=19 vals[:8]=['1009', '1025', '-1026', '-1024', '1022', '1021', '1018', '1017']
+   parent=tracks/track292              cap=12 vals[:8]=['-1062', '-1036', '-1038', '1037', '-1041', '1042', '1043', '-1010']
+   parent=tracks/track291              cap=21 vals[:8]=['1079', '1050', '1016', '1013', '1012', '1011', '1055', '1069']
+   parent=tracks/track29               cap=38 vals[:8]=['-9357', '-9431', '9779', '9780', '11009', '-9577', '-9580', '-9581']
+   parent=tracks/track288              cap=19 vals[:8]=['1044', '1043', '1046', '1079', '1016', '1014', '1013', '1050']
+   parent=tracks/track287              cap=18 vals[:8]=['1010', '1041', '1038', '1036', '1033', '1030', '1031', '-1043']
+   parent=tracks/track289              cap=22 vals[:8]=['1075', '-1074', '1053', '-1055', '1052', '-1011', '-1012', '-1013']
+   parent=tracks/track32               cap=32 vals[:8]=['30026', '-30032', '-30043', '-30056', '30057', '-30065', '30066', '30078']
+   parent=tracks/track320              cap=14 vals[:8]=['-1070', '-1092', '-1047', '-1048', '1079', '-1049', '1050', '-1051']
+   parent=tracks/track155              cap=21 vals[:8]=['9314', '-9315', '9247', '9236', '-9343', '-9349', '-9363', '9404']
+   parent=tracks/track322              cap=9 vals[:8]=['1025', '1084', '1022', '1021', '1055', '1053', '1047', '1092']
+   parent=tracks/track31               cap=41 vals[:8]=['9527', '9528', '9529', '9530', '9531', '-9331', '9332', '-9312']
+   parent=tracks/track318              cap=16 vals[:8]=['-290', '-289', '-269', '268', '-246', '-251', '-250', '257']
+   parent=tracks/track319              cap=10 vals[:8]=['-3060', '-3026', '-3027', '-3028', '-3065', '-3066', '-3007', '3083']
+   parent=tracks/track317              cap=7 vals[:8]=['2001', '-2002', '-2003', '-2004', '-2005', '2006', '-2007']
+   parent=tracks/track28               cap=46 vals[:8]=['-9272', '-9269', '9275', '-9279', '9303', '9243', '-9242', '9234']
+   parent=tracks/track251              cap=14 vals[:8]=['241', '234', '233', '242', '-297', '-298', '328', '327']
+   parent=tracks/track252              cap=21 vals[:8]=['3015', '-3014', '3013', '3018', '-3019', '3017', '-3016', '3074']
+   parent=tracks/track25               cap=28 vals[:8]=['9700', '9643', '9645', '9663', '9669', '-9667', '9655', '9632']
+   parent=tracks/track253              cap=12 vals[:8]=['3003', '-3001', '3042', '-3002', '3000', '-3071', '-3072', '3085']
+   parent=tracks/track258              cap=35 vals[:8]=['1001', '1101', '1102', '1002', '1003', '1028', '1029', '-1031']
+   parent=tracks/track259              cap=25 vals[:8]=['-4015', '4066', '-4065', '-4003', '-4004', '4006', '-4005', '-224']
+   parent=tracks/track257              cap=44 vals[:8]=['3010', '3012', '-3011', '3004', '3005', '-3006', '-3044', '3009']
+   parent=tracks/track254              cap=16 vals[:8]=['4039', '4010', '4009', '4008', '4007', '4049', '4050', '4038']
+   parent=tracks/track255              cap=13 vals[:8]=['4065', '-4066', '4015', '4016', '4089', '4084', '4004', '4003']
+   parent=tracks/track256              cap=21 vals[:8]=['-210', '-201', '202', '288', '287', '204', '-203', '-205']
+   parent=tracks/track247              cap=32 vals[:8]=['241', '-251', '252', '-250', '257', '265', '-266', '3045']
+   parent=tracks/track245              cap=12 vals[:8]=['-4508', '4507', '4505', '-4506', '4527', '-4528', '4524', '-4523']
+   parent=tracks/track246              cap=100 vals[:8]=['1084', '-1077', '-1078', '219', '-220', '249', '3022', '-3053']
+   parent=tracks/track267              cap=12 vals[:8]=['8011', '8015', '8013', '8018', '8014', '8016', '8017', '8019']
+   parent=tracks/track264              cap=14 vals[:8]=['-1002', '-1001', '1000', '-1007', '1008', '-1006', '-1005', '1004']
+   parent=tracks/track270              cap=18 vals[:8]=['-3002', '3000', '-3004', '3011', '-3012', '3033', '-3027', '-3019']
+   parent=tracks/track271              cap=10 vals[:8]=['-3004', '-3005', '3008', '-3009', '-3007', '-3010', '3011', '-3012']
+   parent=tracks/track272              cap=21 vals[:8]=['3039', '-3035', '3040', '-3041', '-3030', '-3029', '3009', '-3008']
+   parent=tracks/track274              cap=20 vals[:8]=['3037', '-3038', '-3036', '-3045', '-3041', '-3030', '3044', '3006']
+   parent=tracks/track27               cap=30 vals[:8]=['30039', '-30139', '-30148', '-30136', '-30239', '30208', '-30017', '-30135']
+   parent=tracks/track273              cap=23 vals[:8]=['3048', '3046', '-3047', '3010', '3012', '-3011', '3004', '3005']
+   parent=tracks/track278              cap=22 vals[:8]=['-3035', '-3024', '-3025', '-3046', '3047', '-3048', '3049', '-3010']
+   parent=tracks/track261              cap=23 vals[:8]=['265', '-266', '257', '271', '272', '-248', '235', '232']
+   parent=tracks/track279              cap=19 vals[:8]=['3046', '-3047', '3025', '-3045', '-3041', '-3030', '3044', '3006']
+   parent=tracks/track26               cap=12 vals[:8]=['9165', '-9166', '-9154', '9153', '-9785', '9784', '-9010', '9016']
+   parent=tracks/track260              cap=35 vals[:8]=['-1063', '1013', '1012', '1011', '-1052', '-223', '243', '-1022']
+   parent=tracks/track277              cap=13 vals[:8]=['3015', '-3014', '-3016', '3017', '3018', '-3019', '3013', '3076']
+   parent=tracks/track269              cap=6 vals[:8]=['3000', '3003', '-3001', '-3002', '-3072', '-3071']
+   parent=tracks/track262              cap=43 vals[:8]=['-3023', '-223', '-222', '221', '-219', '220', '261', '259']
+
+########## 6. INFO: IndexedBarrierName ##########
+   @7192: TypeName: IndexedBarrierName
+          MaxCount: 1
+          StaticValue:
+        - Name: PoliceLines
+          TypeName: IndexedBarrierName
+          Alignment: 4
+          Flags: Array, IsBound
+          Offset: 0
+   @8488: TypeName: IndexedBarrierName
+          MaxCount: 1
+          StaticValue:
+        - Name: Barriers
+          TypeName: IndexedBarrierName
+          Alignment: 4
+          Flags: Array, IsBound
+          Offset: 0
+   @16708: - Name: IndexedBarrierName
+        Size: 4
+      - Name: HudSFXStringIdToSoundTrigger
+        Size: 8
+      - Name: IndexedBarrierName
+        Size: 4
+      - Name: InputUpdateType
+        Size: 4
+
+ГОТОВО. Пришли весь вывод В ЧАТ (R6), не GitHub.
+Press Enter...

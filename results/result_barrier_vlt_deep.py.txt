@@ -1,0 +1,2288 @@
+Python 3.15.0 (tags/v3.15.0:d220409, Oct  9 2026, 11:55:56) [MSC v.1951 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+= RESTART: C:/Users/Иосиф/Downloads/Tracks_big_and small_files/barrier_vlt_deep.py
+YAML-файлов: 448
+
+########## PART A: keyword sweep (YAML) ##########
+
+== gameplay\10_2_2_sprint\10_2_2_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @00000428:
+53952268.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_10/10_2_2_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000481:
+: race_bin_10/10_2_2_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track120.
+    TrackLength: 4.
+    TrafficDensity: 0.
+    ZoneId: 38
+
+== gameplay\11_1_1_circuit\11_1_1_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @00000441:
+Level: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_11/11_1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @0000049A:
+1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track129.
+    TrackLength: 15.237360000610352.
+    TrafficDensity: 
+
+== gameplay\11_1_2_circuit\11_1_2_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003EA:
+Level: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_11/11_1_2_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000443:
+1_2_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track130.
+    TrackLength: 11.382570266723633.
+    TrafficDensity: 
+
+== gameplay\11_1_2_r_circuit\11_1_2_r_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003F5:
+vel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_10/11_1_2_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @0000044E:
+2_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track126.
+    TrackLength: 11.369150161743164.
+    TrafficDensity: 
+
+== gameplay\11_2_1_r_sprint\11_2_1_r_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003DE:
+952169.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_10/11_2_1_r_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000437:
+race_bin_10/11_2_1_r_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track127.
+    TrackLength: 8.
+    TrafficDensity: 0.
+    ZoneId: 38
+
+== gameplay\11_2_1_sprint\11_2_1_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003DE:
+xLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_11/11_2_1_sprint.
+    NumLaps: 0.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000437:
+_2_1_sprint.
+    NumLaps: 0.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track131.
+    TrackLength: 5.52960205078125.
+    TrafficDensity: 0.
+
+== gameplay\12_1_1_r_circuit\12_1_1_r_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003D9:
+evel: 0.
+    MaxRacers: 6.
+    MinLevel: 0.
+    MinRacers: 2.
+    Name: race_bin_09/12_1_1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000432:
+1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track109.
+    TrackLength: 10.370559692382812.
+    TrafficDensity: 
+
+== gameplay\13_2_1_sprint\13_2_1_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003E2:
+xLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_13/13_2_1_sprint.
+    NumLaps: 0.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @0000043B:
+_2_1_sprint.
+    NumLaps: 0.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track148.
+    TrackLength: 8.
+    TrafficDensity: 0.
+    ZoneId: 35
+
+== gameplay\13_2_2_r_sprint\13_2_2_r_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003E0:
+952170.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_12/13_2_2_r_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000439:
+race_bin_12/13_2_2_r_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track146.
+    TrackLength: 7.
+    TrafficDensity: 0.
+    ZoneId: 35
+
+== gameplay\14_1_1_circuit\14_1_1_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003CE:
+xLevel: 0.
+    MaxRacers: 6.
+    MinLevel: 0.
+    MinRacers: 2.
+    Name: race_bin_14/14_1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000427:
+1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track157.
+    TrackLength: 9.3537807464599609.
+    TrafficDensity: 
+
+== gameplay\14_2_2_sprint\14_2_2_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003D5:
+53952174.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_14/14_2_2_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @0000042E:
+: race_bin_14/14_2_2_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track160.
+    TrackLength: 6.
+    TrafficDensity: 0.
+    ZoneId: 35
+
+== gameplay\14_2_3_r_sprint\14_2_3_r_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003DD:
+952202.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_12/14_2_3_r_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000436:
+race_bin_12/14_2_3_r_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track147.
+    TrackLength: 8.2707729339599609.
+    TrafficDensity: 
+
+== gameplay\14_2_4_sprint\14_2_4_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @0000052A:
+53952199.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_14/14_2_4_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000583:
+: race_bin_14/14_2_4_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track161.
+    TrackLength: 7.9489469528198242.
+    TrafficDensity: 
+
+== gameplay\14_3_1_lapknockout\14_3_1_lapknockout\gameplay.yml ==
+   restricted=3
+   [restricted] @000003DE:
+l: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_14/14_3_1_lapknockout.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000437:
+lapknockout.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track162.
+    TrackLength: 7.8961100578308105.
+    TrafficDensity: 
+
+== gameplay\14_3_1_r_lap_ko\14_3_1_r_lap_ko\gameplay.yml ==
+   restricted=3
+   [restricted] @000003D6:
+Level: 0.
+    MaxRacers: 6.
+    MinLevel: 0.
+    MinRacers: 2.
+    Name: race_bin_06/14_3_1_r_lap_ko.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @0000042F:
+_1_r_lap_ko.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track75.
+    TrackLength: 7.9507942199707031.
+    TrafficDensity: 0
+
+== gameplay\15_1_1_circuit\15_1_1_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003EF:
+Level: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_15/15_1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000448:
+1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track165.
+    TrackLength: 7.
+    TrafficDensity: 0.
+    ZoneId: 33
+
+== gameplay\15_2_1_sprint\15_2_1_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @00000439:
+xLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_15/15_2_1_sprint.
+    NumLaps: 0.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000492:
+_2_1_sprint.
+    NumLaps: 0.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track168.
+    TrackLength: 5.6404829025268555.
+    TrafficDensity: 
+
+== gameplay\16_1_1_r_circuit\16_1_1_r_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003FA:
+vel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_07/16_1_1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000453:
+1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track88.
+    TrackLength: 6.6430301666259766.
+    TrafficDensity: 0
+
+== gameplay\1_2_1_sprint\1_2_1_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @000003CE:
+953953328.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_01/1_2_1_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000427:
+e: race_bin_01/1_2_1_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track4.
+    TrackLength: 13.520509719848633.
+    TrafficDensity: 0.
+
+== gameplay\1_2_2_sprint\1_2_2_sprint\gameplay.yml ==
+   restricted=3
+   [restricted] @0000047B:
+953952207.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_01/1_2_2_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @000004D4:
+e: race_bin_01/1_2_2_sprint.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track5.
+    TrackLength: 5.
+    TrafficDensity: 0.
+    ZoneId: 23.
+
+
+== gameplay\2_1_1\2_1_1\gameplay.yml ==
+   restricted=3
+   [restricted] @00000668:
+  MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_muscle/2_1_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @000006C1:
+uscle/2_1_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track284.
+    TrackLength: 8.1390714645385742.
+    TrafficDensity: 
+
+== gameplay\2_1_1_circuit\2_1_1_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003E9:
+xLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_02/2_1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000442:
+1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track19.
+    TrackLength: 22.
+    TrafficDensity: 0.
+    ZoneId: 33
+
+== gameplay\2_1_1_r_circuit\2_1_1_r_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003ED:
+evel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_02/2_1_1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000446:
+1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track20.
+    TrackLength: 22.
+    TrafficDensity: 0.
+    ZoneId: 33
+
+== gameplay\2_1_2\2_1_2\gameplay.yml ==
+   restricted=3
+   [restricted] @0000083A:
+n: 953953393.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_muscle/2_1_2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000893:
+Name: race_bin_muscle/2_1_2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track285.
+    TrackLength: 5.6191577911376953.
+    TrafficDensity: 
+
+== gameplay\2_2_1\2_2_1\gameplay.yml ==
+   restricted=3
+   [restricted] @000005AA:
+n: 953953323.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_muscle/2_2_1.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000603:
+Name: race_bin_muscle/2_2_1.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track287.
+    TrackLength: 4.4235777854919434.
+    TrafficDensity: 
+
+== gameplay\2_3_1\2_3_1\gameplay.yml ==
+   restricted=3
+   [restricted] @000007A4:
+  MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_muscle/2_3_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @000007FD:
+uscle/2_3_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track290.
+    TrackLength: 11.
+    TrafficDensity: 0.
+    ZoneId: 3
+
+== gameplay\2_5_2\2_5_2\gameplay.yml ==
+   restricted=3
+   [restricted] @0000064D:
+n: 953954278.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_muscle/2_5_2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @000006A6:
+Name: race_bin_muscle/2_5_2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track296.
+    TrackLength: 5.6666679382324219.
+    TrafficDensity: 
+
+== gameplay\2_war\2_war\gameplay.yml ==
+   restricted=3
+   [restricted] @000003C8:
+  MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_muscle/2_war.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000421:
+uscle/2_war.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track299.
+    TrackLength: 15.267820358276367.
+    TrafficDensity: 
+
+== gameplay\3_1_1_r_circuit\3_1_1_r_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @0000047D:
+evel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_02/3_1_1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @000004D6:
+1_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track27.
+    TrackLength: 14.
+    TrafficDensity: 0.
+    ZoneId: 25
+
+== gameplay\3_1_2_circuit\3_1_2_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003E5:
+xLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_03/3_1_2_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @0000043E:
+1_2_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track34.
+    TrackLength: 12.
+    TrafficDensity: 0.
+    ZoneId: 39
+
+== gameplay\3_1_2_r_circuit\3_1_2_r_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000004D7:
+evel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_03/3_1_2_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000530:
+2_r_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track35.
+    TrackLength: 16.
+    TrafficDensity: 0.
+    ZoneId: 26
+
+== gameplay\3_2_3\3_2_3\gameplay.yml ==
+   restricted=3
+   [restricted] @000009B5:
+on: 953952104.
+    MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_tuner/3_2_3.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000A0E:
+ Name: race_bin_tuner/3_2_3.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track334.
+    TrackLength: 8.1423664093017578.
+    TrafficDensity: 
+
+== gameplay\4_1_1\4_1_1\gameplay.yml ==
+   restricted=3
+   [restricted] @00000708:
+  MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_exotic/4_1_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000761:
+xotic/4_1_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track269.
+    TrackLength: 7.4468297958374023.
+    TrafficDensity: 
+
+== gameplay\4_1_1_circuit\4_1_1_circuit\gameplay.yml ==
+   restricted=3
+   [restricted] @000003B8:
+xLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_04/4_1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000411:
+1_1_circuit.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track48.
+    TrackLength: 12.
+    TrafficDensity: 0.
+    ZoneId: 24
+
+== gameplay\4_2_1\4_2_1\gameplay.yml ==
+   restricted=3
+   [restricted] @00000610:
+  MaxLevel: 60.
+    MaxRacers: 6.
+    MinLevel: 2.
+    MinRacers: 2.
+    Name: race_bin_exotic/4_2_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      
+   [restricted] @00000669:
+xotic/4_2_1.
+    NumLaps: 2.
+    Rewards:.
+      Capacity: 3.
+      Data:.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/multiplayer_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/privatematch_classrestricted.
+      - ClassKey: gameplay.
+        CollectionKey: rewards/singleplayer_classrestricted.
+    TrackLayout:.
+      ClassKey: gameplay.
+      CollectionKey: tracks/track271.
+    TrackLength: 8.5633020401000977.
+    TrafficDensity: 
+
+== gameplay\4_2_1_sprint\4_2_1_sprint\gameplay.yml ==
+   restricted=3
+
+== gameplay\4_3_1\4_3_1\gameplay.yml ==
+   restricted=3
+
+== gameplay\4_4_2\4_4_2\gameplay.yml ==
+   restricted=3
+
+== gameplay\4_5_2\4_5_2\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_1_1\5_1_1\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_2_1\5_2_1\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_2_2_sprint\5_2_2_sprint\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_2_3\5_2_3\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_2_3_sprint\5_2_3_sprint\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_3_1\5_3_1\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_4_2\5_4_2\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_6_1\5_6_1\gameplay.yml ==
+   restricted=3
+
+== gameplay\5_7_3\5_7_3\gameplay.yml ==
+   restricted=3
+
+== gameplay\6_15_1\6_15_1\gameplay.yml ==
+   restricted=3
+
+== gameplay\6_1_1_circuit\6_1_1_circuit\gameplay.yml ==
+   restricted=3
+
+== gameplay\6_2_2_p2p\6_2_2_p2p\gameplay.yml ==
+   restricted=3
+
+== gameplay\7_1_1_circuit\7_1_1_circuit\gameplay.yml ==
+   restricted=3
+
+== gameplay\7_2_3\7_2_3\gameplay.yml ==
+   restricted=3
+
+== gameplay\7_2_3_p2p\7_2_3_p2p\gameplay.yml ==
+   restricted=3
+
+== gameplay\7_3_2\7_3_2\gameplay.yml ==
+   restricted=3
+
+== gameplay\8_2_2_sprint\8_2_2_sprint\gameplay.yml ==
+   restricted=3
+
+== gameplay\9_1_1_r_circuit\9_1_1_r_circuit\gameplay.yml ==
+   restricted=3
+
+== gameplay\9_2_1_sprint\9_2_1_sprint\gameplay.yml ==
+   restricted=3
+
+== gameplay\9_2_2_r_sprint\9_2_2_r_sprint\gameplay.yml ==
+   restricted=3
+
+== gameplay\epic_pursuit\epic_pursuit\gameplay.yml ==
+   barrier_area=4  barrier=4
+
+== gameplay\gpcore\gpcore\gameplay.yml ==
+   Barrier=354  restricted=103  tierrestrict=39
+
+== info.yml ==
+   Barrier=4  IndexedBarrierName=3  collisionreactions=2  SCRAPE=2  NO_CAR=1  PlayerCollisionsDefault=1
+
+== main\attributes\db\aivehicle.yml ==
+   collisionreactions=59  PlayerCollisionsDefault=28
+
+== main\attributes\db\aud_moment.yml ==
+   interstate=11
+
+== main\attributes\db\aud_world_reverb.yml ==
+   closed=4  enclosed=3  interstate=2
+
+== main\attributes\db\collisionsfx_object.yml ==
+   barrier=14
+
+== main\attributes\db\collisionsfx_surface.yml ==
+   barrier=2
+
+== main\attributes\db\simsurface.yml ==
+   SCRAPE=90  barrier=3
+
+== main\attributes\db\smackable.yml ==
+   NO_CAR=308  barrier=3  concretebarricade=2  concretebarrier_seq=1
+
+== main\attributes\db\virtual_world_fx.yml ==
+   barrier=2  locked_region=1
+
+== main\commerce\commerce\virtualitem.yml ==
+   physicsprofile=321
+
+########## PART B: целевые полные записи ##########
+
+== smackable (smackable.yml) size=348539 ==
+   якорь 'concretebarricade' : 2
+
+
+   якорь 'NO_CAR' : 308
+     @00000063:
+- ParentName: .
+  Name: default.
+  Data:.
+    EventSequencer: ''.
+    CollectionName: default.
+    NO_CAR_EFFECT: true.
+    MASS: 100.
+    0x1E9B673E: 100.
+    KILL_OFF_SCREEN: 8.
+    IsWooshable: true.
+    0x5C4C7585: false.
+    DETACH_FORCE: 0.
+    COST_TO_STATE: 100.
+    AUTO_SIMPLIFY: 0.
+    CAN_SIMPLIFY: 50.
+    DROPOUT:.
+      Capacity: 2.
+      Data:.
+      - 0.
+      - 0.
+    ExplosionEff
+     @00000DE3:
+ectionKey: smackable.
+    SFX:.
+      ClassKey: collisionsfx_object.
+      CollectionKey: default.
+    SimplePhysics: false.
+    start_sequencer: true.
+    WooshType: DRIVE_BY_SMOKABLE.
+- ParentName: default.
+  Name: lightobject.
+  Data:.
+    EventSequencer: ''.
+    CollectionName: lightobject.
+    NO_CAR_EFFECT: true.
+    MASS: 100.
+    0x1E9B673E: 100.
+    KILL_OFF_SCREEN: 8.
+    IsWooshable: true.
+    0x5C4C7585: false.
+    DETACH_FORCE: 0.
+    COST_TO_STATE: 100.
+- ParentName: lightobject.
+  Name: lightwoodenobject.
+  Data:.
+    EventSequencer: ''.
+    CollectionName: lightwoodenobject.
+  
+     @00000F11:
+_CAR_EFFECT: true.
+    MASS: 100.
+    0x1E9B673E: 100.
+    KILL_OFF_SCREEN: 8.
+    IsWooshable: true.
+    0x5C4C7585: false.
+    DETACH_FORCE: 0.
+    COST_TO_STATE: 100.
+- ParentName: lightobject.
+  Name: lightwoodenobject.
+  Data:.
+    EventSequencer: ''.
+    CollectionName: lightwoodenobject.
+    NO_CAR_EFFECT: true.
+    MASS: 5.
+    0x1E9B673E: 100.
+    KILL_OFF_SCREEN: 8.
+    IsWooshable: true.
+    0x5C4C7585: false.
+    DETACH_FORCE: 0.
+    COST_TO_STATE: 100.
+    CAN_SIMPLIFY: 100.
+    OnHitGround:.
+      Capacity: 1.
+      Data:.
+      - Surface:.
+          ClassKey: simsurface.
+       
+   якорь 'concretebarrier_seq' : 1
+     @00014CB3:
+: true.
+    0x5C4C7585: false.
+    DETACH_FORCE: -1.
+    COST_TO_STATE: 100.
+    CAN_SIMPLIFY: 0.
+    ExplosionEffect: 0.
+    rigidbodyspecs:.
+      ClassKey: rigidbodyspecs.
+      CollectionKey: immobile.
+- ParentName: immobileconcreteobject.
+  Name: concretebarricade.
+  Data:.
+    EventSequencer: concretebarrier_seq.
+    CollectionName: concretebarricade.
+    NO_CAR_EFFECT: false.
+    MASS: 25000.
+    0x1E9B673E: 100.
+    KILL_OFF_SCREEN: 0.
+    IsWooshable: true.
+    0x5C4C7585: false.
+    DETACH_FORCE: 20000.
+    COST_TO_STATE: 100.
+    CAN_SIMPLIFY: 1.
+    ExplosionEffect: 0.1000000014901
+
+== simsurface (simsurface.yml) size=186225 ==
+   якорь 'barrier' : 3
+     @00000F71:
+13.
+    0x0A13D1D5: 25.
+    WheelEffectFrequency: 0.
+    WheelEffectIntensity: 0.
+    DEBUG_COLOUR:.
+      X: 1.
+      Y: 0.0099999997764825821.
+      Z: 0.0099999997764825821.
+      W: 1.
+    ImpactSFX:.
+      Capacity: 1.
+      Data:.
+      - ClassKey: collisionsfx_surface.
+        CollectionKey: barrier.
+    PercentChanceToCatch: 100.
+    RugosityAmplitude: 0.039000000804662704.
+    RugosityFrequency: 1.2999999523162842.
+    TireDriveEffects:.
+      Capacity: 4.
+      Data:.
+      - mTireCondition: -1415025056.
+        mEmitter:.
+          ClassKey: ''.
+          CollectionKey: ''.
+        
+     @0002CA57:
+    Decal: -1.
+    0x2ED0292C: 0.079999998211860657.
+    0xCBBF75F0: 1.
+    0xF86A079C: 2.
+    DAMAGABLE_OSCULATION: 13.
+    0x0A13D1D5: 25.
+    WheelEffectFrequency: 0.
+    WheelEffectIntensity: 0.
+    DEBUG_COLOUR:.
+      X: 1.
+      Y: 0.
+      Z: 0.
+      W: 1.
+- ParentName: energy.
+  Name: softbarrier.
+  Data:.
+    TireSlipEffects:.
+      Capacity: 5.
+      Data:.
+      - mTireCondition: -1415025056.
+        mEmitter:.
+          ClassKey: fxtd_sk_asphalt.
+          CollectionKey: ''.
+        mMinSpeed: 2.
+        mMaxSpeed: 5.
+      - mTireCondition: -1415025056.
+        mEmitter:.
+      
+     @0002CBF8:
+mEmitter:.
+          ClassKey: fxtd_sk_asphalt.
+          CollectionKey: ''.
+        mMinSpeed: 2.
+        mMaxSpeed: 5.
+      - mTireCondition: -1415025056.
+        mEmitter:.
+          ClassKey: ''.
+          CollectionKey: ''.
+        mMinSpeed: 0.5.
+        mMaxSpeed: 5.
+    CollectionName: softbarrier.
+    RenderNoise:.
+      Frequency: 0.
+      Amplitude: 0.
+      MinSpeed: 0.
+      MaxSpeed: 0.
+    WORLD_FRICTION: 1.
+    SurfaceFX_ID: SURFACE_SFX_NONE.
+    STICK: 0.
+    0x46D28968: 0.56499999761581421.
+    0x474BC551: 0.12999999523162842.
+    0x92ED6E77: 0.10000000149011612.
+    0x2F233
+
+== aivehicle (aivehicle.yml) size=15773 ==
+   якорь 'PlayerCollisionsDefault' : 28
+     @0000002E:
+- ParentName: .
+  Name: default.
+  Data:.
+    PlayerCollisionsDefault:.
+      ClassKey: collisionreactions.
+      CollectionKey: ''.
+    TopSpeedMultiplier: 1.
+    MAXIMUM_AI_SPEED: 200.
+    DetachmentID: 0.
+    AccelerationMultiplier: 1.
+    RepPointsForDestroying:.
+      Capacity: 10.
+      Data:.
+      - 1.
+      - 2.
+      - 3.
+      - 4.
+      - 5.
+      - 6.
+      - 7.
+      - 8.
+      - 9.
+      - 10.
+- ParentName: default.
+  Name: challengeseries.
+  Data:.
+    PlayerCollisionsDefault:.
+      ClassKey: collisionreactions.
+      CollectionKey: racers.
+    TopSpeedMultiplier: 1.
+    MAXIMUM_AI_SPEED: 400.
+    DetachmentID: 0.
+    AccelerationMultiplier: 1.
+- ParentName: challengeseries.
+  Name: semi.
+  Data:.
+    PlayerCollisionsDe
+
+
+
+== collreact (collisionreactions.yml) size=27763 ==
+   якорь 'REAR_REACTION' : 37
+     @000000C0:
+- ParentName: .
+  Name: default.
+  Data:.
+    REARSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    REAR_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONTSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONT_REACT
+     @00000350:
+ightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+- ParentName: default.
+  Name: challengeseries.
+  Data:.
+    REARSIDE_REACTION:.
+      Elasticity: 0.20000000298023224.
+      RollHeight: 0.25.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    REAR_REACTION:.
+      Elasticity: 0.
+      RollHeight: -0.125.
+      WeightBias: 2.
+      MassScale: 2.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONTSIDE_REACTION:.
+      Elasticity: 0.10000000149011612.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 1.
+      StunSpeed: 0.
+      StunT
+     @000005F6:
+0149011612.
+      WeightBias: 0.
+      MassScale: 2.
+      StunSpeed: 0.
+      StunTime: 0.
+- ParentName: challengeseries.
+  Name: cscopsuv.
+  Data:.
+    REARSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    REAR_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONTSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONT_REACT
+   якорь 'MassScale' : 148
+     @00000087:
+- ParentName: .
+  Name: default.
+  Data:.
+    REARSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    REAR_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONTSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 
+     @00000115:
+- ParentName: .
+  Name: default.
+  Data:.
+    REARSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    REAR_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONTSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONT_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale:
+     @000001A8:
+: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    REAR_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONTSIDE_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+    FRONT_REACTION:.
+      Elasticity: 0.
+      RollHeight: 0.
+      WeightBias: 0.
+      MassScale: 0.
+      StunSpeed: 0.
+      StunTime: 0.
+- ParentName: default.
+  Name: challengeseries.
+  Data:.
+    REARSIDE_REACTION:.
+      Elasticity: 0.200
+   collisionreactions Name-записей: 73; первые 40: ['Name:', 'default', 'challengeseries', 'challengeseries', 'cscopsuv', 'challengeseries', 'cscopmidsize', 'challengeseries', 'semi', 'default', 'traffic', 'traffic', 'truck', 'traffic', 'street', 'traffic', 'van', 'default', 'racers', 'racers', 'blocker', 'racers', 'stunned_racer', 'racers', 'racers_truck', 'racers', 'racing', 'racing', 'touge', 'racing', 'drafter', 'default', 'cops', 'cops', 'copsport_escape', 'cops', 'copsuvpatrol', 'cops', 'copcross', 'cops']
+
+== info (info.yml) size=388913 ==
+   якорь 'IndexedBarrierName' : 3
+
+
+
+
+########## PART C: массивы 'Barriers:' (размещение?) ##########
+  race_bin_16                                  cap=5 vals[:6]=[15000.0, 14000.0, 11000.0, 13000.0, 12000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_12                                  cap=3 vals[:6]=[12000.0, 13000.0, 10000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_11                                  cap=3 vals[:6]=[10000.0, 13000.0, 12000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_13                                  cap=5 vals[:6]=[12000.0, 12000.0, 12000.0, 12000.0, 12000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_14                                  cap=5 vals[:6]=[12000.0, 12000.0, 12000.0, 12000.0, 12000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_15                                  cap=5 vals[:6]=[12000.0, 12000.0, 12000.0, 12000.0, 12000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_10                                  cap=3 vals[:6]=[12000.0, 13000.0, 10000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  race_bin_09                                  cap=3 vals[:6]=[10000.0, 13000.0, 12000.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  rosewood                                     cap=7 vals[:6]=[4581.0, 4582.0, 4583.0, 4584.0, 4585.0, 4586.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  rockport                                     cap=5 vals[:6]=[4622.0, 4625.0, 4627.0, 4629.0, 4631.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  exotic                                       cap=4 vals[:6]=[4575.0, 4573.0, 4574.0, 4637.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  muscle                                       cap=6 vals[:6]=[4576.0, 4580.0, 4579.0, 4577.0, 4578.0, 4633.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tuner                                        cap=8 vals[:6]=[4565.0, 4566.0, 4567.0, 4569.0, 4570.0, 4571.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  camden                                       cap=3 vals[:6]=[4617.0, 4619.0, 4621.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  casino                                       cap=6 vals[:6]=[4549.0, 4550.0, 4551.0, 4563.0, 4564.0, 4635.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track174_rev           cap=16 vals[:6]=[-280.0, -223.0, -344.0, 281.0, 221.0, -271.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track214                              cap=34 vals[:6]=[-1002.0, -1102.0, -1101.0, -1001.0, -1075.0, -1105.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track210                              cap=32 vals[:6]=[4024.0, 4023.0, 4022.0, 4020.0, -4019.0, -4035.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track211                              cap=33 vals[:6]=[1066.0, 1013.0, 1012.0, 1071.0, 1033.0, 1030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track213                              cap=27 vals[:6]=[3039.0, 3053.0, -3022.0, 3021.0, -3020.0, -3030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track212                              cap=28 vals[:6]=[218.0, 219.0, -220.0, -221.0, 222.0, 223.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track223                              cap=27 vals[:6]=[3073.0, 3074.0, -3032.0, -3010.0, -3009.0, 3065.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track22                               cap=49 vals[:6]=[9102.0, 9105.0, 9113.0, 9075.0, -9074.0, 9127.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track222                              cap=7 vals[:6]=[-2012.0, -2011.0, -2010.0, 2015.0, -2004.0, 2014.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track221                              cap=40 vals[:6]=[4507.0, 4505.0, -4508.0, -4506.0, 4527.0, -4528.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track20                               cap=24 vals[:6]=[-11010.0, 9327.0, -9328.0, -9352.0, 9354.0, 9359.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track200                              cap=44 vals[:6]=[-3010.0, 3065.0, 3008.0, -3009.0, -3099.0, 3029.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track194                              cap=32 vals[:6]=[4074.0, 4076.0, -4075.0, 4084.0, 4004.0, 4003.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track2                                cap=68 vals[:6]=[-11011.0, -11012.0, -12006.0, -12008.0, 12011.0, 12021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track207                              cap=10 vals[:6]=[8020.0, 8027.0, 8025.0, -8028.0, -8024.0, -8026.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track209                              cap=23 vals[:6]=[3048.0, 3046.0, -3047.0, 3010.0, 3012.0, -3011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track208                              cap=11 vals[:6]=[8016.0, 8018.0, -8017.0, 8019.0, -8020.0, -8021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track21                               cap=52 vals[:6]=[11009.0, 11010.0, -11013.0, -11014.0, 11015.0, 11021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track202                              cap=18 vals[:6]=[4024.0, 4023.0, 4022.0, 4020.0, -4019.0, 4070.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track203                              cap=8 vals[:6]=[3030.0, 3022.0, 3041.0, 3045.0, 3047.0, 3011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track204                              cap=11 vals[:6]=[4034.0, 4007.0, 4004.0, 4005.0, 4069.0, 4071.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track206                              cap=8 vals[:6]=[8000.0, -8001.0, -8002.0, 8015.0, 8003.0, -8005.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track24                               cap=63 vals[:6]=[-9641.0, -9640.0, -9636.0, 9637.0, -9608.0, -9609.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track242                              cap=22 vals[:6]=[-3035.0, -3024.0, -3025.0, -3046.0, 3047.0, -3048.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track240                              cap=13 vals[:6]=[3015.0, -3014.0, -3016.0, 3017.0, 3018.0, -3019.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track239                              cap=22 vals[:6]=[1075.0, -1074.0, 1053.0, -1055.0, 1052.0, -1011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track243                              cap=23 vals[:6]=[202.0, -201.0, -219.0, 220.0, -217.0, -215.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track23                               cap=64 vals[:6]=[-9357.0, -9366.0, 9365.0, 9386.0, -9383.0, 9565.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track232                              cap=35 vals[:6]=[4077.0, 4078.0, -4034.0, -4079.0, -4053.0, 4052.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track230                              cap=31 vals[:6]=[-1066.0, 1078.0, 1077.0, 1075.0, 1001.0, 1002.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track231                              cap=19 vals[:6]=[3046.0, -3047.0, 3025.0, -3045.0, -3041.0, -3030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track164                              cap=28 vals[:6]=[9562.0, 9568.0, 9478.0, -9488.0, -9492.0, -9466.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track17                               cap=45 vals[:6]=[-12036.0, 12037.0, -30004.0, -30007.0, 30008.0, -30009.0]
+  tracks/track169                              cap=10 vals[:6]=[-9466.0, -9463.0, -9475.0, -9472.0, -9477.0, -9488.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track168                              cap=23 vals[:6]=[-9418.0, -9456.0, -9459.0, -9462.0, 9466.0, 9492.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track166                              cap=6 vals[:6]=[9520.0, 9510.0, 9505.0, 9482.0, 9489.0, 9500.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track165                              cap=8 vals[:6]=[-9520.0, -9505.0, -9510.0, 11013.0, -9500.0, -9482.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track167                              cap=20 vals[:6]=[-9409.0, -9567.0, -9471.0, -9473.0, -9442.0, -9436.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track160                              cap=31 vals[:6]=[-9565.0, -9382.0, -9380.0, -9378.0, 9368.0, -9367.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track16                               cap=62 vals[:6]=[9641.0, 9640.0, 9636.0, -9637.0, 9608.0, 9609.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track158                              cap=21 vals[:6]=[-9432.0, -9782.0, -9357.0, -9366.0, -9385.0, 9392.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track157                              cap=16 vals[:6]=[11012.0, 9234.0, -9235.0, -9247.0, -9334.0, -9309.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track156                              cap=27 vals[:6]=[-9423.0, -9391.0, 9564.0, 9456.0, -11001.0, 11018.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track159                              cap=31 vals[:6]=[9467.0, -9463.0, -9475.0, -9472.0, -9477.0, 9481.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track161                              cap=31 vals[:6]=[-9425.0, 9393.0, -9392.0, -9391.0, 9385.0, -9365.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track162                              cap=20 vals[:6]=[9567.0, -9552.0, -9553.0, -9558.0, -9523.0, -9521.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track163                              cap=16 vals[:6]=[-9432.0, -9782.0, -9352.0, 9354.0, 9313.0, -9312.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track19                               cap=28 vals[:6]=[-9527.0, -9528.0, -9529.0, -9530.0, -9531.0, -9327.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track190                              cap=32 vals[:6]=[4024.0, 4023.0, 4022.0, 4020.0, -4019.0, -4035.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track187                              cap=34 vals[:6]=[4077.0, 4078.0, -4034.0, -4079.0, -4053.0, 4052.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track186                              cap=36 vals[:6]=[4037.0, -4036.0, 4035.0, 4019.0, -4020.0, 4021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track189                              cap=26 vals[:6]=[-4079.0, -4053.0, -4033.0, -4032.0, 4043.0, -4042.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track176                              cap=19 vals[:6]=[253.0, 315.0, -232.0, -262.0, 288.0, 248.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track177                              cap=17 vals[:6]=[210.0, 220.0, -250.0, -213.0, -299.0, -219.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track174                              cap=16 vals[:6]=[280.0, 223.0, 344.0, -281.0, -221.0, 271.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track175                              cap=16 vals[:6]=[-290.0, -238.0, 268.0, -289.0, 239.0, 259.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track185                              cap=32 vals[:6]=[4043.0, -4042.0, -4044.0, 4022.0, -4045.0, -4021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track182                              cap=23 vals[:6]=[4014.0, -4016.0, 4018.0, 4017.0, 4002.0, -4003.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track37                               cap=36 vals[:6]=[-9125.0, 9124.0, 9136.0, -9137.0, -9156.0, 9155.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track36                               cap=46 vals[:6]=[9272.0, 9269.0, -9275.0, 9279.0, -9303.0, -9243.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track38                               cap=34 vals[:6]=[9357.0, 9431.0, -9779.0, -9780.0, -11009.0, 9577.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_15                          cap=2 vals[:6]=[335.0, -337.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track132                              cap=28 vals[:6]=[9210.0, -9212.0, -9213.0, -9253.0, 9208.0, 9200.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track358                              cap=5 vals[:6]=[30002.0, -30005.0, 30013.0, 30079.0, -30247.0]
+  tracks/track39                               cap=69 vals[:6]=[-9813.0, -9607.0, -9812.0, -9226.0, 9227.0, 9221.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_20                          cap=2 vals[:6]=[-30188.0, 30245.0]
+  tracks/drag/drag_21                          cap=2 vals[:6]=[11033.0, -11034.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track4                                cap=50 vals[:6]=[11003.0, -11010.0, -11013.0, 11025.0, -12007.0, 12010.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track131                              cap=26 vals[:6]=[-30024.0, 30086.0, 30176.0, 30267.0, 30146.0, -30097.0]
+  tracks/track130                              cap=23 vals[:6]=[-9366.0, 9365.0, 9386.0, -9383.0, 9565.0, 9564.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_19                          cap=12 vals[:6]=[-11000.0, -11016.0, -11017.0, -11018.0, -11020.0, -11028.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_06                          cap=10 vals[:6]=[-12001.0, 9724.0, -9725.0, 9738.0, -9746.0, 9747.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track138                              cap=28 vals[:6]=[-30139.0, -30148.0, -30142.0, -30136.0, -30006.0, -30174.0]
+  tracks/track137                              cap=24 vals[:6]=[-9533.0, -9532.0, -9314.0, 9315.0, -9247.0, -9236.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track355                              cap=6 vals[:6]=[-30017.0, -30019.0, -30136.0, 30224.0, -30245.0, 30249.0]
+  tracks/track354                              cap=12 vals[:6]=[30112.0, -30113.0, -30117.0, -30118.0, -30121.0, 30184.0]
+  tracks/drag/drag_05                          cap=3 vals[:6]=[12024.0, 9710.0, -9711.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track136                              cap=14 vals[:6]=[-9425.0, 9385.0, -9365.0, 9415.0, -11006.0, -9448.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_09                          cap=4 vals[:6]=[1025.0, -1026.0, -1109.0, -1110.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track133                              cap=31 vals[:6]=[-9255.0, 9241.0, -9240.0, -9309.0, -9334.0, 9352.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track357                              cap=13 vals[:6]=[-1001.0, -1002.0, 1017.0, 1018.0, 1021.0, -1075.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_10                          cap=10 vals[:6]=[1131.0, -1132.0, 1133.0, -1134.0, 4505.0, -4506.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track135                              cap=40 vals[:6]=[-9557.0, -9558.0, 9568.0, -9471.0, -9473.0, 9444.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_08                          cap=15 vals[:6]=[218.0, 219.0, -220.0, -221.0, 222.0, 223.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track356                              cap=33 vals[:6]=[-30034.0, 30035.0, 30036.0, -30037.0, -30044.0, 30045.0]
+  tracks/track134                              cap=20 vals[:6]=[-9125.0, 9136.0, -9137.0, -9159.0, 9149.0, 9204.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track122                              cap=26 vals[:6]=[9001.0, 9147.0, 9204.0, 9199.0, -9034.0, -9046.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track121                              cap=33 vals[:6]=[-9144.0, -9151.0, 9013.0, -9012.0, -9178.0, 9213.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_proto_01                    cap=3 vals[:6]=[4564.0, 9511.0, -9512.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track49                               cap=25 vals[:6]=[9565.0, -9553.0, -9558.0, -9557.0, 9568.0, -9471.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track48                               cap=36 vals[:6]=[-30133.0, 30081.0, 30140.0, -30017.0, 30016.0, -30015.0]
+  tracks/track5                                cap=37 vals[:6]=[11019.0, -30002.0, -30015.0, 30016.0, -30017.0, -30021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track123                              cap=25 vals[:6]=[-9218.0, -9181.0, 9182.0, 9187.0, -9195.0, -9208.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track50                               cap=30 vals[:6]=[-9214.0, -9216.0, 9275.0, 9273.0, 9268.0, 9267.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track52                               cap=24 vals[:6]=[-9695.0, 9694.0, 9773.0, 9765.0, -9766.0, 9585.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track53                               cap=21 vals[:6]=[9045.0, -9204.0, -9199.0, 9208.0, -9253.0, 9214.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track120                              cap=40 vals[:6]=[30139.0, 30148.0, 30142.0, 30108.0, 30189.0, 30136.0]
+  tracks/track51                               cap=26 vals[:6]=[9695.0, -9694.0, -9773.0, -9765.0, 9766.0, -9585.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_1                       cap=37 vals[:6]=[1024.0, -1025.0, 1026.0, 1077.0, 1078.0, 11036.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track128                              cap=19 vals[:6]=[9125.0, -9136.0, 9137.0, 9159.0, -9149.0, -9204.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track42                               cap=46 vals[:6]=[-9272.0, -9269.0, 9275.0, -9279.0, 9303.0, 9243.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_22                          cap=12 vals[:6]=[-12028.0, -12029.0, -12030.0, -12031.0, 12034.0, -12036.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track127                              cap=27 vals[:6]=[30024.0, -30025.0, -30029.0, -30031.0, -30040.0, -30050.0]
+  tracks/track41                               cap=54 vals[:6]=[9580.0, 9584.0, -9585.0, -9582.0, 9577.0, 9435.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track40                               cap=74 vals[:6]=[9813.0, 9607.0, 9812.0, 9226.0, -9227.0, -9221.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track129                              cap=35 vals[:6]=[-9523.0, -9391.0, 9393.0, -9532.0, -11006.0, -11010.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track13                               cap=35 vals[:6]=[9341.0, -9342.0, 9339.0, -11019.0, -9233.0, 9232.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track43                               cap=11 vals[:6]=[9188.0, 9204.0, -9796.0, -9148.0, 9147.0, -9144.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track124                              cap=36 vals[:6]=[-9330.0, -9308.0, -9241.0, 9240.0, 9255.0, 9185.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track45                               cap=29 vals[:6]=[-9565.0, 9553.0, 9558.0, -9568.0, 9471.0, 9473.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track47                               cap=25 vals[:6]=[-12003.0, -9239.0, -9312.0, 9313.0, -9331.0, 9332.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track46                               cap=28 vals[:6]=[9214.0, 9216.0, -9275.0, -9268.0, -9267.0, -9258.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track126                              cap=23 vals[:6]=[9366.0, -9365.0, -9386.0, 9383.0, -9565.0, -9564.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track44                               cap=42 vals[:6]=[-9639.0, 9638.0, -9634.0, 9635.0, -9607.0, 9606.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track125                              cap=5 vals[:6]=[9094.0, 10063.0, 9801.0, -9074.0, 9075.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_23                          cap=12 vals[:6]=[-12028.0, -12029.0, -12030.0, -12031.0, 12034.0, -12036.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track332                              cap=14 vals[:6]=[-220.0, 219.0, 222.0, -221.0, 223.0, 224.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track151                              cap=29 vals[:6]=[-9466.0, 11013.0, -9510.0, -9505.0, -9523.0, 11025.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track152                              cap=17 vals[:6]=[-9327.0, 9328.0, -9359.0, -9354.0, 9352.0, 9782.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track330                              cap=26 vals[:6]=[202.0, -201.0, 223.0, 224.0, 225.0, -226.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/camden/oktober_1                      cap=17 vals[:6]=[30001.0, -30026.0, 30029.0, 30032.0, 30038.0, -30039.0]
+  tracks/camden/track346                       cap=16 vals[:6]=[30087.0, 30106.0, 30109.0, -30112.0, 30180.0, 30181.0]
+  tracks/track153                              cap=29 vals[:6]=[9354.0, -9352.0, 9359.0, -9531.0, -9530.0, -9529.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track333                              cap=8 vals[:6]=[8000.0, -8001.0, -8002.0, 8015.0, 8003.0, -8005.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track15                               cap=43 vals[:6]=[-9614.0, -9579.0, -9780.0, 9431.0, 9357.0, 9370.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track335                              cap=12 vals[:6]=[-228.0, -229.0, 230.0, -231.0, -232.0, -235.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track336                              cap=22 vals[:6]=[290.0, 270.0, 289.0, -239.0, -296.0, -286.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track150                              cap=21 vals[:6]=[-9393.0, 9392.0, -9415.0, 9425.0, -9439.0, -9445.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track334                              cap=24 vals[:6]=[-218.0, 238.0, 220.0, 250.0, 291.0, 251.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/camden/track347                       cap=18 vals[:6]=[30001.0, 30031.0, -30032.0, -30043.0, 30060.0, 30062.0]
+  tracks/track325                              cap=25 vals[:6]=[233.0, 319.0, 296.0, 236.0, 246.0, 266.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track323                              cap=12 vals[:6]=[224.0, 201.0, 202.0, 274.0, 225.0, 306.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track324                              cap=23 vals[:6]=[213.0, 290.0, 210.0, 250.0, 270.0, 289.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track154                              cap=20 vals[:6]=[9380.0, 9565.0, 9564.0, 9533.0, 9532.0, 9316.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track33                               cap=21 vals[:6]=[-30105.0, -30114.0, -30119.0, 30122.0, -30124.0, -30187.0]
+  tracks/track329                              cap=14 vals[:6]=[210.0, 201.0, -202.0, -209.0, 203.0, -204.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track205                              cap=2 vals[:6]=[5000.0, 5001.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track349                              cap=2 vals[:6]=[5000.0, 5001.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/meetingplace/football_stadium         cap=2 vals[:6]=[12047.0, 12048.0]
+  tracks/exotic/overlook                       cap=2 vals[:6]=[-12066.0, -12068.0]
+  tracks/rockport/arena_tp_001                 cap=20 vals[:6]=[11025.0, 11027.0, 4564.0, 4567.0, 4579.0, 4620.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track143                              cap=28 vals[:6]=[-9305.0, 9289.0, 9216.0, 9214.0, 9251.0, -9250.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track35                               cap=20 vals[:6]=[30148.0, 30075.0, -30084.0, 30097.0, 30085.0, -30255.0]
+  tracks/track351                              cap=12 vals[:6]=[11046.0, 9482.0, -9521.0, 9525.0, 9527.0, 9528.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track350                              cap=20 vals[:6]=[-203.0, 204.0, -205.0, 206.0, -239.0, -266.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track144                              cap=31 vals[:6]=[9565.0, 9380.0, -9374.0, 9378.0, -9368.0, 9367.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track346                              cap=22 vals[:6]=[-12049.0, -12050.0, -12051.0, -12052.0, -205.0, 206.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track348                              cap=20 vals[:6]=[-203.0, 204.0, -205.0, 206.0, -239.0, -266.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track347                              cap=20 vals[:6]=[-203.0, 204.0, -205.0, 206.0, -239.0, -266.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track142                              cap=30 vals[:6]=[9527.0, 9528.0, 9529.0, 9530.0, 9531.0, -9330.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track353                              cap=15 vals[:6]=[11023.0, 11026.0, -11042.0, -9482.0, 9521.0, -9525.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track140                              cap=24 vals[:6]=[9533.0, 9532.0, 9314.0, -9315.0, 9247.0, 9236.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track139                              cap=22 vals[:6]=[9350.0, 9355.0, 9359.0, 9334.0, 9309.0, 9240.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track14                               cap=6 vals[:6]=[9694.0, -9695.0, 9773.0, -9766.0, 9765.0, 9582.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track141                              cap=31 vals[:6]=[-9147.0, 9148.0, 9144.0, -9134.0, 9131.0, -9123.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/drag/drag_02                          cap=5 vals[:6]=[30036.0, -30037.0, -30050.0, -30051.0, -30052.0]
+  tracks/track345                              cap=6 vals[:6]=[-278.0, -205.0, 279.0, -281.0, -277.0, 280.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track34                               cap=21 vals[:6]=[-30148.0, -30075.0, 30084.0, -30097.0, -30085.0, 30255.0]
+  tracks/track339                              cap=19 vals[:6]=[-247.0, -233.0, -234.0, 246.0, 245.0, -243.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track148                              cap=33 vals[:6]=[9616.0, 9576.0, 9393.0, -9365.0, 9339.0, 9239.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/community/xmas_1                      cap=55 vals[:6]=[11054.0, -12001.0, -12006.0, 12009.0, -12011.0, 236.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track337                              cap=19 vals[:6]=[208.0, 207.0, -206.0, 205.0, -253.0, 224.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/community/halloween_1                 cap=60 vals[:6]=[-11009.0, -11045.0, -11047.0, 12001.0, 12006.0, -12045.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track338                              cap=26 vals[:6]=[-213.0, -290.0, 210.0, -250.0, -270.0, -289.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track149                              cap=36 vals[:6]=[9616.0, -9234.0, 11040.0, -11041.0, 9235.0, 9471.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track340                              cap=7 vals[:6]=[-242.0, -233.0, -234.0, -241.0, 297.0, 298.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track145                              cap=9 vals[:6]=[9196.0, -9201.0, -9204.0, 9796.0, 9148.0, -9147.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/community/xmas_2                      cap=40 vals[:6]=[-11054.0, -12009.0, 12011.0, -236.0, 237.0, 247.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track341                              cap=10 vals[:6]=[8020.0, 8027.0, 8025.0, -8028.0, -8024.0, -8026.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track147                              cap=21 vals[:6]=[-9508.0, 9522.0, -9532.0, -9316.0, -9335.0, -9558.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track146                              cap=29 vals[:6]=[-11032.0, 9475.0, -9523.0, 9456.0, -11001.0, -11010.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track342                              cap=26 vals[:6]=[-248.0, -247.0, -264.0, -267.0, -268.0, 269.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track9                                cap=101 vals[:6]=[-9275.0, 9216.0, 9214.0, 9577.0, 9580.0, 9581.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track181                    cap=17 vals[:6]=[-4105.0, -4023.0, 4027.0, -4106.0, -4024.0, -4028.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_mansion                 cap=28 vals[:6]=[1034.0, 1035.0, -1036.0, 1037.0, -1038.0, 1091.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track89                               cap=14 vals[:6]=[-30248.0, 30186.0, -30229.0, 30286.0, 30196.0, 30184.0]
+  tracks/silverton/track184                    cap=21 vals[:6]=[4010.0, -4040.0, -4041.0, -4034.0, -4033.0, -4032.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track183                    cap=29 vals[:6]=[-4018.0, 4009.0, 4005.0, 4010.0, -4028.0, -4006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_precinct                cap=27 vals[:6]=[12015.0, -12017.0, -12018.0, 12019.0, 12040.0, -12043.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track91                               cap=32 vals[:6]=[9220.0, 9231.0, -9607.0, 9636.0, -9637.0, -9700.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track92                               cap=43 vals[:6]=[-11019.0, 30002.0, 30015.0, 30017.0, -30020.0, 30023.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track178                    cap=21 vals[:6]=[-4001.0, 4002.0, -4005.0, 4006.0, -4004.0, -4003.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track90                               cap=22 vals[:6]=[-9527.0, -9528.0, -9529.0, -9530.0, -9531.0, 9331.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track88                               cap=24 vals[:6]=[-9672.0, 9687.0, -9686.0, -9677.0, 9678.0, 9755.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track193                    cap=31 vals[:6]=[4023.0, 4024.0, -4021.0, 4022.0, 4020.0, -4019.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track81                               cap=41 vals[:6]=[-9516.0, -9506.0, -9522.0, 9536.0, -9563.0, 9532.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track192                    cap=29 vals[:6]=[4024.0, 4023.0, 4022.0, 4020.0, -4019.0, 4014.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track82                               cap=49 vals[:6]=[9207.0, -9248.0, 9249.0, 9241.0, -9240.0, -9309.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track8                                cap=34 vals[:6]=[-9221.0, 9177.0, 9010.0, -9016.0, 9785.0, -9784.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track241                    cap=29 vals[:6]=[4024.0, 4023.0, 4022.0, 4020.0, -4019.0, 4014.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track80                               cap=23 vals[:6]=[9045.0, -9028.0, 9020.0, -9009.0, 9014.0, -9011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track198                    cap=29 vals[:6]=[-4027.0, -4010.0, -4101.0, 4028.0, 4083.0, -4011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track83                               cap=40 vals[:6]=[9431.0, -9780.0, 9577.0, 9584.0, -9585.0, -9582.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track188                    cap=31 vals[:6]=[-4027.0, -4101.0, 4028.0, 4102.0, 4083.0, -4111.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track191                    cap=29 vals[:6]=[4067.0, -4061.0, -4025.0, -4022.0, -4023.0, -4024.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track87                               cap=6 vals[:6]=[-9694.0, 9695.0, -9773.0, 9766.0, -9765.0, -9582.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track86                               cap=39 vals[:6]=[-9619.0, -9667.0, -9639.0, -9634.0, 9608.0, 9609.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track84                               cap=44 vals[:6]=[9216.0, 9214.0, -9250.0, 9251.0, 9180.0, 9178.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track85                               cap=40 vals[:6]=[9557.0, 9558.0, -9568.0, 9471.0, 9473.0, -9444.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_6                       cap=30 vals[:6]=[12049.0, 12050.0, 12051.0, 12052.0, 12053.0, 12054.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/noob6                                 cap=11 vals[:6]=[218.0, -238.0, -261.0, -228.0, 314.0, 348.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track99                               cap=46 vals[:6]=[9785.0, -9784.0, -9016.0, 9010.0, 9177.0, -9221.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track176_rev           cap=20 vals[:6]=[205.0, 223.0, 224.0, 225.0, -226.0, 232.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track159_rev           cap=31 vals[:6]=[-11000.0, -11010.0, -11016.0, -11017.0, -11018.0, -11020.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track175_rev           cap=16 vals[:6]=[236.0, -237.0, 238.0, -239.0, -247.0, -259.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track177_rev           cap=17 vals[:6]=[209.0, -210.0, 213.0, -214.0, 218.0, 219.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track94                               cap=39 vals[:6]=[9619.0, 9667.0, 9639.0, 9634.0, -9608.0, -9609.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track338_rev           cap=26 vals[:6]=[213.0, 290.0, -210.0, 250.0, 270.0, 289.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track336_rev           cap=22 vals[:6]=[215.0, -228.0, 239.0, -241.0, 247.0, 248.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track77_rev            cap=48 vals[:6]=[11047.0, -12009.0, 12011.0, 12021.0, -12025.0, -12033.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_test                    cap=25 vals[:6]=[-11019.0, 11045.0, -206.0, 207.0, -236.0, 237.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_underground             cap=40 vals[:6]=[12003.0, 12006.0, -12015.0, 12017.0, 12018.0, -12019.0]
+  tracks/track93                               cap=27 vals[:6]=[9356.0, -9350.0, 9339.0, 9239.0, -9617.0, -9735.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track95                               cap=41 vals[:6]=[-9034.0, 9032.0, -9031.0, -9007.0, -9794.0, -9058.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/noob5                                 cap=10 vals[:6]=[-250.0, 232.0, -293.0, -248.0, 323.0, -294.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track97                               cap=22 vals[:6]=[-9253.0, 9208.0, -9199.0, -9204.0, 9796.0, 9148.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track291_rev           cap=20 vals[:6]=[-1011.0, -1012.0, -1013.0, -1014.0, 1015.0, -1016.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track98                               cap=9 vals[:6]=[-9801.0, 9074.0, -9075.0, -9113.0, -9105.0, -9102.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/reverse_tracks/track335_rev           cap=12 vals[:6]=[228.0, 229.0, -230.0, 231.0, 232.0, 235.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track96                               cap=56 vals[:6]=[-9039.0, 9038.0, -9035.0, -9034.0, 9032.0, -9031.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track114                              cap=34 vals[:6]=[-9305.0, 9298.0, 9302.0, 9216.0, 9214.0, 9252.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track61                               cap=36 vals[:6]=[30115.0, -30117.0, -30118.0, 30119.0, 30186.0, 30185.0]
+  tracks/track63                               cap=55 vals[:6]=[9580.0, 9584.0, -9585.0, -9582.0, 9577.0, 9435.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track62                               cap=28 vals[:6]=[11011.0, 11012.0, 30075.0, -30084.0, 30085.0, -30093.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track116                              cap=30 vals[:6]=[9459.0, 9456.0, 9418.0, 9405.0, -9362.0, 9357.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track6                                cap=69 vals[:6]=[9522.0, -9505.0, -9510.0, -9500.0, -9489.0, -9478.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track60                               cap=48 vals[:6]=[9209.0, 9039.0, -9038.0, 9035.0, 9034.0, -9032.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track115                              cap=30 vals[:6]=[-9531.0, -9330.0, -9308.0, -9241.0, 9240.0, 9255.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track113                              cap=43 vals[:6]=[-9357.0, 9365.0, -9366.0, -9385.0, -9390.0, 9391.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track110                              cap=39 vals[:6]=[-9269.0, -9276.0, -9304.0, 9245.0, -9184.0, 9193.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track66                               cap=21 vals[:6]=[-30041.0, 30050.0, 30051.0, 30052.0, -30063.0, 30070.0]
+  tracks/escape/escape_3                       cap=59 vals[:6]=[-1003.0, 1005.0, -1011.0, -1012.0, -1013.0, 1031.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track67                               cap=18 vals[:6]=[9215.0, 9217.0, -9302.0, -9298.0, -9294.0, 9305.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track64                               cap=55 vals[:6]=[-11000.0, -11001.0, 11002.0, -11007.0, -11008.0, -11013.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track112                              cap=12 vals[:6]=[-9184.0, -9188.0, -9200.0, 9206.0, -9172.0, -9040.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track111                              cap=56 vals[:6]=[30179.0, 30056.0, 30139.0, 30148.0, -30108.0, 30176.0]
+  tracks/track65                               cap=32 vals[:6]=[9338.0, 11031.0, 9380.0, 9233.0, -30037.0, 30036.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_2                       cap=40 vals[:6]=[-12007.0, -12011.0, -12047.0, -30004.0, -30013.0, 30019.0]
+  tracks/track56                               cap=61 vals[:6]=[9667.0, -9644.0, 9645.0, 9643.0, 9642.0, 9695.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track55                               cap=18 vals[:6]=[9425.0, -9385.0, -9339.0, -9343.0, -9341.0, 11006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track57                               cap=23 vals[:6]=[9684.0, -9738.0, -9751.0, -9735.0, -9617.0, -9238.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track54                               cap=43 vals[:6]=[-9181.0, 9182.0, 9196.0, 9796.0, -9147.0, 9148.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track12                               cap=25 vals[:6]=[9585.0, -9584.0, 9582.0, -9580.0, 9434.0, -9435.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track118                              cap=11 vals[:6]=[9226.0, -9227.0, -9221.0, 9177.0, 9010.0, -9016.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track119                              cap=36 vals[:6]=[-9338.0, -9516.0, -11031.0, -9380.0, -9233.0, 30037.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track58                               cap=23 vals[:6]=[-9045.0, 9028.0, -9020.0, 9009.0, -9014.0, 9011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track117                              cap=16 vals[:6]=[9216.0, 9214.0, 9218.0, 9237.0, 9243.0, -9242.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track59                               cap=36 vals[:6]=[12009.0, 12010.0, -12011.0, 12041.0, -12042.0, -30111.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track10                               cap=98 vals[:6]=[9354.0, -9352.0, 9359.0, 9313.0, -9312.0, 9332.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track100                              cap=36 vals[:6]=[9330.0, 9308.0, 9241.0, -9240.0, -9255.0, -9185.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track77                               cap=47 vals[:6]=[-11047.0, 12009.0, -12011.0, -12021.0, 12025.0, 12033.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track76                               cap=20 vals[:6]=[-9647.0, 9649.0, 9672.0, 9677.0, -9678.0, 9692.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track74                               cap=41 vals[:6]=[9034.0, -9032.0, 9031.0, 9007.0, 9794.0, 9058.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track73                               cap=45 vals[:6]=[9516.0, 9506.0, 9522.0, -9536.0, 9563.0, -9532.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track75                               cap=20 vals[:6]=[-9567.0, 9552.0, 9553.0, 9558.0, 9523.0, 9521.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track101                              cap=22 vals[:6]=[-9477.0, 9471.0, 9473.0, 9442.0, 9436.0, -9410.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track78                               cap=37 vals[:6]=[-12001.0, -12025.0, 12034.0, -12036.0, 12037.0, -12038.0]
+  tracks/track79                               cap=26 vals[:6]=[9527.0, 9528.0, 9529.0, 9530.0, 9531.0, -9331.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/silverton/track244                    cap=31 vals[:6]=[4067.0, -4061.0, 4081.0, -4025.0, -4022.0, -4023.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_5                       cap=83 vals[:6]=[11009.0, -11023.0, 11047.0, 11060.0, -12001.0, -12006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/test/test_circuit                     cap=8 vals[:6]=[-12003.0, -12024.0, -9650.0, 9672.0, -9680.0, -9704.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track102                              cap=47 vals[:6]=[9016.0, -9010.0, -9177.0, 9221.0, -9226.0, 9227.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track107                              cap=6 vals[:6]=[9520.0, 9503.0, -9481.0, 9480.0, 9477.0, -11010.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track108                              cap=37 vals[:6]=[9357.0, -9365.0, 9366.0, 9385.0, 9390.0, -9391.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track106                              cap=31 vals[:6]=[-9459.0, -9456.0, -9418.0, 9420.0, 9455.0, -9405.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track69                               cap=41 vals[:6]=[-9527.0, -9528.0, -9529.0, -9530.0, -9531.0, 9331.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track11                               cap=31 vals[:6]=[9520.0, 9503.0, 9480.0, -9481.0, 9477.0, -9471.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track109                              cap=21 vals[:6]=[-9350.0, -9355.0, -9359.0, -9334.0, -9309.0, -9240.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track68                               cap=66 vals[:6]=[9667.0, 9644.0, -9645.0, -9643.0, -9642.0, -9695.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track7                                cap=26 vals[:6]=[-9700.0, -9643.0, -9645.0, -9663.0, -9669.0, 9667.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track71                               cap=32 vals[:6]=[-9577.0, -9584.0, 9585.0, 9765.0, -9766.0, 9773.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track72                               cap=53 vals[:6]=[9580.0, 9584.0, -9585.0, -9582.0, 9577.0, 9435.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track103                              cap=29 vals[:6]=[-11032.0, 9456.0, 9462.0, 11026.0, -9478.0, 9370.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track105                              cap=31 vals[:6]=[9147.0, -9148.0, -9144.0, -9131.0, 9123.0, 9030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/escape/escape_4                       cap=42 vals[:6]=[11000.0, -11003.0, -11004.0, -11005.0, -11016.0, -11017.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track70                               cap=24 vals[:6]=[-9684.0, 9738.0, 9751.0, 9735.0, 9617.0, 9238.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track104                              cap=16 vals[:6]=[-9738.0, 9684.0, -9692.0, -9677.0, 9678.0, -9672.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track3                                cap=36 vals[:6]=[-11000.0, -11001.0, 11002.0, -11003.0, -11004.0, -11005.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track299                              cap=34 vals[:6]=[-1002.0, -1102.0, -1101.0, -1001.0, -1075.0, -1105.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track296                              cap=24 vals[:6]=[1026.0, -1025.0, 1078.0, 1077.0, 1075.0, 1001.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track294                              cap=31 vals[:6]=[-1066.0, 1078.0, 1077.0, 1075.0, 1001.0, 1002.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track295                              cap=28 vals[:6]=[-1019.0, 1018.0, 1017.0, 1036.0, -1035.0, 1047.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track303                              cap=11 vals[:6]=[-8015.0, -8012.0, -8013.0, 8024.0, 8028.0, -8025.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track302                              cap=11 vals[:6]=[8016.0, 8018.0, -8017.0, 8019.0, -8020.0, -8021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track30                               cap=23 vals[:6]=[9632.0, 9655.0, 9669.0, -9667.0, 9663.0, 9671.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track301                              cap=9 vals[:6]=[-8002.0, -8031.0, -8032.0, -8024.0, -8026.0, -8005.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track293                              cap=33 vals[:6]=[1066.0, 1013.0, 1012.0, 1071.0, 1033.0, 1030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track284                              cap=14 vals[:6]=[-1002.0, -1001.0, 1000.0, -1007.0, 1008.0, -1006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track286                              cap=18 vals[:6]=[-1001.0, 1000.0, 1031.0, 1072.0, 1060.0, -1002.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track285                              cap=21 vals[:6]=[-1036.0, 1080.0, -1061.0, -1062.0, 1013.0, -1063.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track283                              cap=27 vals[:6]=[3039.0, 3053.0, -3022.0, 3021.0, -3020.0, -3030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track280                              cap=19 vals[:6]=[-3030.0, -3020.0, 3021.0, -3022.0, -3023.0, 3024.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track282                              cap=34 vals[:6]=[-3053.0, -3039.0, 3054.0, -3055.0, -3001.0, -3002.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track281                              cap=19 vals[:6]=[3050.0, 3022.0, 3023.0, -3024.0, -3025.0, -3046.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track290                              cap=19 vals[:6]=[1009.0, 1025.0, -1026.0, -1024.0, 1022.0, 1021.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track292                              cap=12 vals[:6]=[-1062.0, -1036.0, -1038.0, 1037.0, -1041.0, 1042.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track291                              cap=21 vals[:6]=[1079.0, 1050.0, 1016.0, 1013.0, 1012.0, 1011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track29                               cap=38 vals[:6]=[-9357.0, -9431.0, 9779.0, 9780.0, 11009.0, -9577.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track288                              cap=19 vals[:6]=[1044.0, 1043.0, 1046.0, 1079.0, 1016.0, 1014.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track287                              cap=18 vals[:6]=[1010.0, 1041.0, 1038.0, 1036.0, 1033.0, 1030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track289                              cap=22 vals[:6]=[1075.0, -1074.0, 1053.0, -1055.0, 1052.0, -1011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track32                               cap=32 vals[:6]=[30026.0, -30032.0, -30043.0, -30056.0, 30057.0, -30065.0]
+  tracks/track320                              cap=14 vals[:6]=[-1070.0, -1092.0, -1047.0, -1048.0, 1079.0, -1049.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track155                              cap=21 vals[:6]=[9314.0, -9315.0, 9247.0, 9236.0, -9343.0, -9349.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track322                              cap=9 vals[:6]=[1025.0, 1084.0, 1022.0, 1021.0, 1055.0, 1053.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track31                               cap=41 vals[:6]=[9527.0, 9528.0, 9529.0, 9530.0, 9531.0, -9331.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track318                              cap=16 vals[:6]=[-290.0, -289.0, -269.0, 268.0, -246.0, -251.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track319                              cap=10 vals[:6]=[-3060.0, -3026.0, -3027.0, -3028.0, -3065.0, -3066.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track317                              cap=7 vals[:6]=[2001.0, -2002.0, -2003.0, -2004.0, -2005.0, 2006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track28                               cap=46 vals[:6]=[-9272.0, -9269.0, 9275.0, -9279.0, 9303.0, 9243.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track251                              cap=14 vals[:6]=[241.0, 234.0, 233.0, 242.0, -297.0, -298.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track252                              cap=21 vals[:6]=[3015.0, -3014.0, 3013.0, 3018.0, -3019.0, 3017.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track25                               cap=28 vals[:6]=[9700.0, 9643.0, 9645.0, 9663.0, 9669.0, -9667.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track253                              cap=12 vals[:6]=[3003.0, -3001.0, 3042.0, -3002.0, 3000.0, -3071.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track258                              cap=35 vals[:6]=[1001.0, 1101.0, 1102.0, 1002.0, 1003.0, 1028.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track259                              cap=25 vals[:6]=[-4015.0, 4066.0, -4065.0, -4003.0, -4004.0, 4006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track257                              cap=44 vals[:6]=[3010.0, 3012.0, -3011.0, 3004.0, 3005.0, -3006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track254                              cap=16 vals[:6]=[4039.0, 4010.0, 4009.0, 4008.0, 4007.0, 4049.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track255                              cap=13 vals[:6]=[4065.0, -4066.0, 4015.0, 4016.0, 4089.0, 4084.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track256                              cap=21 vals[:6]=[-210.0, -201.0, 202.0, 288.0, 287.0, 204.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track247                              cap=32 vals[:6]=[241.0, -251.0, 252.0, -250.0, 257.0, 265.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track245                              cap=12 vals[:6]=[-4508.0, 4507.0, 4505.0, -4506.0, 4527.0, -4528.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track246                              cap=100 vals[:6]=[1084.0, -1077.0, -1078.0, 219.0, -220.0, 249.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track267                              cap=12 vals[:6]=[8011.0, 8015.0, 8013.0, 8018.0, 8014.0, 8016.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track264                              cap=14 vals[:6]=[-1002.0, -1001.0, 1000.0, -1007.0, 1008.0, -1006.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track270                              cap=18 vals[:6]=[-3002.0, 3000.0, -3004.0, 3011.0, -3012.0, 3033.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track271                              cap=10 vals[:6]=[-3004.0, -3005.0, 3008.0, -3009.0, -3007.0, -3010.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track272                              cap=21 vals[:6]=[3039.0, -3035.0, 3040.0, -3041.0, -3030.0, -3029.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track274                              cap=20 vals[:6]=[3037.0, -3038.0, -3036.0, -3045.0, -3041.0, -3030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track27                               cap=30 vals[:6]=[30039.0, -30139.0, -30148.0, -30136.0, -30239.0, 30208.0]
+  tracks/track273                              cap=23 vals[:6]=[3048.0, 3046.0, -3047.0, 3010.0, 3012.0, -3011.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track278                              cap=22 vals[:6]=[-3035.0, -3024.0, -3025.0, -3046.0, 3047.0, -3048.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track261                              cap=23 vals[:6]=[265.0, -266.0, 257.0, 271.0, 272.0, -248.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track279                              cap=19 vals[:6]=[3046.0, -3047.0, 3025.0, -3045.0, -3041.0, -3030.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track26                               cap=12 vals[:6]=[9165.0, -9166.0, -9154.0, 9153.0, -9785.0, 9784.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track260                              cap=35 vals[:6]=[-1063.0, 1013.0, 1012.0, 1011.0, -1052.0, -223.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track277                              cap=13 vals[:6]=[3015.0, -3014.0, -3016.0, 3017.0, 3018.0, -3019.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track269                              cap=6 vals[:6]=[3000.0, 3003.0, -3001.0, -3002.0, -3072.0, -3071.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  tracks/track262                              cap=43 vals[:6]=[-3023.0, -223.0, -222.0, 221.0, -219.0, 220.0]  <<< ПОДОЗРИТЕЛЬНО (координаты?)
+  подозрительных координатных массивов Barriers: 325
+
+########## PART D: attributes.bin / commerce.bin (бинарь) ##########
+
+== attributes.bin size=3448768 ==
+   IndexedBarrierName     x1     первый @00018119
+     @000180B9 hex:69 67 67 65 72 48 69 6e 74 00 47 72 61 70 68 50 6f 69 6e 74 00 47 53 74 72 69 6e 67 48 61 73 68 00 48 65 61 76 79 53 75 70 70 6f 72 74 00 48 65 61 76 79 53 75 70 70 6f 72 74 53 74 72 61 74 65 67 79 00 48 75 64 53 46 58 53 74 72 69 6e 67 49 64 54 6f 53 6f 75 6e 64 54 72 69 67 67 65 72 00 49 6e 64 65 78 65 64 42 61 72 72 69 65 72 4e 61 6d 65 00 49 6e 70 75 74 55 70 64 61 74 65 54 79 70 65 00 49 6e 74 65 67 72 61 74 65 64 4b 69 74 57 68 65 65 6c 4f 66 66 73 65 74 00 49 6e 74 65 72 6f 70 3a 3a 41 63 68 69 65 76 65 6d 65 6e 74 4c 69 73 74 00 49 6e 74 65 72 6f 70 3a 3a 41 63 asc:iggerHint.GraphPoint.GStringHash.HeavySupport.HeavySupportStrategy.HudSFXStringIdToSoundTrigger.IndexedBarrierName.InputUpdateType.IntegratedKitWheelOffset.Interop::AchievementList.Interop::Ac
+   concretebarricade      x1     первый @0001332F
+     @000132CF hex:65 73 65 67 61 74 65 70 6f 73 74 00 63 68 69 6e 65 73 65 67 61 74 65 5f 73 65 71 00 63 68 69 6e 65 73 65 67 61 74 65 00 63 68 69 63 6b 65 6e 73 69 67 6e 70 6f 73 74 5f 73 65 71 00 63 68 69 63 6b 65 6e 73 69 67 6e 70 6f 73 74 00 63 6f 6e 63 72 65 74 65 62 61 72 72 69 65 72 5f 73 65 71 00 63 6f 6e 63 72 65 74 65 62 61 72 72 69 63 61 64 65 00 63 68 6c 69 6e 6b 5f 66 6e 63 5f 73 65 71 00 63 68 6c 69 6e 6b 5f 66 6e 63 00 63 68 69 6e 65 73 65 67 61 74 65 74 6f 70 00 66 69 72 65 77 6f 72 6b 73 5f 65 6d 69 74 74 65 72 73 5f 73 65 71 00 66 69 72 65 77 6f 72 6b 73 5f 65 6d 69 74 asc:esegatepost.chinesegate_seq.chinesegate.chickensignpost_seq.chickensignpost.concretebarrier_seq.concretebarricade.chlink_fnc_seq.chlink_fnc.chinesegatetop.fireworks_emitters_seq.fireworks_emit
+   concretebarrier_seq    x1     первый @0001331B
+     @000132BB hex:65 73 65 67 61 74 65 70 6f 73 74 5f 73 65 71 00 63 68 69 6e 65 73 65 67 61 74 65 70 6f 73 74 00 63 68 69 6e 65 73 65 67 61 74 65 5f 73 65 71 00 63 68 69 6e 65 73 65 67 61 74 65 00 63 68 69 63 6b 65 6e 73 69 67 6e 70 6f 73 74 5f 73 65 71 00 63 68 69 63 6b 65 6e 73 69 67 6e 70 6f 73 74 00 63 6f 6e 63 72 65 74 65 62 61 72 72 69 65 72 5f 73 65 71 00 63 6f 6e 63 72 65 74 65 62 61 72 72 69 63 61 64 65 00 63 68 6c 69 6e 6b 5f 66 6e 63 5f 73 65 71 00 63 68 6c 69 6e 6b 5f 66 6e 63 00 63 68 69 6e 65 73 65 67 61 74 65 74 6f 70 00 66 69 72 65 77 6f 72 6b 73 5f 65 6d 69 74 74 65 72 asc:esegatepost_seq.chinesegatepost.chinesegate_seq.chinesegate.chickensignpost_seq.chickensignpost.concretebarrier_seq.concretebarricade.chlink_fnc_seq.chlink_fnc.chinesegatetop.fireworks_emitter
+   collisionreactions     x1     первый @00015B7A
+     @00015B1A hex:72 69 62 3a 3a 47 65 6e 3a 3a 43 6c 61 73 73 52 65 66 53 70 65 63 5f 63 68 61 73 73 69 73 00 41 74 74 72 69 62 3a 3a 47 65 6e 3a 3a 43 6c 61 73 73 52 65 66 53 70 65 63 5f 63 68 6f 70 70 65 72 73 70 65 63 73 00 41 74 74 72 69 62 3a 3a 47 65 6e 3a 3a 43 6c 61 73 73 52 65 66 53 70 65 63 5f 63 6f 6c 6c 69 73 69 6f 6e 72 65 61 63 74 69 6f 6e 73 00 41 74 74 72 69 62 3a 3a 47 65 6e 3a 3a 43 6c 61 73 73 52 65 66 53 70 65 63 5f 63 6f 6c 6c 69 73 69 6f 6e 73 66 78 5f 63 6f 72 65 00 41 74 74 72 69 62 3a 3a 47 65 6e 3a 3a 43 6c 61 73 73 52 65 66 53 70 65 63 5f 63 6f 6c 6c 69 73 69 asc:rib::Gen::ClassRefSpec_chassis.Attrib::Gen::ClassRefSpec_chopperspecs.Attrib::Gen::ClassRefSpec_collisionreactions.Attrib::Gen::ClassRefSpec_collisionsfx_core.Attrib::Gen::ClassRefSpec_collisi
+   interstate             x5     первый @00000F39
+     @00000ED9 hex:5f 74 6f 77 65 72 00 70 62 5f 72 65 66 69 6e 65 72 79 5f 30 31 00 70 62 5f 72 65 66 69 6e 65 72 79 5f 30 32 00 70 62 5f 63 61 75 73 65 77 61 79 00 70 62 5f 63 72 61 6e 65 74 72 75 63 6b 00 70 62 5f 64 6f 63 6b 79 61 72 64 5f 30 31 00 70 62 5f 6d 6f 6e 6f 72 61 69 6c 5f 30 31 00 70 62 5f 69 6e 74 65 72 73 74 61 74 65 5f 73 69 67 6e 73 00 70 62 5f 6c 75 6d 62 65 72 79 61 72 64 00 70 62 5f 67 61 73 73 74 61 74 69 6f 6e 00 70 62 5f 64 6f 63 6b 79 61 72 64 5f 30 32 00 70 62 5f 6d 6f 6e 6f 72 61 69 6c 5f 30 32 00 70 62 5f 66 61 63 61 64 65 00 70 62 5f 73 70 69 6c 6c 77 61 79 asc:_tower.pb_refinery_01.pb_refinery_02.pb_causeway.pb_cranetruck.pb_dockyard_01.pb_monorail_01.pb_interstate_signs.pb_lumberyard.pb_gasstation.pb_dockyard_02.pb_monorail_02.pb_facade.pb_spillway
+     @000015A4 hex:65 78 70 6c 6f 5f 70 69 70 65 73 00 66 61 63 61 64 65 00 65 78 70 6c 5f 67 61 73 5f 73 74 61 74 69 6f 6e 00 67 61 74 65 00 6c 6f 67 73 5f 64 72 6f 70 00 69 6e 66 6f 5f 73 68 65 6c 74 65 72 00 6c 75 63 6b 79 5f 73 74 72 69 6b 65 00 6d 30 34 5f 69 6e 73 68 6f 77 30 31 00 6d 30 33 5f 69 6e 69 6e 74 65 72 73 74 61 74 65 30 32 00 69 63 65 63 72 65 61 6d 5f 73 69 67 6e 00 68 69 67 68 77 61 79 5f 30 31 00 67 61 7a 65 62 6f 5f 63 72 61 73 68 00 68 69 67 68 77 61 79 5f 30 32 00 68 6f 73 70 69 74 61 6c 5f 64 72 76 74 68 72 75 00 68 69 67 68 77 61 79 5f 77 61 72 73 5f 64 6c 63 00 asc:explo_pipes.facade.expl_gas_station.gate.logs_drop.info_shelter.lucky_strike.m04_inshow01.m03_ininterstate02.icecream_sign.highway_01.gazebo_crash.highway_02.hospital_drvthru.highway_wars_dlc.
+   SCRAPE                 x1     первый @00018B01
+     @00018AA1 hex:73 65 74 4b 65 79 73 00 52 57 41 55 44 49 4f 53 42 5f 48 6f 6c 69 64 61 79 5f 41 73 73 65 74 4b 65 79 73 00 52 57 41 55 44 49 4f 53 42 5f 4e 49 53 5f 41 73 73 65 74 4b 65 79 73 00 52 57 41 55 44 49 4f 53 42 5f 50 75 72 73 75 69 74 42 72 65 61 6b 65 72 73 5f 41 73 73 65 74 4b 65 79 73 00 53 43 52 41 50 45 5f 53 55 52 46 41 43 45 53 00 53 6b 69 6c 6c 73 3a 3a 50 65 72 66 65 63 74 53 74 61 72 74 00 53 6b 79 44 6f 6d 65 4d 6f 64 65 6c 53 74 72 75 63 74 00 53 6f 75 6e 64 3a 3a 42 61 74 74 6c 65 4d 75 73 69 63 54 75 6e 69 6e 67 00 53 6f 75 6e 64 3a 3a 42 69 6e 61 72 79 53 65 asc:setKeys.RWAUDIOSB_Holiday_AssetKeys.RWAUDIOSB_NIS_AssetKeys.RWAUDIOSB_PursuitBreakers_AssetKeys.SCRAPE_SURFACES.Skills::PerfectStart.SkyDomeModelStruct.Sound::BattleMusicTuning.Sound::BinarySe
+   Barrier                x1     первый @00018120
+     @000180C0 hex:6e 74 00 47 72 61 70 68 50 6f 69 6e 74 00 47 53 74 72 69 6e 67 48 61 73 68 00 48 65 61 76 79 53 75 70 70 6f 72 74 00 48 65 61 76 79 53 75 70 70 6f 72 74 53 74 72 61 74 65 67 79 00 48 75 64 53 46 58 53 74 72 69 6e 67 49 64 54 6f 53 6f 75 6e 64 54 72 69 67 67 65 72 00 49 6e 64 65 78 65 64 42 61 72 72 69 65 72 4e 61 6d 65 00 49 6e 70 75 74 55 70 64 61 74 65 54 79 70 65 00 49 6e 74 65 67 72 61 74 65 64 4b 69 74 57 68 65 65 6c 4f 66 66 73 65 74 00 49 6e 74 65 72 6f 70 3a 3a 41 63 68 69 65 76 65 6d 65 6e 74 4c 69 73 74 00 49 6e 74 65 72 6f 70 3a 3a 41 63 68 69 65 76 65 6d 65 asc:nt.GraphPoint.GStringHash.HeavySupport.HeavySupportStrategy.HudSFXStringIdToSoundTrigger.IndexedBarrierName.InputUpdateType.IntegratedKitWheelOffset.Interop::AchievementList.Interop::Achieveme
+   barrier                x5     первый @00003280
+     @00003220 hex:69 70 65 00 6c 69 67 68 74 5f 70 6c 61 73 74 69 63 5f 62 61 72 72 65 6c 00 70 6c 61 73 74 69 63 5f 62 61 72 72 69 63 61 64 65 00 63 61 72 5f 70 61 72 74 00 77 6f 6f 64 65 6e 5f 63 72 61 74 65 00 70 6f 72 74 61 70 6f 74 74 79 00 70 6c 61 73 74 69 63 5f 70 61 6e 65 6c 00 77 61 74 65 72 5f 62 61 72 72 69 65 72 00 63 6f 6e 63 72 65 74 65 5f 62 6c 6f 63 6b 00 63 6f 6e 63 72 65 74 65 5f 70 69 6c 6c 61 72 00 63 6f 6e 63 72 65 74 65 5f 62 65 61 6d 5f 62 61 73 65 00 76 65 68 69 63 6c 65 00 63 68 61 69 6e 5f 6c 69 6e 6b 00 77 6f 6f 64 5f 62 6f 61 72 64 00 77 6f 6f 64 65 6e 5f 77 asc:ipe.light_plastic_barrel.plastic_barricade.car_part.wooden_crate.portapotty.plastic_panel.water_barrier.concrete_block.concrete_pillar.concrete_beam_base.vehicle.chain_link.wood_board.wooden_w
+     @00003B3D hex:6e 73 74 72 75 63 74 69 6f 6e 5f 73 69 67 6e 5f 64 65 74 61 63 68 00 73 63 61 66 66 6f 6c 64 5f 6d 65 64 00 72 6f 61 64 5f 6c 61 6d 70 5f 62 75 6c 62 00 72 6f 61 64 5f 6c 61 6d 70 5f 70 69 65 63 65 00 6e 6f 5f 73 75 72 66 61 63 65 5f 73 6f 75 6e 64 00 73 61 6e 64 00 67 72 61 76 65 6c 00 62 61 72 72 69 65 72 00 61 73 70 68 61 6c 74 00 67 72 61 73 73 00 64 69 72 74 00 74 72 61 66 5f 74 72 75 63 6b 5f 68 76 79 00 74 72 61 66 5f 74 72 75 63 6b 5f 6d 65 64 00 74 72 61 66 5f 63 61 72 00 63 61 72 5f 74 6f 5f 77 6f 72 6c 64 00 63 61 72 5f 74 6f 5f 63 61 72 00 63 61 72 5f 74 6f asc:nstruction_sign_detach.scaffold_med.road_lamp_bulb.road_lamp_piece.no_surface_sound.sand.gravel.barrier.asphalt.grass.dirt.traf_truck_hvy.traf_truck_med.traf_car.car_to_world.car_to_car.car_to
+
+== commerce.bin size=4729536 ==
+   physicsprofile         x1     первый @000001F3
+     @00000193 hex:30 30 34 45 43 39 00 76 70 61 72 74 5f 6c 69 63 65 6e 73 65 70 6c 61 74 65 00 4c 49 43 45 4e 53 45 5f 50 4c 41 54 45 5f 50 4f 4c 41 4e 44 00 50 41 52 54 5f 52 33 5f 4c 50 00 76 69 73 75 61 6c 5f 62 72 61 6e 64 5f 6e 66 73 00 49 53 46 5f 53 49 4c 56 45 52 30 36 5f 55 50 47 52 41 44 45 00 70 68 79 73 69 63 73 70 72 6f 66 69 6c 65 00 43 4f 50 53 50 4f 52 54 5f 45 53 43 41 50 45 00 63 61 72 31 30 30 34 5f 43 41 53 48 30 32 5f 55 50 47 52 41 44 45 00 53 43 49 52 4f 43 43 4f 5f 43 41 53 48 30 32 5f 55 50 47 52 41 44 45 00 53 55 50 52 41 5f 47 4f 4c 44 30 38 5f 55 50 47 52 41 asc:004EC9.vpart_licenseplate.LICENSE_PLATE_POLAND.PART_R3_LP.visual_brand_nfs.ISF_SILVER06_UPGRADE.physicsprofile.COPSPORT_ESCAPE.car1004_CASH02_UPGRADE.SCIROCCO_CASH02_UPGRADE.SUPRA_GOLD08_UPGRA
+
+ГОТОВО. Пришли весь вывод (в чат файлом/текстом, не GitHub — R6).
+Press Enter...
