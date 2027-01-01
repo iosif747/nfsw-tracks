@@ -1,0 +1,7169 @@
+- ParentName: 
+  Name: default
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: default
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    0x40885652: false
+    0x4FD1F2B4: true
+    0xB4C1B2CF: -1
+    0xCDF83544: -1
+    DEBUG_COLOUR:
+      X: 1
+      Y: 0.37000000476837158
+      Z: 0.93999999761581421
+      W: 1
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: asphalt
+    RollFX_ID: ROLLFX_ASPHALT
+    TireDriveEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0
+        mMaxSpeed: 0
+    TireSlideEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    WheelSurfaceEffect: kSine
+- ParentName: default
+  Name: energy
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: energy
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    DEBUG_COLOUR:
+      X: 1
+      Y: 0
+      Z: 0
+      W: 1
+- ParentName: energy
+  Name: explosion
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: explosion
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: energy
+  Name: shield
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: shield
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: energy
+  Name: softbarrier
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: softbarrier
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: default
+  Name: overrides
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: overrides
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: overrides
+  Name: blown_tire
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: blown_tire
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    0xB4C1B2CF: 3
+    0xCDF83544: -1
+    RollFX_ID: ROLLFX_ASPHALT
+- ParentName: default
+  Name: solid
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: solid
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CollisionSweetenerSFX:
+      ClassKey: collisionsfx_sweetener
+      CollectionKey: car_to_world
+    DEBUG_COLOUR:
+      X: 1
+      Y: 0.94999998807907104
+      Z: 0.69999998807907104
+      W: 1
+    FFB_DIGRESSION_MIN_CLAMP: 0.10000000149011612
+    FFB_DIGRESSION_SCALE: 0.30000001192092896
+    FFB_DRIFT_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+    FFB_ROLL:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+    FFB_SLIP:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 0.05000000074505806
+        Frequency_B: 1
+        Amplitude_B: 0
+        Offset_B: 0.5
+        Threshold_B: 1
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: concrete
+    PercentChanceToCatch: 0
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mMinTime: 2
+        mMaxTime: 10
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2
+- ParentName: solid
+  Name: rumble
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 2
+    CollectionName: rumble
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 180
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.30000001192092896
+      - 2
+    FFB_DIGRESSION_MIN_CLAMP: 0
+    FFB_DIGRESSION_SCALE: 0.89999997615814209
+    FFB_ROLL:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 50
+    RACECOURSE_MINI_NOS: RUMBLEFX_ROUGH
+    RollFX_ID: ROLLFX_ASPHALT
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 6
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 2
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 2
+    WheelSurfaceEffect: kTriangle
+- ParentName: rumble
+  Name: rumble_stepped
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 2
+    CollectionName: rumble_stepped
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 180
+    RACECOURSE_MINI_NOS: RUMBLEFX_ROUGH
+- ParentName: rumble
+  Name: rumble_smooth
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 2
+    CollectionName: rumble_smooth
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 180
+    RACECOURSE_MINI_NOS: RUMBLEFX_ROUGH
+- ParentName: rumble
+  Name: rumble_rough
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 2
+    CollectionName: rumble_rough
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 180
+    RugosityAmplitude: 0.0099999997764825821
+    RugosityFrequency: 4
+- ParentName: solid
+  Name: glass
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: glass
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: solid
+  Name: metal
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: metal
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: metal
+    RollFX_ID: ROLLFX_ASPHALT
+    WheelSurfaceEffect: kSine
+- ParentName: metal
+  Name: steel_grating
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: steel_grating
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+- ParentName: metal
+  Name: railroad
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: railroad
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 10
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    0xB4C1B2CF: 1
+    0xCDF83544: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0.10000000149011612
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 3
+        Frequency_B: 0.10000000149011612
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 30
+      - Frequency_A: 0.10000000149011612
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 3
+        Frequency_B: 0.10000000149011612
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 30
+      - Frequency_A: 0.10000000149011612
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 3
+        Frequency_B: 0.10000000149011612
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 30
+      - Frequency_A: 0.10000000149011612
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 3
+        Frequency_B: 0.10000000149011612
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 30
+    FFB_SLIP:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 0.05000000074505806
+        Frequency_B: 1
+        Amplitude_B: 0
+        Offset_B: 0.5
+        Threshold_B: 1
+    RollFX_ID: ROLLFX_ASPHALT
+- ParentName: metal
+  Name: scratchable_metal
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: scratchable_metal
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SCRAPE_PLASTIC
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+- ParentName: metal
+  Name: rotors
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: rotors
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+- ParentName: metal
+  Name: expansion_joint
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: expansion_joint
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    RollFX_ID: ROLLFX_ASPHALT
+- ParentName: metal
+  Name: carbody
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: carbody
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    CollisionSweetenerSFX:
+      ClassKey: collisionsfx_sweetener
+      CollectionKey: car_to_car
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: traf_car
+    MATERIAL_STRENGTH: 20
+- ParentName: carbody
+  Name: traf_hvy_truckbody
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: traf_hvy_truckbody
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: traf_truck_hvy
+    MATERIAL_STRENGTH: 20
+- ParentName: carbody
+  Name: traf_carbody
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: traf_carbody
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: traf_car
+    MATERIAL_STRENGTH: 20
+- ParentName: carbody
+  Name: traf_med_truckbody
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: traf_med_truckbody
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: traf_truck_med
+    MATERIAL_STRENGTH: 20
+- ParentName: metal
+  Name: big_metal
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: big_metal
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_METAL
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 30
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: metal
+    RollFX_ID: ROLLFX_ASPHALT
+    WheelSurfaceEffect: kSine
+- ParentName: solid
+  Name: particulate
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: particulate
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 1
+      - 1
+    FFB_DIGRESSION_MIN_CLAMP: 0
+    FFB_DIGRESSION_SCALE: 1
+    FFB_ROLL:
+      Capacity: 2
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.5
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.5
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 1
+        Frequency_B: 4
+        Amplitude_B: 0.5
+        Offset_B: 0
+        Threshold_B: 20
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: dirt
+    PercentChanceToCatch: 50
+- ParentName: particulate
+  Name: tree_canopy
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: tree_canopy
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    TireDriveEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxmis_leafhit
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxmis_leafhit
+          CollectionKey: ''
+        mMinSpeed: 0
+        mMaxSpeed: 0
+- ParentName: particulate
+  Name: sand
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+    CollectionName: sand
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 30
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.80000001192092896
+    Decal: DECAL_TYPE_SKID_SAND
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 40
+    WheelEffectIntensity: 60
+    0x40885652: true
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: sand
+    RollFX_ID: ROLLFX_SAND
+    RugosityAmplitude: 0.029999999329447746
+    RugosityFrequency: 0.5
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_hit_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_sand
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sk_sand
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 2
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sk_sand
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 2
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sk_sand
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 2
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sk_sand
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 2
+- ParentName: particulate
+  Name: snow
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: snow
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.60000002384185791
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SCRAPE_METAL
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    0x40885652: true
+    DEBUG_COLOUR:
+      X: 0.95512831211090088
+      Y: 1
+      Z: 0.98937249183654785
+      W: 1
+    RollFX_ID: ROLLFX_BUMPY_HIGHWAY
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_snow
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mMinTime: 2
+        mMaxTime: 10
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_snow
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2
+- ParentName: particulate
+  Name: grass
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+    CollectionName: grass
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.69999998807907104
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.80000001192092896
+    Decal: DECAL_TYPE_SKID_GRASS
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 50
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    DEBUG_COLOUR:
+      X: 0.12999999523162842
+      Y: 0.80000001192092896
+      Z: 0.14000000059604645
+      W: 1
+    FFB_DIGRESSION_SCALE: 0.20000000298023224
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: grass
+    PercentChanceToCatch: 20
+    RollFX_ID: ROLLFX_GRASS
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_grass
+          CollectionKey: ''
+        mMinSpeed: 10
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 15
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drag_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+    WheelSurfaceEffect: kTriangle
+- ParentName: grass
+  Name: golf_green
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+    CollectionName: golf_green
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0.10000000149011612
+    LATERAL_GRIP: 0.25
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.5
+    Decal: DECAL_TYPE_SKID_GRASS
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 50
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+- ParentName: grass
+  Name: golf_fairway
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+    CollectionName: golf_fairway
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 1.5
+    LATERAL_GRIP: 0.75
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.75
+    Decal: DECAL_TYPE_SKID_GRASS
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 50
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.25
+      - 1
+- ParentName: grass
+  Name: golf_rough
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+    CollectionName: golf_rough
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 6
+    LATERAL_GRIP: 0.5
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.60000002384185791
+    Decal: DECAL_TYPE_SKID_GRASS
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 50
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.5
+      - 1
+- ParentName: grass
+  Name: grass_medium_tile
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+    CollectionName: grass_medium_tile
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.69999998807907104
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.80000001192092896
+    Decal: DECAL_TYPE_SKID_GRASS
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 50
+    0xB4C1B2CF: 0
+    0xCDF83544: 1
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    DEBUG_COLOUR:
+      X: 0.12999999523162842
+      Y: 0.80000001192092896
+      Z: 0.14000000059604645
+      W: 1
+    FFB_DIGRESSION_SCALE: 0.20000000298023224
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: grass
+    PercentChanceToCatch: 20
+    RollFX_ID: 12
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_grass
+          CollectionKey: ''
+        mMinSpeed: 10
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 15
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drag_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_grass
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drag_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_grass
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+    WheelSurfaceEffect: kTriangle
+- ParentName: particulate
+  Name: dirt
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 50
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+    CollectionName: dirt
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.85000002384185791
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.80000001192092896
+    Decal: DECAL_TYPE_SKID_DIRT
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 60
+    WheelEffectIntensity: 80
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.89999997615814209
+      - 1
+    DEBUG_COLOUR:
+      X: 0
+      Y: 0.72000002861022949
+      Z: 0.123157799243927
+      W: 1
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: dirt
+    PercentChanceToCatch: 40
+    RollFX_ID: ROLLFX_DIRT
+    RugosityAmplitude: 0.039999999105930328
+    RugosityFrequency: 1.2999999523162842
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_grip_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 50
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 50
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drag_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_dirt
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_grip_dirt_lodb
+        mMinTime: 1
+        mMaxTime: 25
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drag_dirt
+        mEmitterLowLod:
+          ClassKey: emitterdata
+          CollectionKey: emcar_dirt_burn_wii
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_dirt
+        mEmitterLowLod:
+          ClassKey: emitterdata
+          CollectionKey: emcar_dirt_burn_wii
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_stone
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+    WheelSurfaceEffect: kSquare
+- ParentName: dirt
+  Name: dirt_shoulder
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 50
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+    CollectionName: dirt_shoulder
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.85000002384185791
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.94999998807907104
+    Decal: DECAL_TYPE_SKID_DIRT
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 60
+    WheelEffectIntensity: 80
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 8
+      - 0.5
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0.0099999997764825821
+        Amplitude_A: 0.0099999997764825821
+        Offset_A: 0.10000000149011612
+        Threshold_A: 2
+        Frequency_B: 0.05000000074505806
+        Amplitude_B: 0.05000000074505806
+        Offset_B: 0.20000000298023224
+        Threshold_B: 30
+      - Frequency_A: 0.15000000596046448
+        Amplitude_A: 0.15000000596046448
+        Offset_A: 0.20000000298023224
+        Threshold_A: 31
+        Frequency_B: 0.20000000298023224
+        Amplitude_B: 0.20000000298023224
+        Offset_B: 0.30000001192092896
+        Threshold_B: 150
+      - Frequency_A: 0.0099999997764825821
+        Amplitude_A: 0.0099999997764825821
+        Offset_A: 0.10000000149011612
+        Threshold_A: 2
+        Frequency_B: 0.05000000074505806
+        Amplitude_B: 0.05000000074505806
+        Offset_B: 0.20000000298023224
+        Threshold_B: 30
+      - Frequency_A: 0.15000000596046448
+        Amplitude_A: 0.15000000596046448
+        Offset_A: 0.20000000298023224
+        Threshold_A: 31
+        Frequency_B: 0.20000000298023224
+        Amplitude_B: 0.20000000298023224
+        Offset_B: 0.30000001192092896
+        Threshold_B: 150
+- ParentName: dirt
+  Name: mud
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 50
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_dirt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+    CollectionName: mud
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.85000002384185791
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.80000001192092896
+    Decal: DECAL_TYPE_SKID_DIRT
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 60
+    WheelEffectIntensity: 80
+- ParentName: particulate
+  Name: gravel
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: gravel
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.64999997615814209
+    Decal: DECAL_TYPE_SKID_DIRT
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 80
+    WheelEffectIntensity: 130
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 1.3999999761581421
+      - 1.3999999761581421
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.40000000596046448
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.40000000596046448
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.40000000596046448
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.40000000596046448
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    PercentChanceToCatch: 30
+    RollFX_ID: ROLLFX_GRAVEL
+    RugosityAmplitude: 0.02500000037252903
+    RugosityFrequency: 4
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_dirt
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_dirt
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_dirt
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_stone
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+    WheelSurfaceEffect: kSquare
+- ParentName: particulate
+  Name: grass_shoulder
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: grass_shoulder
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 0.10000000149011612
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.94999998807907104
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 40
+    WheelEffectIntensity: 80
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.10000000149011612
+      - 0.5
+    DEBUG_COLOUR:
+      X: 0.73000001907348633
+      Y: 1
+      Z: 0.62999999523162842
+      W: 1
+    FFB_ROLL:
+      Capacity: 2
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0.5
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 1
+        Frequency_B: 4
+        Amplitude_B: 0.5
+        Offset_B: 0
+        Threshold_B: 20
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: grass
+    RollFX_ID: ROLLFX_GRASS
+    RugosityAmplitude: 0.019999999552965164
+    RugosityFrequency: 1
+    WheelSurfaceEffect: kTriangle
+- ParentName: particulate
+  Name: hay
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: hay
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_OFFROAD
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 40
+    WheelEffectIntensity: 80
+- ParentName: solid
+  Name: ice
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: ice
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.10000000149011612
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.10000000149011612
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    RollFX_ID: MAX_NUM_ROLLFX
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mMinTime: 2
+        mMaxTime: 10
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: ''
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2
+- ParentName: solid
+  Name: organic
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: organic
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    FFB_ROLL:
+      Capacity: 1
+      Data:
+      - Frequency_A: 1
+        Amplitude_A: 0.5
+        Offset_A: 0
+        Threshold_A: 5
+        Frequency_B: 4
+        Amplitude_B: 0.25
+        Offset_B: 0.25
+        Threshold_B: 50
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: dirt
+- ParentName: organic
+  Name: flesh
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: flesh
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: organic
+  Name: wood
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: wood
+    RenderNoise:
+      Frequency: 4
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 12
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 120
+    WheelEffectIntensity: 100
+    0xB4C1B2CF: 1
+    0xCDF83544: 0
+    RollFX_ID: ROLLFX_WOOD
+    WheelSurfaceEffect: kSquare
+- ParentName: wood
+  Name: cactus1
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data: []
+    CollectionName: cactus1
+    RenderNoise:
+      Frequency: 4
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 12
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 120
+    WheelEffectIntensity: 100
+- ParentName: wood
+  Name: big_wood
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: big_wood
+    RenderNoise:
+      Frequency: 4
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 12
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 120
+    WheelEffectIntensity: 100
+    RollFX_ID: ROLLFX_WOOD
+    WheelSurfaceEffect: kSquare
+- ParentName: wood
+  Name: scratchable_wood
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: scratchable_wood
+    RenderNoise:
+      Frequency: 4
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 12
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SCRAPE_CONCRETE
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 120
+    WheelEffectIntensity: 100
+- ParentName: solid
+  Name: rubber
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: rubber
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_RUBBER
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: rubber
+  Name: scratchable_tirewall
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: scratchable_tirewall
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_RUBBER
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SCRAPE_WOOD
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: rubber
+  Name: scratchable_rubber
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: scratchable_rubber
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_RUBBER
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SCRAPE_WOOD
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: solid
+  Name: plastic
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: plastic
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: rubber
+- ParentName: plastic
+  Name: wheels
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: wheels
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: plastic
+  Name: scratchable_plastic
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: scratchable_plastic
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SCRAPE_WOOD
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: plastic
+  Name: bumper
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: bumper
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: solid
+  Name: concrete
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: concrete
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 20
+    0xB4C1B2CF: 0
+    0xCDF83544: 1
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.10000000149011612
+      - 0.10000000149011612
+    DEBUG_COLOUR:
+      X: 0.40999999642372131
+      Y: 0.40999999642372131
+      Z: 0.40999999642372131
+      W: 1
+    FFB_DIGRESSION_MIN_CLAMP: 0.20000000298023224
+    FFB_DIGRESSION_SCALE: 0.20000000298023224
+    FFB_DRIFT_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.05000000074505806
+        Threshold_A: 0.10000000149011612
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.60000002384185791
+        Threshold_B: 1
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 5
+        Frequency_B: 0.40000000596046448
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 50
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0.40000000596046448
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 5
+        Frequency_B: 0.40000000596046448
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 50
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0.10000000149011612
+        Frequency_B: 5
+        Amplitude_B: 0.40000000596046448
+        Offset_B: 0
+        Threshold_B: 50
+    FFB_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    RollFX_ID: ROLLFX_CONCRETE
+    RugosityAmplitude: 0.039999999105930328
+    RugosityFrequency: 1.2999999523162842
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_blowntire
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 4
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 1
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_ashpalt_drift
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_metal_flattire
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2
+    WheelSurfaceEffect: kSine
+- ParentName: concrete
+  Name: rooftile
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: rooftile
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 120
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    WheelSurfaceEffect: kTriangle
+- ParentName: concrete
+  Name: stone
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: stone
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 90
+    WheelEffectIntensity: 70
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    RugosityAmplitude: 0.019999999552965164
+    RugosityFrequency: 2
+    WheelSurfaceEffect: kSquare
+- ParentName: concrete
+  Name: scratchable_concrete
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: scratchable_concrete
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 20
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+- ParentName: concrete
+  Name: big_concrete
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: big_concrete
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SKID_CONCRETE
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 20
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 4
+      - 2
+    DEBUG_COLOUR:
+      X: 0.40999999642372131
+      Y: 0.40999999642372131
+      Z: 0.40999999642372131
+      W: 1
+    FFB_DIGRESSION_MIN_CLAMP: 0.20000000298023224
+    FFB_DIGRESSION_SCALE: 0.20000000298023224
+    FFB_DRIFT_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.05000000074505806
+        Threshold_A: 0.10000000149011612
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.60000002384185791
+        Threshold_B: 1
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 5
+        Frequency_B: 0.40000000596046448
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 50
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0.40000000596046448
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 5
+        Frequency_B: 0.40000000596046448
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 50
+      - Frequency_A: 0.20000000298023224
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0.10000000149011612
+        Frequency_B: 5
+        Amplitude_B: 0.40000000596046448
+        Offset_B: 0
+        Threshold_B: 50
+    FFB_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    RollFX_ID: ROLLFX_CONCRETE
+    RugosityAmplitude: 0.039999999105930328
+    RugosityFrequency: 1.2999999523162842
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 4
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 1
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt_lodb
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_asphalt
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt_lodb
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_metal_flattire
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2
+    WheelSurfaceEffect: kSine
+- ParentName: concrete
+  Name: cobble
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: cobble
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 70
+    WheelEffectIntensity: 60
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.30000001192092896
+      - 2
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.15000000596046448
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.15000000596046448
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.15000000596046448
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.15000000596046448
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    RollFX_ID: ROLLFX_BRIDGE
+    WheelSurfaceEffect: kSine
+- ParentName: concrete
+  Name: asphalt
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: asphalt
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    0xB4C1B2CF: -1
+    0xCDF83544: -1
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    DEBUG_COLOUR:
+      X: 0.81999999284744263
+      Y: 0.81999999284744263
+      Z: 0.81999999284744263
+      W: 1
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: asphalt
+    RollFX_ID: ROLLFX_ASPHALT
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    WheelSurfaceEffect: kSine
+- ParentName: asphalt
+  Name: asphalt_damage
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: asphalt_damage
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+- ParentName: asphalt
+  Name: asphalt_no_leaves
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: asphalt_no_leaves
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+- ParentName: asphalt_no_leaves
+  Name: oilslick
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: oilslick
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 10
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.5
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+- ParentName: asphalt_no_leaves
+  Name: acidslick
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: acidslick
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 3
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: asphalt_no_leaves
+  Name: asphalt_drift
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 20
+    CollectionName: asphalt_drift
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    TireSlideEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 10
+        mMaxSpeed: 100
+- ParentName: asphalt_drift
+  Name: gravel_drift
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 25
+    CollectionName: gravel_drift
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 60
+    WheelEffectIntensity: 110
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    FFB_ROLL:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0.25
+        Offset_A: 0.5
+        Threshold_A: 5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.5
+        Threshold_B: 50
+    FFB_SLIP:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0.5
+        Frequency_B: 1
+        Amplitude_B: 0.5
+        Offset_B: 0.5
+        Threshold_B: 20
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: gravel
+    RollFX_ID: ROLLFX_GRAVEL
+    TireDriveEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 5
+    TireSlideEffects:
+      Capacity: 1
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_dirt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 25
+- ParentName: asphalt_no_leaves
+  Name: drift_scoring_band
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 20
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 20
+    CollectionName: drift_scoring_band
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    TireSlideEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 20
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 20
+- ParentName: asphalt_no_leaves
+  Name: asphalt_stripe_yellow
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 20
+    CollectionName: asphalt_stripe_yellow
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    RollFX_ID: 11
+    TireSlideEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 10
+        mMaxSpeed: 100
+- ParentName: asphalt_no_leaves
+  Name: fireslick
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: fireslick
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+- ParentName: asphalt
+  Name: wetpaved
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_asphalt_wet
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 1.5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: wetpaved
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    RollFX_ID: ROLLFX_NONE
+    TireDriveEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 1.5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_asphalt_wet
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 0.20000000298023224
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSmokeEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_asphalt_wet
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_asphalt_wet
+        mMinTime: 1.25
+        mMaxTime: 1.2999999523162842
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_metal_flattire
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2
+- ParentName: asphalt
+  Name: roadfog
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_ashpalt_drift
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: roadfog
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: 8
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    DEBUG_COLOUR:
+      X: 0.72000002861022949
+      Y: 0.51999998092651367
+      Z: 0.30000001192092896
+      W: 1
+    TireDriveEffects:
+      Capacity: 1
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxenv_fog1
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+- ParentName: asphalt
+  Name: drypaved
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sm_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 9
+        mMaxSpeed: 15
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 5
+    CollectionName: drypaved
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: DECAL_TYPE_SKID_CONCRETE
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    0x4FD1F2B4: true
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    CollisionSweetenerSFX:
+      ClassKey: collisionsfx_sweetener
+      CollectionKey: car_to_world
+    DEBUG_COLOUR:
+      X: 0.81999999284744263
+      Y: 0.81999999284744263
+      Z: 0.81999999284744263
+      W: 1
+    FFB_DIGRESSION_MIN_CLAMP: 0.20000000298023224
+    FFB_DIGRESSION_SCALE: 0.20000000298023224
+    FFB_DRIFT_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.05000000074505806
+        Threshold_A: 0.10000000149011612
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.60000002384185791
+        Threshold_B: 1
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0
+        Threshold_A: 0
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0
+        Threshold_B: 0
+    FFB_SKID:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    FFB_SLIP:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 0.05000000074505806
+        Frequency_B: 1
+        Amplitude_B: 0
+        Offset_B: 0.5
+        Threshold_B: 1
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: asphalt
+    MATERIAL_STRENGTH: 0
+    PercentChanceToCatch: 0
+    RACECOURSE_MINI_NOS: RUMBLEFX_NONE
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 1.5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_metal_flattire
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 1
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_waterspray
+          CollectionKey: ''
+        mMinSpeed: 0.0099999997764825821
+        mMaxSpeed: 0.019999999552965164
+    TireSmokeEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt_lodb
+        mMinTime: 1.25
+        mMaxTime: 1.2999999523162842
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_metal
+        mEmitterLowLod:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt_lodb
+        mMinTime: 0.25
+        mMaxTime: 2
+    WheelSurfaceEffect: kSine
+- ParentName: solid
+  Name: surface_effect_trigger
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_cobble
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    CollectionName: surface_effect_trigger
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 120
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0.30000001192092896
+      - 2
+    FFB_DIGRESSION_MIN_CLAMP: 0
+    FFB_DIGRESSION_SCALE: 0.89999997615814209
+    FFB_ROLL:
+      Capacity: 1
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.10000000149011612
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.10000000149011612
+        Threshold_B: 50
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: asphalt
+    RACECOURSE_MINI_NOS: RUMBLEFX_NONE
+    RollFX_ID: ROLLFX_ASPHALT
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_cobble
+          CollectionKey: ''
+        mMinSpeed: 6
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    TireSlideEffects:
+      Capacity: 2
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_cobble
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    WheelSurfaceEffect: kTriangle
+- ParentName: surface_effect_trigger
+  Name: tarstrip
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_cobble
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    CollectionName: tarstrip
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_TAR_STRIP
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 120
+- ParentName: surface_effect_trigger
+  Name: small_cracks
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_cobble
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    CollectionName: small_cracks
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_LIGHT_CRACK
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 120
+- ParentName: surface_effect_trigger
+  Name: deteriorated_roadside
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_cobble
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    CollectionName: deteriorated_roadside
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_ROADSIDE_PATCH
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 120
+    RugosityAmplitude: 0.0099999997764825821
+    RugosityFrequency: 4
+- ParentName: surface_effect_trigger
+  Name: heavy_cracks
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_cobble
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: xecs_solid_wall
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 6
+    CollectionName: heavy_cracks
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_HEAVY_PATCH
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 100
+    WheelEffectIntensity: 120
+    RugosityAmplitude: 0.0099999997764825821
+    RugosityFrequency: 4
+- ParentName: surface_effect_trigger
+  Name: dirt_overlay
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_grip_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: dirt_overlay
+    RenderNoise:
+      Frequency: 10
+      Amplitude: 1
+      MinSpeed: 0
+      MaxSpeed: 50
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_DIRT
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_NONE
+    ROLLING_RESISTANCE: 25
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.68999999761581421
+    Decal: DECAL_TYPE_SKID_CONCRETE
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 60
+    WheelEffectIntensity: 110
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: gravel
+    PercentChanceToCatch: 30
+    RugosityAmplitude: 0.02500000037252903
+    RugosityFrequency: 4
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_grip_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drag_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_drift_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drag_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_gravel
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_stone
+          CollectionKey: ''
+        mMinSpeed: 0.125
+        mMaxSpeed: 5
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_gravel
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drag_gravel
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_gravel
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_stone
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.5
+        mMaxTime: 5
+- ParentName: default
+  Name: invisible_wall
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data: []
+    CollectionName: invisible_wall
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: default
+  Name: null
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: null
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+- ParentName: default
+  Name: liquid
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_asphalt
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+    CollectionName: liquid
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    0xB4C1B2CF: 5
+    0xCDF83544: 6
+    DEBUG_COLOUR:
+      X: 0.74000000953674316
+      Y: 0.85000002384185791
+      Z: 1
+      W: 1
+    RollFX_ID: 14
+- ParentName: liquid
+  Name: puddle
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_asphalt_wet
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 1
+    CollectionName: puddle
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 0.60000002384185791
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.80000001192092896
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 30
+    WheelEffectIntensity: 50
+    CAMERA_NOISE:
+      Capacity: 2
+      Data:
+      - 0
+      - 0
+    DEBUG_COLOUR:
+      X: 0.12999999523162842
+      Y: 0.80000001192092896
+      Z: 0.14000000059604645
+      W: 1
+    FFB_DIGRESSION_SCALE: 0.20000000298023224
+    FFB_ROLL:
+      Capacity: 4
+      Data:
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.20000000298023224
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.20000000298023224
+        Threshold_B: 50
+      - Frequency_A: 0
+        Amplitude_A: 0
+        Offset_A: 0.0099999997764825821
+        Threshold_A: 5
+        Frequency_B: 0
+        Amplitude_B: 0
+        Offset_B: 0.0099999997764825821
+        Threshold_B: 50
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: rubber
+    PercentChanceToCatch: 20
+    RugosityAmplitude: 0
+    RugosityFrequency: 1
+    TireDriveEffects:
+      Capacity: 1
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_asphalt_wet
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 10
+    TireSlideEffects:
+      Capacity: 1
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_asphalt_wet
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 2
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_asphalt_wet
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_asphalt_wet
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_asphalt_wet
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_dr_asphalt_wet
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+    WheelSurfaceEffect: kTriangle
+- ParentName: liquid
+  Name: water
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data: []
+    CollectionName: water
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 1
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    DEBUG_COLOUR:
+      X: 0.4699999988079071
+      Y: 0.9100000262260437
+      Z: 1
+      W: 1
+- ParentName: default
+  Name: unknown
+  Data:
+    TireSlipEffects:
+      Capacity: 5
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 2
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 5
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sl_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 2.5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_togue
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 1
+    CollectionName: unknown
+    RenderNoise:
+      Frequency: 0
+      Amplitude: 0
+      MinSpeed: 0
+      MaxSpeed: 0
+    WORLD_FRICTION: 1
+    SurfaceFX_ID: SURFACE_SFX_NONE
+    STICK: 0
+    0x46D28968: 0.56499999761581421
+    0x474BC551: 0.12999999523162842
+    0x92ED6E77: 0.10000000149011612
+    0x2F233560: 5
+    RequiteCollisionground: 1
+    0x887C9314: 20
+    ScrapeFX_ID: SCRAPE_CONCRETE
+    ROLLING_RESISTANCE: 0
+    LATERAL_GRIP: 1
+    GROUND_FRICTION: 1
+    DRIVE_GRIP: 0.81000000238418579
+    Decal: -1
+    0x2ED0292C: 0.079999998211860657
+    0xCBBF75F0: 1
+    0xF86A079C: 2
+    DAMAGABLE_OSCULATION: 13
+    0x0A13D1D5: 25
+    WheelEffectFrequency: 0
+    WheelEffectIntensity: 0
+    DEBUG_COLOUR:
+      X: 1
+      Y: 0.0099999997764825821
+      Z: 0.0099999997764825821
+      W: 1
+    ImpactSFX:
+      Capacity: 1
+      Data:
+      - ClassKey: collisionsfx_surface
+        CollectionKey: barrier
+    PercentChanceToCatch: 100
+    RugosityAmplitude: 0.039000000804662704
+    RugosityFrequency: 1.2999999523162842
+    TireDriveEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_dr_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 1
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_togue
+          CollectionKey: ''
+        mMinSpeed: 0.10000000149011612
+        mMaxSpeed: 5
+    TireSlideEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_grip_asphalt
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drag_asphalt
+          CollectionKey: ''
+        mMinSpeed: 3
+        mMaxSpeed: 10
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxtd_sk_drift_asphalt
+          CollectionKey: ''
+        mMinSpeed: 0.5
+        mMaxSpeed: 5
+      - mTireCondition: -1415025056
+        mEmitter:
+          ClassKey: fxcs_sc_togue
+          CollectionKey: ''
+        mMinSpeed: 0.25
+        mMaxSpeed: 1
+    TireSmokeEffects:
+      Capacity: 4
+      Data:
+      - mTireCondition: kGrip
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_grip_asphalt
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 1
+        mMaxTime: 5
+      - mTireCondition: kDrag
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drag_asphalt
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 5
+        mMaxTime: 10
+      - mTireCondition: kDrift
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxtd_sm_drift_asphalt
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.25
+        mMaxTime: 2.5
+      - mTireCondition: kFlat
+        mEmitter:
+          ClassKey: emittergroup
+          CollectionKey: fxcs_sc_togue
+        mEmitterLowLod:
+          ClassKey: ''
+          CollectionKey: ''
+        mMinTime: 0.10000000149011612
+        mMaxTime: 1
