@@ -1,0 +1,309 @@
+==========================================================================
+NFSCrashDump_CL0_2027.01.01_20.08.54.dmp | 47821102 Б | 2027-01-01 23:08:54
+  потоков-данных: 12, типы: [0, 3, 4, 5, 6, 7, 15, 21, 22]
+  SYSTEM: arch=x86, OS 10.0 build 19044
+  модулей: 115
+  🎯 EXCEPTION code=0xc0000005 (ACCESS_VIOLATION) addr=0x0049cc1d thread=4728
+     МОДУЛЬ: nfsw.exe +0x21cc1d
+     AV: ЗАПИСЬ @ 0x00000000 (куча/данные/нулевой указатель)
+  CONTEXT flags=0x1003f EIP=0x778d38fc ESP=0x012fe180 EBP=0x012fe18c
+     EAX=0x00000000 EBX=0x42441ca8 ECX=0x0bc743a4 EDX=0x00002dce ESI=0x42441c58 EDI=0x42441c68
+     EIP в ntdll.dll +0x738fc
+  СТЕК: 7812 Б @ 0x012fe17c; кандидаты возврата (порядок по стеку):
+     ntdll.dll+0x5401
+     dbgcore.dll+0x0
+     ntdll.dll+0x7ad40
+     ntdll.dll+0x3b0a0
+     dbgcore.dll+0x23000
+     dbgcore.dll+0x108
+     ntdll.dll+0x3b124
+     nfsw.exe+0x220048
+     ntdll.dll+0x5558
+     dbgcore.dll+0x23000
+     nfsw.exe+0x690039
+     ntdll.dll+0x4627f
+     ntdll.dll+0x48fcf
+     ntdll.dll+0x48fe9
+     ntdll.dll+0x45dde
+     ntdll.dll+0x45b08
+     ntdll.dll+0x45b91
+     ntdll.dll+0x115c
+     ntdll.dll+0x3e
+     nfsw.exe+0x120043
+     nfsw.exe+0x2f005c
+     nfsw.exe+0x460069
+     nfsw.exe+0x470064
+     nfsw.exe+0x4b0077
+     nfsw.exe+0x2b005c
+     nfsw.exe+0x2b0059
+     nfsw.exe+0x1d0054
+     nfsw.exe+0xb004d
+     nfsw.exe+0x340032
+     nfsw.exe+0x3a0064
+     nfsw.exe+0x3b0067
+     nfsw.exe+0x4a006f
+     nfsw.exe+0x60065
+     nfsw.exe+0x240044
+     nfsw.exe+0x9004c
+     nfsw.exe+0xd0039
+     nfsw.exe+0xe0034
+     nfsw.exe+0x4800b9
+     ntdll.dll+0x4503a
+     ntdll.dll+0x87944
+     KERNELBASE.dll+0x1d9d60
+     KERNELBASE.dll+0x1d9960
+     ntdll.dll+0x38411
+     ntdll.dll+0x38468
+     KERNELBASE.dll+0x1d9994
+  КЛЮЧЕВЫЕ МОДУЛИ:
+     nfsw.exe                     base=0x00280000 size=0xc1e000
+     eawebkit.dll                 base=0x6ae50000 size=0x3a9000
+     snowfall.asi                 base=0x6dc90000 size=0x265b000
+     dinput8.dll                  base=0x708d0000 size=0x37000
+     dinput8.dll                  base=0x70b40000 size=0x2a2000
+     debugcams.asi                base=0x70e20000 size=0x8000
+  СТРОКИ В ПАМЯТИ (счётчики):
+     L5RA             ascii=3 utf16=0
+     STREAML5RA       ascii=3 utf16=0
+     attributes.bin   ascii=0 utf16=0
+     commerce.bin     ascii=0 utf16=0
+     gpcore           ascii=0 utf16=0
+     fe_attrib        ascii=0 utf16=0
+     .mods            ascii=0 utf16=0
+     .data            ascii=0 utf16=0
+  УНИКАЛЬНЫЕ СТРОКИ С ИМЕНАМИ ФАЙЛОВ (3, первые 40):
+     TRACKS\STREAML5RA
+     TRACKS\STREAML5RA_25000.bun
+     TRACKS\STREAML5RA_918.bun
+==========================================================================
+NFSCrashDump_CL0_2027.01.01_20.08.04.dmp | 47818198 Б | 2027-01-01 23:08:06
+  потоков-данных: 12, типы: [0, 3, 4, 5, 6, 7, 15, 21, 22]
+  SYSTEM: arch=x86, OS 10.0 build 19044
+  модулей: 115
+  🎯 EXCEPTION code=0xc0000005 (ACCESS_VIOLATION) addr=0x0049cc1d thread=8452
+     МОДУЛЬ: nfsw.exe +0x21cc1d
+     AV: ЗАПИСЬ @ 0x00000000 (куча/данные/нулевой указатель)
+  CONTEXT flags=0x1003f EIP=0x778d38fc ESP=0x012fe438 EBP=0x012fe444
+     EAX=0x00000000 EBX=0x3f271ca8 ECX=0x0bcb43a4 EDX=0x00002db1 ESI=0x3f271c58 EDI=0x3f271c68
+     EIP в ntdll.dll +0x738fc
+  СТЕК: 7116 Б @ 0x012fe434; кандидаты возврата (порядок по стеку):
+     ntdll.dll+0x5401
+     dbgcore.dll+0x0
+     ntdll.dll+0x7ad40
+     ntdll.dll+0x3b0a0
+     dbgcore.dll+0x23000
+     dbgcore.dll+0x108
+     ntdll.dll+0x3b124
+     nfsw.exe+0x220048
+     ntdll.dll+0x5558
+     dbgcore.dll+0x23000
+     ntdll.dll+0x4627f
+     ntdll.dll+0x48fcf
+     ntdll.dll+0x48fe9
+     ntdll.dll+0x45dde
+     ntdll.dll+0x45b08
+     ntdll.dll+0x45b91
+     ntdll.dll+0x115c
+     ntdll.dll+0x3e
+     nfsw.exe+0x120043
+     nfsw.exe+0x2f005c
+     nfsw.exe+0x460069
+     nfsw.exe+0x470064
+     nfsw.exe+0x4b0077
+     nfsw.exe+0x2b005c
+     nfsw.exe+0x2b0059
+     nfsw.exe+0x1d0054
+     nfsw.exe+0xb004d
+     nfsw.exe+0x340032
+     nfsw.exe+0x3a0064
+     nfsw.exe+0x3b0067
+     nfsw.exe+0x4a006f
+     nfsw.exe+0x60065
+     nfsw.exe+0x240044
+     nfsw.exe+0x9004c
+     nfsw.exe+0xd0039
+     nfsw.exe+0xe0034
+     nfsw.exe+0x2e00b6
+     ntdll.dll+0x4503a
+     ntdll.dll+0x87944
+     KERNELBASE.dll+0x1d9d60
+     KERNELBASE.dll+0x1d9960
+     ntdll.dll+0x38411
+     ntdll.dll+0x38468
+     KERNELBASE.dll+0x1d9994
+     ntdll.dll+0x72b2c
+  КЛЮЧЕВЫЕ МОДУЛИ:
+     nfsw.exe                     base=0x00280000 size=0xc1e000
+     eawebkit.dll                 base=0x6ae50000 size=0x3a9000
+     snowfall.asi                 base=0x6dc90000 size=0x265b000
+     debugcams.asi                base=0x70310000 size=0x8000
+     dinput8.dll                  base=0x708e0000 size=0x37000
+     dinput8.dll                  base=0x70b40000 size=0x2a2000
+  СТРОКИ В ПАМЯТИ (счётчики):
+     L5RA             ascii=3 utf16=0
+     STREAML5RA       ascii=3 utf16=0
+     attributes.bin   ascii=0 utf16=0
+     commerce.bin     ascii=0 utf16=0
+     gpcore           ascii=0 utf16=0
+     fe_attrib        ascii=0 utf16=0
+     .mods            ascii=0 utf16=0
+     .data            ascii=0 utf16=0
+  УНИКАЛЬНЫЕ СТРОКИ С ИМЕНАМИ ФАЙЛОВ (3, первые 40):
+     TRACKS\STREAML5RA
+     TRACKS\STREAML5RA_25000.bun
+     TRACKS\STREAML5RA_918.bun
+==========================================================================
+NFSCrashDump_CL0_2027.01.01_19.56.55.dmp | 47815014 Б | 2027-01-01 22:56:56
+  потоков-данных: 12, типы: [0, 3, 4, 5, 6, 7, 15, 21, 22]
+  SYSTEM: arch=x86, OS 10.0 build 19044
+  модулей: 115
+  🎯 EXCEPTION code=0xc0000005 (ACCESS_VIOLATION) addr=0x0062a182 thread=9740
+     МОДУЛЬ: nfsw.exe +0x3aa182
+     AV: ЧТЕНИЕ @ 0x2b07b550 (куча/данные/нулевой указатель)
+  CONTEXT flags=0x1003f EIP=0x778d38fc ESP=0x012fe2b8 EBP=0x012fe2c4
+     EAX=0x00000000 EBX=0x401a1ca8 ECX=0x2184d8c0 EDX=0x0982e650 ESI=0x401a1c58 EDI=0x401a1c68
+     EIP в ntdll.dll +0x738fc
+  СТЕК: 7500 Б @ 0x012fe2b4; кандидаты возврата (порядок по стеку):
+     ntdll.dll+0x5401
+     dbgcore.dll+0x0
+     ntdll.dll+0x7ad40
+     ntdll.dll+0x3b0a0
+     dbgcore.dll+0x23000
+     dbgcore.dll+0x108
+     ntdll.dll+0x3b124
+     nfsw.exe+0x220048
+     ntdll.dll+0x5558
+     dbgcore.dll+0x23000
+     ntdll.dll+0x4627f
+     ntdll.dll+0x48fcf
+     ntdll.dll+0x48fe9
+     ntdll.dll+0x45dde
+     ntdll.dll+0x45b08
+     ntdll.dll+0x45b91
+     ntdll.dll+0x115c
+     ntdll.dll+0x3e
+     nfsw.exe+0x120043
+     nfsw.exe+0x2f005c
+     nfsw.exe+0x460069
+     nfsw.exe+0x470064
+     nfsw.exe+0x4b0077
+     nfsw.exe+0x2b005c
+     nfsw.exe+0x2b0059
+     nfsw.exe+0x1d0054
+     nfsw.exe+0xb004d
+     nfsw.exe+0x340032
+     nfsw.exe+0x3a0064
+     nfsw.exe+0x3b0067
+     nfsw.exe+0x4a006f
+     nfsw.exe+0x60065
+     nfsw.exe+0x240044
+     nfsw.exe+0x9004c
+     nfsw.exe+0xd0039
+     nfsw.exe+0xe0034
+     nfsw.exe+0x15001c
+     ntdll.dll+0x4503a
+     ntdll.dll+0x87944
+     KERNELBASE.dll+0x1d9d60
+     KERNELBASE.dll+0x1d9960
+     ntdll.dll+0x38411
+     ntdll.dll+0x38468
+     KERNELBASE.dll+0x1d9994
+     ntdll.dll+0x72b2c
+  КЛЮЧЕВЫЕ МОДУЛИ:
+     nfsw.exe                     base=0x00280000 size=0xc1e000
+     eawebkit.dll                 base=0x6ae50000 size=0x3a9000
+     snowfall.asi                 base=0x6dc90000 size=0x265b000
+     dinput8.dll                  base=0x708d0000 size=0x37000
+     dinput8.dll                  base=0x70b40000 size=0x2a2000
+     debugcams.asi                base=0x70e20000 size=0x8000
+  СТРОКИ В ПАМЯТИ (счётчики):
+     L5RA             ascii=3 utf16=0
+     STREAML5RA       ascii=3 utf16=0
+     attributes.bin   ascii=0 utf16=0
+     commerce.bin     ascii=0 utf16=0
+     gpcore           ascii=0 utf16=0
+     fe_attrib        ascii=0 utf16=0
+     .mods            ascii=0 utf16=0
+     .data            ascii=0 utf16=0
+  УНИКАЛЬНЫЕ СТРОКИ С ИМЕНАМИ ФАЙЛОВ (3, первые 40):
+     TRACKS\STREAML5RA
+     TRACKS\STREAML5RA_2476.bun
+     TRACKS\STREAML5RA_918.bun
+==========================================================================
+NFSCrashDump_CL0_2027.01.01_19.56.04.dmp | 47815146 Б | 2027-01-01 22:56:06
+  потоков-данных: 12, типы: [0, 3, 4, 5, 6, 7, 15, 21, 22]
+  SYSTEM: arch=x86, OS 10.0 build 19044
+  модулей: 115
+  🎯 EXCEPTION code=0xc0000005 (ACCESS_VIOLATION) addr=0x0062a182 thread=9876
+     МОДУЛЬ: nfsw.exe +0x3aa182
+     AV: ЧТЕНИЕ @ 0x2a02d3f0 (куча/данные/нулевой указатель)
+  CONTEXT flags=0x1003f EIP=0x778d38fc ESP=0x012fe338 EBP=0x012fe344
+     EAX=0x00000000 EBX=0x403d1ca8 ECX=0x2086f660 EDX=0x097be750 ESI=0x403d1c58 EDI=0x403d1c68
+     EIP в ntdll.dll +0x738fc
+  СТЕК: 7372 Б @ 0x012fe334; кандидаты возврата (порядок по стеку):
+     ntdll.dll+0x5401
+     dbgcore.dll+0x0
+     ntdll.dll+0x7ad40
+     ntdll.dll+0x3b0a0
+     dbgcore.dll+0x23000
+     dbgcore.dll+0x108
+     ntdll.dll+0x3b124
+     nfsw.exe+0x220048
+     ntdll.dll+0x5558
+     dbgcore.dll+0x23000
+     ntdll.dll+0x4627f
+     ntdll.dll+0x48fcf
+     ntdll.dll+0x48fe9
+     ntdll.dll+0x45dde
+     ntdll.dll+0x45b08
+     ntdll.dll+0x45b91
+     ntdll.dll+0x115c
+     ntdll.dll+0x3e
+     nfsw.exe+0x120043
+     nfsw.exe+0x2f005c
+     nfsw.exe+0x460069
+     nfsw.exe+0x470064
+     nfsw.exe+0x4b0077
+     nfsw.exe+0x2b005c
+     nfsw.exe+0x2b0059
+     nfsw.exe+0x1d0054
+     nfsw.exe+0xb004d
+     nfsw.exe+0x340032
+     nfsw.exe+0x3a0064
+     nfsw.exe+0x3b0067
+     nfsw.exe+0x4a006f
+     nfsw.exe+0x60065
+     nfsw.exe+0x240044
+     nfsw.exe+0x9004c
+     nfsw.exe+0xd0039
+     nfsw.exe+0xe0034
+     nfsw.exe+0x50012
+     ntdll.dll+0x4503a
+     ntdll.dll+0x87944
+     KERNELBASE.dll+0x1d9d60
+     KERNELBASE.dll+0x1d9960
+     ntdll.dll+0x38411
+     ntdll.dll+0x38468
+     KERNELBASE.dll+0x1d9994
+     ntdll.dll+0x72b2c
+  КЛЮЧЕВЫЕ МОДУЛИ:
+     nfsw.exe                     base=0x00280000 size=0xc1e000
+     eawebkit.dll                 base=0x6ae50000 size=0x3a9000
+     snowfall.asi                 base=0x6dc90000 size=0x265b000
+     dinput8.dll                  base=0x708d0000 size=0x37000
+     dinput8.dll                  base=0x70b40000 size=0x2a2000
+     debugcams.asi                base=0x70e20000 size=0x8000
+  СТРОКИ В ПАМЯТИ (счётчики):
+     L5RA             ascii=3 utf16=0
+     STREAML5RA       ascii=3 utf16=0
+     attributes.bin   ascii=0 utf16=0
+     commerce.bin     ascii=0 utf16=0
+     gpcore           ascii=0 utf16=0
+     fe_attrib        ascii=0 utf16=0
+     .mods            ascii=0 utf16=0
+     .data            ascii=0 utf16=0
+  УНИКАЛЬНЫЕ СТРОКИ С ИМЕНАМИ ФАЙЛОВ (3, первые 40):
+     TRACKS\STREAML5RA
+     TRACKS\STREAML5RA_2476.bun
+     TRACKS\STREAML5RA_918.bun
+==========================================================================
