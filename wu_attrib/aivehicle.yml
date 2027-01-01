@@ -1,0 +1,1873 @@
+- ParentName: 
+  Name: default
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: ''
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 200
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+- ParentName: default
+  Name: challengeseries
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: racers
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: challengeseries
+  Name: semi
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: semi
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: challengeseries
+  Name: cssuv
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cscopsuv
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 200
+      - 400
+      - 1700
+      - 6500
+      - 17500
+      - 17500
+      - 17500
+      - 17500
+      - 17500
+      - 17500
+- ParentName: challengeseries
+  Name: cscopmidsize
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cscopmidsize
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 100
+      - 200
+      - 1000
+      - 5000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+- ParentName: default
+  Name: traffic
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: traffic
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 200
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: traffic
+  Name: van
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: van
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 200
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: traffic
+  Name: street
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: street
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 200
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: traffic
+  Name: truck
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: truck
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 200
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: default
+  Name: cops
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 200
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+- ParentName: cops
+  Name: copsuvghost
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsuvpatrol
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvheavy
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copsportfed
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+- ParentName: cops
+  Name: copmidsizeint
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copmidsize_weak
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copmidsize_nis_ld
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copmidsize_nis
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copmidsize_ce
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copghostuc
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 1500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+- ParentName: cops
+  Name: copcarmus08gh_escape
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgtoghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 5000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgtoghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+- ParentName: cops
+  Name: copcarmus08_escape
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copcarmus08
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copcarmus08gh
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgtoghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 5000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgtoghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+- ParentName: cops
+  Name: copsportghost
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsportghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 25000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsportghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copsport
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 4
+    MAXIMUM_AI_SPEED: 600
+    DetachmentID: 0
+    AccelerationMultiplier: 4
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 100000
+- ParentName: cops
+  Name: copmidsize_escape
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copsuv
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: suvs
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 15000
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvheavy
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+- ParentName: cops
+  Name: copsport_escape
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsport_escape
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 100000
+- ParentName: cops
+  Name: copsporthench
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+- ParentName: cops
+  Name: copmidsize
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copghost
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 1500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+- ParentName: cops
+  Name: copcross
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copcross
+    TopSpeedMultiplier: 4
+    MAXIMUM_AI_SPEED: 650
+    DetachmentID: 0
+    AccelerationMultiplier: 4
+    CostToStateForDestroying: 100000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+- ParentName: cops
+  Name: copcompact
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 500
+- ParentName: cops
+  Name: copgto_escape
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copgtoghost
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgtoghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 5000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgtoghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+- ParentName: cops
+  Name: copgto
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copsuvpatrol
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsuvpatrol
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvheavy
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copsuvl
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: suvlight
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 10000
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvlight
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+- ParentName: cops
+  Name: copsuv_escape
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: suvs
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 15000
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvheavy
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+- ParentName: cops
+  Name: copsportc
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copcross
+    TopSpeedMultiplier: 4
+    MAXIMUM_AI_SPEED: 650
+    DetachmentID: 0
+    AccelerationMultiplier: 4
+    CostToStateForDestroying: 100000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+      - 100000
+- ParentName: cops
+  Name: copgtop
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copmidsizeb
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copmidsizep
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: cops
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 750
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblock
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+      - 250
+- ParentName: cops
+  Name: copvan
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copvan
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 15000
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvheavy
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+      - 15000
+- ParentName: cops
+  Name: copmustanggt
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copmustanggtp
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgto
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 2500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgto
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+      - 2500
+- ParentName: cops
+  Name: copmustanggtg
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copgtoghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 5000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockgtoghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+      - 5000
+- ParentName: cops
+  Name: cop911gt2p
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+- ParentName: cops
+  Name: cop911gt2
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsportghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 25000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsportghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: cop911gt2gh
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsportghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 25000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsportghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copgallardop
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+- ParentName: cops
+  Name: copgallardo
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+- ParentName: cops
+  Name: copgallardogh
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsportghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 25000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsportghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copviperp
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsporthench
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 20000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsporthench
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+      - 20000
+- ParentName: cops
+  Name: copviper
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsportghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 25000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsportghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copvipergh
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copsportghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 25000
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopsportghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+      - 25000
+- ParentName: cops
+  Name: copcharger
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 1500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+- ParentName: cops
+  Name: copmidsizegh
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: copghost
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 1500
+    PlayerCollisions:
+      Capacity: 2
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblockcopghost
+      - Goal: 3965820082
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: coppit
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+      - 500
+- ParentName: cops
+  Name: copsuvlgh
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: suvlight
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 10000
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvlight
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+- ParentName: cops
+  Name: copgrndcrvn
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: suvlight
+    TopSpeedMultiplier: 5
+    MAXIMUM_AI_SPEED: 500
+    DetachmentID: 0
+    AccelerationMultiplier: 5
+    CostToStateForDestroying: 10000
+    PlayerCollisions:
+      Capacity: 1
+      Data:
+      - Goal: 2656416483
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: roadblocksuvlight
+    RepPointsForDestroying:
+      Capacity: 10
+      Data:
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+      - 10000
+- ParentName: default
+  Name: racers
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: racers
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+    PlayerCollisions:
+      Capacity: 3
+      Data:
+      - Goal: 147904679
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: racing
+      - Goal: 266743591
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: touge
+      - Goal: 2407690039
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: touge
+- ParentName: racers
+  Name: racer_truck
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: racers_truck
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+- ParentName: racers
+  Name: 0xB7797BA8
+  Data:
+    PlayerCollisionsDefault:
+      ClassKey: collisionreactions
+      CollectionKey: racers
+    TopSpeedMultiplier: 1
+    MAXIMUM_AI_SPEED: 400
+    DetachmentID: 0
+    AccelerationMultiplier: 1
+    PlayerCollisions:
+      Capacity: 3
+      Data:
+      - Goal: 147904679
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: racers_truck
+      - Goal: 266743591
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: touge
+      - Goal: 2407690039
+        Reaction:
+          ClassKey: collisionreactions
+          CollectionKey: touge
